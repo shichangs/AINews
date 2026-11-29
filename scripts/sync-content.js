@@ -986,7 +986,9 @@ function markdownToHtml(markdown) {
     }
 
     const boldHeading = line.match(/^\*\*(.+?)\*\*(.*)$/);
-    if (boldHeading && line.length < 260) {
+    // A bold sentence lead belongs to its paragraph, including its punctuation.
+    const boldSentenceLead = boldHeading && /^[。！？.!?，,；;]/u.test(boldHeading[2].trim());
+    if (boldHeading && !boldSentenceLead && line.length < 260) {
       flushAll();
       const titleMarkdown = boldHeading[1].trim();
       const title = stripMarkdown(titleMarkdown).trim();

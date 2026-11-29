@@ -82,3 +82,14 @@ test("research ledgers are excluded from portfolio reports", () => {
     context.sortMarkdownFilesByName = originalSort;
   }
 });
+
+test("bold sentence leads stay inline while standalone bold headings remain headings", () => {
+  const html = context.markdownToHtml(
+    "# 周报\n\n**价格反弹仍需业绩验证**。正文保持同一段。\n\n**收入回升**，利润仍待确认。\n\n**Outlook**. Details stay in the paragraph.\n\n**产品更新**\n\n更新内容。\n",
+  );
+  assert.ok(html.includes("<p><strong>价格反弹仍需业绩验证</strong>。正文保持同一段。</p>"));
+  assert.ok(html.includes("<p><strong>收入回升</strong>，利润仍待确认。</p>"));
+  assert.ok(html.includes("<p><strong>Outlook</strong>. Details stay in the paragraph.</p>"));
+  assert.ok(html.includes('<h4 class="entry-heading" id="产品更新">产品更新</h4>'));
+  assert.ok(!/<p>[。！？.!?，,；;]/u.test(html));
+});
