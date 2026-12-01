@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:31:12.158Z",
+  "generatedAt": "2026-12-01T01:13:21.715Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,212 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "label": "12月1日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月1日",
+      "summary": "- 🔥 中国扩大两用物项出口管制：部分腿式设备、软件及技术从12/29实施许可要求，整机例外不自动覆盖软件。\n- 🔥 NVIDIA提高境外云商核验要求：Fleet Intelligence将强制用于非美新型GPU云商，公司自报既有覆盖已逾10万颗GPU。\n- 🔥 Anthropic推迟下一轮预训练：至少延后6周至2027年1月，并把更多能力研发人员调往安全工作。\n- 🔥 以色列GPU建设公布分期规模：NVIDIA伙伴计划至2030年部署逾20万颗GPU，规模尚非已交付或即时可用算力。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 中国扩大出口管制，12/29生效",
+          "detail": "整机获得排除，不意味着配套软件和技术也能免于许可。商务部、海关总署11/30公布第63号公告，自12/29起对部分腿式机器人、关节及相关软件技术实施出口管制。足式或轮足整机满足任一门槛即可纳管，例如额定负载下含电池总重达到80公斤，或不含电池达到65公斤，运动、温度和通信能力另…",
+          "links": [
+            {
+              "label": "商务部公告原文",
+              "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html"
+            },
+            {
+              "label": "路透（经 The Edge Malaysia）",
+              "url": "https://theedgemalaysia.com/node/827965"
+            }
+          ],
+          "anchor": "中国扩大出口管制-12-29生效"
+        },
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 NVIDIA要求境外新型云商启用核验",
+          "detail": "芯片身份和位置核验将成为美国以外新型GPU云商的要求，合规不再止于发货前审查。NVIDIA在11/30宣布扩展国家安全与出口管制计划，要求这些服务商使用Fleet Intelligence，以便客户为美国商务部审计验证产品真伪与位置，并继续开展现场交付后核查。公司称工具目前覆盖…",
+          "links": [
+            {
+              "label": "NVIDIA公告",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+            },
+            {
+              "label": "Reuters／Euronext",
+              "url": "https://live.euronext.com/en/financial-news/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns"
+            }
+          ],
+          "anchor": "nvidia要求境外新型云商启用核验"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "英国设AI内阁委员会，提出四项护栏",
+          "detail": "英国准备先提出国际技术标准，而非等全球峰会结束后才讨论约束。首相Andy Burnham在11/30议会作证及政府公告中提出，由自己主持新的AI Cabinet Committee，把AI安全列为英国明年G20主席国议程重点。政府提出4项护栏：人类保持控制并能干预、开发者公开风…",
+          "links": [
+            {
+              "label": "英国政府公告",
+              "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+            },
+            {
+              "label": "Reuters／Euronext",
+              "url": "https://live.euronext.com/en/financial-news/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action"
+            }
+          ],
+          "anchor": "英国设ai内阁委员会-提出四项护栏"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Anthropic延后预训练至少6周",
+          "detail": "下一轮预训练从11月移至2027年1月，届时若安全进展不足仍会继续推迟，不能据此推算新模型上线日。Dario Amodei在11/30发布文章，称Anthropic已将下一代模型预训练延后至少6周，主要为加强权重防盗与模型对齐；他明确表示，这项决定并非由已知安全事故触发。公司还…",
+          "links": [
+            {
+              "label": "Dario Amodei",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
+            }
+          ],
+          "anchor": "anthropic延后预训练至少6周"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Anthropic披露18年固件漏洞发现过程",
+          "detail": "补丁已进入参考代码，服务器实际完成更新仍可能要等数月，AI找洞的速度没有消除固件交付瓶颈。Anthropic在11/30披露内部研究模型参与EDK II漏洞发现与修复的过程：团队9月在受控环境复现CVE-2026-97631并确认代码执行，模型还生成补丁、测试和检测规则，Goo…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii"
+            }
+          ],
+          "anchor": "anthropic披露18年固件漏洞发现过程"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "AWS扩展Quick，表格与幻灯片明年预览",
+          "detail": "Quick Sheets与Quick Slides安排在2027年1月进入预览，全面商用日期尚未公布。AWS于11/30公布Quick办公套件与行业工具的扩展，补充表格、演示文稿及共同编辑的能力；Quick Docs的预览申请已提前公布，获批客户从12月开始接入，三款工具分批开…",
+          "links": [
+            {
+              "label": "Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+            },
+            {
+              "label": "GeekWire",
+              "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+            }
+          ],
+          "anchor": "aws扩展quick-表格与幻灯片明年预览"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Apple签新闻授权，Siri接入实时报道",
+          "detail": "回答会附上原报道链接，用户可直接进入出版商网站，而非只看到助手的转述。Apple于11/30宣布商业合作，让Siri AI在世界知识类回答中引用历史与实时新闻；首批包括AP、BBC、CNN及地区媒体，后续再扩展合作名单。新增量是内容授权与分发入口，公告没有披露支付金额、计价方式…",
+          "links": [
+            {
+              "label": "Apple",
+              "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+            },
+            {
+              "label": "路透（经 Euronext）",
+              "url": "https://live.euronext.com/en/financial-news/apple-taps-news-publishers-power-responses-siri-ai"
+            }
+          ],
+          "anchor": "apple签新闻授权-siri接入实时报道"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 NVIDIA伙伴拟在以色列部署逾20万GPU",
+          "detail": "这批算力将分阶段上线至2030年，公告规模不能等同于已经交付的芯片或当期收入。NVIDIA在11/30称，Crusoe、Highrise AI、Nebius和SDS AI将在以色列建设AI基础设施，合计部署超过20万颗Blackwell与Rubin GPU，配套CPU、网络和软…",
+          "links": [
+            {
+              "label": "NVIDIA公告",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+            },
+            {
+              "label": "Reuters／CNA",
+              "url": "https://www.channelnewsasia.com/business/nvidia-says-more-200000-gpus-be-deployed-ai-sites-in-israel-2030-6593616"
+            }
+          ],
+          "anchor": "nvidia伙伴拟在以色列部署逾20万gpu"
+        },
+        {
+          "tag": "机器人",
+          "impact": "更新",
+          "title": "物原发布TensorOrbit，10秒建场",
+          "detail": "单张桌面照片在公司演示中即可变成机器人试错环境，省去手工重建场景，但这个耗时不包含策略学习。11/30，物原科技发布 TensorOrbit，称模型直接根据真实画面及机械臂动作预测接触、滑动与形变；演示建场仅需 10 秒，已转换 100 万个可交互场景。团队让代码智能体在模型内…",
+          "links": [
+            {
+              "label": "TensorWorld",
+              "url": "https://www.tensorworld.com/blog/orbit/v1.0/"
+            },
+            {
+              "label": "量子位",
+              "url": "https://www.qbitai.com/2026/11/513865.html"
+            }
+          ],
+          "anchor": "物原发布tensororbit-10秒建场"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "小马智行获批在长沙测试第七代车",
+          "detail": "本次许可覆盖公开道路测试，尚不代表长沙已开放无人收费载客，公司也没有公布当地商业服务启动日期。11/30，Pony.ai 宣布获准在湖南长沙测试 Gen-7 Robotaxi，称将很快启动，借当地商业区、景点、高校与居住区组成的道路网络验证车辆。公司此前已在北京、上海、广州和深…",
+          "links": [
+            {
+              "label": "Pony.ai公告",
+              "url": "https://www.prnewswire.com/news-releases/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha-302952396.html"
+            },
+            {
+              "label": "RTTNews",
+              "url": "https://www.rttnews.com/3718967/pony-ai-pony-wins-regulatory-approval-to-launch-robotaxi-road-testing-in-changsha.aspx"
+            }
+          ],
+          "anchor": "小马智行获批在长沙测试第七代车"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "资本",
+          "title": "Nuvacore拟筹逾$2亿开发CPU",
+          "detail": "Arm 计划参投一家开发通用 CPU 内核的初创公司，投资之外还在磋商技术合作；目前尚未完成交割。11/30，NUVACORE 公告正在敲定逾 $2 亿 A 轮融资，由 Coatue 领投，交割后估值将超过 $22 亿，Arm 的战略投资仍属计划。公司由曾创办 Nuvia 的团…",
+          "links": [
+            {
+              "label": "NUVACORE",
+              "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+            },
+            {
+              "label": "Axios（经 Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ex-apple-veterans-hit-2-130004349.html"
+            }
+          ],
+          "anchor": "nuvacore拟筹逾-2亿开发cpu"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-01.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>中国扩大两用物项出口管制</strong>：部分腿式设备、软件及技术从<strong>12/29</strong>实施许可要求，整机例外不自动覆盖软件。</li><li>🔥 <strong>NVIDIA提高境外云商核验要求</strong>：Fleet Intelligence将强制用于非美新型GPU云商，公司自报既有覆盖已逾<strong>10万颗GPU</strong>。</li><li>🔥 <strong>Anthropic推迟下一轮预训练</strong>：至少延后<strong>6周</strong>至<strong>2027年1月</strong>，并把更多能力研发人员调往安全工作。</li><li>🔥 <strong>以色列GPU建设公布分期规模</strong>：NVIDIA伙伴计划至<strong>2030年</strong>部署逾<strong>20万颗GPU</strong>，规模尚非已交付或即时可用算力。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"中国扩大出口管制-12-29生效\">🔥 中国扩大出口管制，12/29生效</h4>\n<p>整机获得排除，不意味着配套软件和技术也能免于许可。商务部、海关总署11/30公布第63号公告，自<strong>12/29</strong>起对部分腿式机器人、关节及相关软件技术实施出口管制。足式或轮足整机满足任一门槛即可纳管，例如额定负载下含电池总重达到<strong>80公斤</strong>，或不含电池达到<strong>65公斤</strong>，运动、温度和通信能力另有触发条件。不能拼成受控物项的单足、双足整机可排除，但<strong>2D905</strong>软件和<strong>2E905</strong>技术面向所有类型腿式机器人，不能泛称人形机器人全面豁免；用于基础研究的运动与作业控制技术另有例外。出口商须逐项识别整机、关节、操作系统及模型训练系统，相关许可并非自动禁止出口，符合规定的申请仍可获批。临近门槛但不受控的产品也须在报关时填报具体参数，供应商的合规工作从整机延伸到交付的软件与技术。 <span class=\"inline-source\">（来源：<a href=\"https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html\" target=\"_blank\" rel=\"noreferrer\">商务部公告原文</a> / <a href=\"https://theedgemalaysia.com/node/827965\" target=\"_blank\" rel=\"noreferrer\">路透（经 The Edge Malaysia）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"nvidia要求境外新型云商启用核验\">🔥 NVIDIA要求境外新型云商启用核验</h4>\n<p>芯片身份和位置核验将成为美国以外新型GPU云商的要求，合规不再止于发货前审查。NVIDIA在11/30宣布扩展国家安全与出口管制计划，要求这些服务商使用<strong>Fleet Intelligence</strong>，以便客户为美国商务部审计验证产品真伪与位置，并继续开展现场交付后核查。公司称工具目前覆盖超过<strong>10万颗</strong>数据中心GPU；这是既有工具扩大强制使用范围，并非当天首次发明芯片追踪。治理层面，公司公布<strong>3项</strong>高管职责安排，均向<strong>Jensen Huang</strong>汇报，其中首席合规官同时向董事会负责，外部人选仍在评估。Reuters指出，这改变了此前由董事会委员会承接合规官汇报的安排，治理专家对监督独立性提出疑问。该计划还承诺执行新的远程云访问规则，但未披露所有境外云商的切换期限或核验覆盖率，不能据此认定转运问题已经解决。 <span class=\"inline-source\">（来源：<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\" target=\"_blank\" rel=\"noreferrer\">NVIDIA公告</a> / <a href=\"https://live.euronext.com/en/financial-news/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns\" target=\"_blank\" rel=\"noreferrer\">Reuters／Euronext</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"英国设ai内阁委员会-提出四项护栏\">英国设AI内阁委员会，提出四项护栏</h4>\n<p>英国准备先提出国际技术标准，而非等全球峰会结束后才讨论约束。首相Andy Burnham在11/30议会作证及政府公告中提出，由自己主持新的<strong>AI Cabinet Committee</strong>，把AI安全列为英国明年G20主席国议程重点。政府提出<strong>4项</strong>护栏：人类保持控制并能干预、开发者公开风险并及时报事故、独立专家核验，以及兼顾公共收益与防止滥用；目标是在<strong>2027年11月</strong>峰会争取达成Manchester Compact，标准细节将在下一次迈阿密G20会议前公布。Burnham同时称，养老金与福利部门攻击的速度和方式显示可能使用AI工具，这是政府调查中的判断，尚非已公开独立取证结论。政府要求开展跨部门网络防御复查，并宣布<strong>12/9</strong>发布National Cyber Action Plan。委员会和国际倡议均不等于已生效的全球强制标准，开发者面临的具体义务仍取决于后续规则。 <span class=\"inline-source\">（来源：<a href=\"https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai\" target=\"_blank\" rel=\"noreferrer\">英国政府公告</a> / <a href=\"https://live.euronext.com/en/financial-news/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action\" target=\"_blank\" rel=\"noreferrer\">Reuters／Euronext</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"anthropic延后预训练至少6周\">🔥 Anthropic延后预训练至少6周</h4>\n<p>下一轮预训练从11月移至<strong>2027年1月</strong>，届时若安全进展不足仍会继续推迟，不能据此推算新模型上线日。Dario Amodei在11/30发布文章，称Anthropic已将下一代模型预训练延后至少<strong>6周</strong>，主要为加强权重防盗与模型对齐；他明确表示，这项决定并非由已知安全事故触发。公司还将从强化学习、预训练和推理等能力团队再调动<strong>逾100人</strong>，长期投入对齐、监控与安全防护。文章另提出对前沿模型实行强制评测、外部人员驻场访问，并为更强模型参与后继模型研发设置<strong>60—90天</strong>等待期；这些属于立法建议，尚非现行要求。可验证的变化是训练排程与人员配置已经调整，等待期和模型安全门槛仍需立法及执行细则才能成为全行业约束。 <span class=\"inline-source\">（来源：<a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\" target=\"_blank\" rel=\"noreferrer\">Dario Amodei</a> / <a href=\"https://apnews.com/article/ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noreferrer\">AP</a>）</span></p>\n<h3 id=\"3-ai-agent-与网络安全\">3. AI Agent 与网络安全</h3>\n<h4 class=\"entry-heading\" id=\"anthropic披露18年固件漏洞发现过程\">Anthropic披露18年固件漏洞发现过程</h4>\n<p>补丁已进入参考代码，服务器实际完成更新仍可能要等数月，AI找洞的速度没有消除固件交付瓶颈。Anthropic在11/30披露内部研究模型参与<strong>EDK II</strong>漏洞发现与修复的过程：团队9月在受控环境复现<strong>CVE-2026-97631</strong>并确认代码执行，模型还生成补丁、测试和检测规则，Google团队用自家模型独立发现同一问题。漏洞位于操作系统加载前运行的网络启动驱动，代码已存在<strong>18年</strong>；10/15修复合入上游，10/22维护者已公开公告，因此本期新增量是AI研究方法与验证经过，并非当天新发现漏洞。攻击需要触达机器网络启动时段，执行代码还需适配目标固件；未启用相关网络启动路径的机器不能一概视为同样暴露。厂商仍须逐层移植和测试，隔离装机网络或关闭不必要的网络启动只是等待更新时的临时减暴露措施。 <span class=\"inline-source\">（来源：<a href=\"https://www.anthropic.com/research/server-firmware-vulnerability\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii\" target=\"_blank\" rel=\"noreferrer\">The Next Web</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"aws扩展quick-表格与幻灯片明年预览\">AWS扩展Quick，表格与幻灯片明年预览</h4>\n<p>Quick Sheets与Quick Slides安排在<strong>2027年1月</strong>进入预览，全面商用日期尚未公布。AWS于11/30公布Quick办公套件与行业工具的扩展，补充表格、演示文稿及共同编辑的能力；Quick Docs的预览申请已提前公布，获批客户从<strong>12月</strong>开始接入，三款工具分批开放。新工具让人和Agent在同一文件内工作，能留评语、作带修订记录的编辑，并为数据更新附上出处。Sheets支持<strong>500多种</strong>常用函数和数据透视表，可连接业务系统及AWS数据源；这减少了在聊天与文件间反复导出的步骤。GeekWire报道了演示视频，并引述AWS称支持Word、Excel、PowerPoint导入导出。演示与预览排期说明产品方向，尚不能证明复杂财务模型的正确率或企业大规模替换现有办公套件。 <span class=\"inline-source\">（来源：<a href=\"https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work\" target=\"_blank\" rel=\"noreferrer\">Amazon</a> / <a href=\"https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/\" target=\"_blank\" rel=\"noreferrer\">GeekWire</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"apple签新闻授权-siri接入实时报道\">Apple签新闻授权，Siri接入实时报道</h4>\n<p>回答会附上原报道链接，用户可直接进入出版商网站，而非只看到助手的转述。Apple于11/30宣布商业合作，让<strong>Siri AI</strong>在世界知识类回答中引用历史与实时新闻；首批包括<strong>AP</strong>、BBC、CNN及地区媒体，后续再扩展合作名单。新增量是内容授权与分发入口，公告没有披露支付金额、计价方式或新闻合作带来的准确率变化。授权不等于所有新闻都可读取，出处链接也不等于自动消除错误。服务仍为测试版，需要支持Apple Intelligence的设备及指定语言；iPhone、iPad与Apple Watch上的欧盟用户目前仍不可用，<strong>13岁</strong>以下用户亦不适用。对出版商，这增加了AI答案中的授权使用及导流路径，但实际回流流量和收入分成尚无数据，不能把签约数量直接换算为商业回报。 <span class=\"inline-source\">（来源：<a href=\"https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/\" target=\"_blank\" rel=\"noreferrer\">Apple</a> / <a href=\"https://live.euronext.com/en/financial-news/apple-taps-news-publishers-power-responses-siri-ai\" target=\"_blank\" rel=\"noreferrer\">路透（经 Euronext）</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"nvidia伙伴拟在以色列部署逾20万gpu\">🔥 NVIDIA伙伴拟在以色列部署逾20万GPU</h4>\n<p>这批算力将分阶段上线至<strong>2030年</strong>，公告规模不能等同于已经交付的芯片或当期收入。NVIDIA在11/30称，Crusoe、Highrise AI、Nebius和SDS AI将在以色列建设AI基础设施，合计部署超过<strong>20万颗</strong>Blackwell与Rubin GPU，配套CPU、网络和软件，面向本地训练与推理。项目已有部分建设启动，但各家进度不同：Nebius在当地已签约容量超过<strong>200MW</strong>，并正在部署数万颗GPU；SDS AI计划在<strong>2027年</strong>新增<strong>30,240颗</strong>Rubin，Highrise AI则计划与当地Kardan合作扩容。对以色列企业、研究机构与初创公司而言，公告提供了本地运行模型的供应路径；签约电力容量、计划部署数量和可立即使用的计算资源仍是不同口径。公司没有披露整体成本、各伙伴采购金额或收入确认时点，Reuters援引业内人士的造价估计也不是正式合同金额。 <span class=\"inline-source\">（来源：<a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\" target=\"_blank\" rel=\"noreferrer\">NVIDIA公告</a> / <a href=\"https://www.channelnewsasia.com/business/nvidia-says-more-200000-gpus-be-deployed-ai-sites-in-israel-2030-6593616\" target=\"_blank\" rel=\"noreferrer\">Reuters／CNA</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"物原发布tensororbit-10秒建场\">物原发布TensorOrbit，10秒建场</h4>\n<p>单张桌面照片在公司演示中即可变成机器人试错环境，省去手工重建场景，但这个耗时不包含策略学习。11/30，物原科技发布 <strong>TensorOrbit</strong>，称模型直接根据真实画面及机械臂动作预测接触、滑动与形变；演示建场仅需 <strong>10 秒</strong>，已转换 <strong>100 万个</strong>可交互场景。团队让代码智能体在模型内反复执行、观察反馈并修改控制程序，再将练出的策略放到真机验证，覆盖 <strong>30 项</strong>操作任务，包括叠衣、拉链和铰接机构。与传统刚体仿真相比，这条路线将柔性物体交互纳入学习环境；但其预测偏差也会进入训练闭环，不能把单个成功示范推广到所有工位。性能、场景规模和真机迁移均为公司披露，尚无独立复现；官网目前接受提前体验申请，未公布价格及正式开放时间。 <span class=\"inline-source\">（来源：<a href=\"https://www.tensorworld.com/blog/orbit/v1.0/\" target=\"_blank\" rel=\"noreferrer\">TensorWorld</a> / <a href=\"https://www.qbitai.com/2026/11/513865.html\" target=\"_blank\" rel=\"noreferrer\">量子位</a>）</span></p>\n<p>利益披露：技术报告使用 OpenAI GPT-6.2 Astra 进行实验；本报告由 OpenAI Codex 生成，相关表现来自 TensorWorld 与量子位，未作独立复现。</p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"小马智行获批在长沙测试第七代车\">小马智行获批在长沙测试第七代车</h4>\n<p>本次许可覆盖公开道路测试，尚不代表长沙已开放无人收费载客，公司也没有公布当地商业服务启动日期。11/30，<strong>Pony.ai</strong> 宣布获准在湖南长沙测试 <strong>Gen-7</strong> Robotaxi，称将很快启动，借当地商业区、景点、高校与居住区组成的道路网络验证车辆。公司此前已在北京、上海、广州和深圳开展全无人商业运营，长沙扩张沿用这些市场积累的技术、安全框架与运营经验，而非宣布新一代自动驾驶系统。按公司本次公告重申的口径，截至三季度末全球车队为 <strong>2,768 辆</strong>，年底目标为 <strong>3,500 辆</strong>；这两个数字分别是存量和规划，不能等同于长沙新增投放。新许可为从一线城市向更多地区复制部署提供了入口，路试规模、收费资格和实际收入仍需分别验证，公告没有承诺这些事项同步落地。 <span class=\"inline-source\">（来源：<a href=\"https://www.prnewswire.com/news-releases/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha-302952396.html\" target=\"_blank\" rel=\"noreferrer\">Pony.ai公告</a> / <a href=\"https://www.rttnews.com/3718967/pony-ai-pony-wins-regulatory-approval-to-launch-robotaxi-road-testing-in-changsha.aspx\" target=\"_blank\" rel=\"noreferrer\">RTTNews</a>）</span></p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"nuvacore拟筹逾-2亿开发cpu\">Nuvacore拟筹逾$2亿开发CPU</h4>\n<p>Arm 计划参投一家开发通用 CPU 内核的初创公司，投资之外还在磋商技术合作；目前尚未完成交割。11/30，<strong>NUVACORE</strong> 公告正在敲定逾 <strong>$2 亿</strong> A 轮融资，由 Coatue 领投，交割后估值将超过 <strong>$22 亿</strong>，Arm 的战略投资仍属计划。公司由曾创办 Nuvia 的团队建立，种子轮由 Sequoia 领投，本轮资金拟用于研发 <strong>WarpCore</strong>、扩充工程团队及接洽云和半导体客户。其路线从 CPU 内核的性能、能效与面积效率入手，面向 AI 数据中心和智能体工作负载；这也把资本关注点从专用加速器扩展到承担代码执行等任务的通用处理器。公告尚未给出产品实测或交付节点，融资意向不能当作量产能力；部分媒体将本轮写成已完成，这里采用公司「正在敲定」的较窄口径。 <span class=\"inline-source\">（来源：<a href=\"https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era\" target=\"_blank\" rel=\"noreferrer\">NUVACORE</a> / <a href=\"https://finance.yahoo.com/technology/ai/articles/ex-apple-veterans-hit-2-130004349.html\" target=\"_blank\" rel=\"noreferrer\">Axios（经 Yahoo Finance）</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>12月内</strong> — AWS Quick Docs按申请审批进入客户预览；已披露窗口未给出统一开放日，表格与幻灯片预览排在2027年1月（详见§4）。</li><li><strong>12/9</strong> — 英国政府计划发布National Cyber Action Plan，核对跨部门网络防御复查后给出的具体措施（详见§1）。</li><li><strong>12/29</strong> — 中国部分腿式设备及相关物项出口管制实施，核对整机、关节、软件和技术的各自许可范围（详见§1）。</li><li><strong>2027年1月</strong> — Anthropic预定推进下一轮预训练；安全进展不足仍可延长，不是模型上线承诺（详见§2）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-01 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-11-30 00:00 至 2026-12-01 00:00</td></tr><tr><td>对应北京时间</td><td>11/30 8:00 至 12/1 8:00</td></tr><tr><td>归档比对</td><td>11/30、11/29在正式入口及仓库均缺失，无法完成两期已发表稿去重及前刊到期事项核查；未把研究底稿当作已发布归档。已知11/28反诉及此前复职等旧量不重报</td></tr><tr><td>跟踪与排序</td><td>共11条、8个板块。出口许可与政府AI治理措施居首，随后按模型安全、网络安全、产品、算力、具身应用、路测许可及战略融资排列；同一事件不跨板块重复计数</td></tr><tr><td>后续节点</td><td>只列来源明确安排的日期或月份；部分跨周。预训练、预览、许可实施分别说明，不将其写成产品正式上线或收入承诺</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>已直取；可读新闻列表无窗口内新条目</td><td>列表最新11/20。另取Dario新文收§2、Anthropic研究频道新披露收§3，不能以Newsroom列表概括所有研究</td></tr><tr><td>OpenAI News</td><td>有窗口内新条目</td><td>11/30人类控制未来的原则文章；本期未选，不把原则提案写成已生效规则</td></tr><tr><td>Google DeepMind Blog</td><td>日期不足</td><td>已直取，但部分卡片只标November 2026，不能确定日级完整性</td></tr><tr><td>Google Blog</td><td>日期不足</td><td>已直取，部分卡片无日级日期，不作“无新条目”判断</td></tr><tr><td>Meta AI Blog</td><td>日期不足</td><td>已直取但返回截至7月旧列表，不能证明11月完整性</td></tr><tr><td>xAI News</td><td>未能直取</td><td>本轮访问失败，不沿用其他日期的成功记录</td></tr><tr><td>Microsoft公司博客</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/17，仅限该入口</td></tr><tr><td>NVIDIA Newsroom</td><td>有窗口内新条目</td><td>合规计划收§1，以色列建设收§5；分开核对同日两项独立事件</td></tr><tr><td>Claude Code Releases</td><td>有窗口内新条目</td><td>v2.1.333可读，未选；版本更新不代替主要事件核查</td></tr><tr><td>Cursor Changelog</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/6；其他品牌或渠道不据此判无更新</td></tr><tr><td>GitHub Blog及Changelog</td><td>有窗口内新条目</td><td>代码审查、JetBrains自动化等可读，作为开发者候选，整稿取舍未选</td></tr><tr><td>DeepSeek更新日志</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/13</td></tr><tr><td>Qwen Blog</td><td>未能直取有效列表</td><td>空页；Qwen-Audio-3.1-Live另查官方更新日志已于11/23可用，未按30日新发布收录</td></tr><tr><td>智谱</td><td>日期不足</td><td>重定向产品页，未取得完整日级新闻列表</td></tr><tr><td>Moonshot研究博客</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见10/24，不代表所有产品渠道均无更新</td></tr><tr><td>MiniMax News</td><td>未能直取有效列表</td><td>只取得导航，未取得日期列表</td></tr><tr><td>字节Seed Blog</td><td>未能直取有效列表</td><td>空页，不能写“无更新”</td></tr><tr><td>White House</td><td>有窗口内新条目（非AI）</td><td>补用HTTP直取完整列表；30日圣诞及收养活动未收</td></tr><tr><td>Federal Register当日目录</td><td>已直取；未发现匹配AI硬新闻</td><td>11/30共143文件、42机构；仅限实际目录与关键词核对，不代替全文法律审阅</td></tr><tr><td>Federal Register公检</td><td>有窗口内新条目</td><td>常规44及特别6文件可读；BIS相关RETN案11/27已先公检，不重复收录</td></tr><tr><td>欧盟委员会Press Corner</td><td>未能直取有效列表</td><td>零可读行，不判断无新条目</td></tr><tr><td>NHTSA</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/24</td></tr><tr><td>FTC</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/25</td></tr><tr><td>SEC新闻稿列表</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/25，不代表所有EDGAR文件无新披露</td></tr><tr><td>中国网信办发布列表</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/27</td></tr><tr><td>工信部</td><td>有窗口内新条目</td><td>11/30生物制造规划及解读；未深核出足够AI直接增量而未选</td></tr><tr><td>商务部政策专题列表</td><td>有窗口内新条目</td><td>主编直接读到11/30第63、64、62号条目；第63号原件及答问收§1</td></tr><tr><td>NVIDIA投资者关系</td><td>未能直取有效列表</td><td>入口404或403；本期使用可读Newsroom公告，不将IR失败写成无更新</td></tr><tr><td>Credo投资者关系</td><td>未能直取</td><td>403等访问限制，未以财报日历推定已公布业绩</td></tr><tr><td>AMD数据中心新闻列表</td><td>有窗口内新条目</td><td>AWS C9a预览公告未选；不分拆合作方表述增加条数</td></tr><tr><td>Apple Newsroom归档</td><td>有窗口内新条目</td><td>新闻授权收§4，音乐回顾等未收</td></tr><tr><td>Amazon News</td><td>有窗口内新条目</td><td>Quick扩展收§4；AWS What's New入口动态加载，改核单篇正文与实际发布时间</td></tr><tr><td>TensorWorld</td><td>有窗口内新条目</td><td>TensorOrbit收§6，性能数据标明公司自报</td></tr><tr><td>Pony.ai</td><td>有窗口内新条目</td><td>长沙道路测试许可收§7，测试与收费运营分开</td></tr><tr><td>NUVACORE</td><td>有窗口内新条目</td><td>拟融资收§8，以公司“正在敲定”口径为准</td></tr></tbody></table></div>\n<div class=\"table-wrap\"><table><thead><tr><th>Waymo</th><th>已直取；可读列表无窗口内新条目</th><th>最新路测稿11/25美西下午，对应11/26 UTC</th></tr></thead><tbody><tr><td>Tesla</td><td>日期不足</td><td>直取旧列表停留2024年，不能证明2026年完整性</td></tr><tr><td>Figure</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见9/30，结论仅限此列表</td></tr><tr><td>1X</td><td>日期不足</td><td>可读列表为7月及更早，不据此保证全站完整</td></tr><tr><td>NEURA</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/27 Aragon合作</td></tr><tr><td>Momenta</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/19 Munich</td></tr><tr><td>Embo</td><td>有窗口内新条目</td><td>11/30 Cortex首模，缺独立交叉核查而未选</td></tr><tr><td>Unitree</td><td>日期不足</td><td>返回5至8月旧列表，不能证明窗口完整性</td></tr><tr><td>WeRide</td><td>有窗口内新条目</td><td>11/30软件更新认证，未进入最终取舍</td></tr><tr><td>Riverlane</td><td>有窗口内新条目</td><td>11/30融资，AI产业关联不如通用CPU直接，未选</td></tr><tr><td>Accenture</td><td>未能直取有效当期列表</td><td>首页可读但仅季度财报占位，年度新闻入口失败</td></tr><tr><td>Kepler</td><td>未能直取有效当期列表</td><td>Newsroom入口失败，首页有融资信息，未深核AI直接增量</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>检索轮次</th><th>初始候选池线索数</th><th>最终收录</th></tr></thead><tbody><tr><td>政策与监管</td><td>至少2轮，英文2查询、中文2查询</td><td>5</td><td>3条；含从算力候选移入的出口合规</td></tr><tr><td>司法与诉讼</td><td>至少2轮，英文2查询、中文2查询</td><td>1，另补Comet线索</td><td>未核得日期及独立交叉来源均达标的窗口内硬新闻，未设正文板块</td></tr><tr><td>主要Labs与AI安全</td><td>至少2轮，英文2查询、中文2查询</td><td>5</td><td>1条</td></tr><tr><td>AI Agent与网络安全</td><td>至少2轮，英文2查询、中文2查询</td><td>4</td><td>1条</td></tr><tr><td>AI产品更新</td><td>至少2轮，英文2查询、中文2查询</td><td>7</td><td>2条</td></tr><tr><td>芯片与算力</td><td>至少2轮，英文2查询、中文2查询</td><td>3</td><td>1条</td></tr><tr><td>机器人与物理AI</td><td>至少2轮，英文2查询、中文2查询</td><td>4</td><td>1条</td></tr><tr><td>自动驾驶</td><td>至少2轮，英文2查询、中文2查询</td><td>2</td><td>1条</td></tr><tr><td>创业融资与并购</td><td>至少2轮，英文2查询、中文2查询</td><td>7</td><td>1条；金额低于$5亿，但通用CPU与Agent基础设施路线具有直接战略关联</td></tr></tbody></table></div>\n<ul><li>初始去重池38项先落盘，再放行逐条深核；随后补充TensorOrbit报告等线索。命中数指实际记录的事件线索，不是搜索引擎全网结果数，也不是合格新闻数。分组原始检索、巡检、逐条证据及审稿保存在研究目录。</li><li>TechCrunch 11/30及11/29日档未能直取，补读11月归档，逐一检查窗口附近标题；Popular重复不计新条目。The Verge AI及VentureBeat AI栏目已直接打开，VentureBeat当天可见内容为隐私验证分析而非独立发布；Reuters Technology、AP Technology与EC Press Corner列表未能直取，另取具体通讯社报道，不把单篇访问冒充完整列表扫描。</li><li>Techmeme River只用于召回并追溯原文，时间按UTC核对；美东11/30晚间不自动等于本期窗口。付费预览、搜索摘要及聚合转述不补造原文未确认的数字，通讯社转载不算两个独立调查。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>OpenAI印度版权案</td><td>11/30媒体报道对应11/21申请，未能核实当日是否首次公开或有新程序结果；保守剔除，不以报道日代替事件日</td></tr><tr><td>Comet集体诉讼</td><td>尚缺诉状首次递交或公开日期及独立原始来源交叉核对，未为补齐司法板块收录</td></tr><tr><td>OpenAI与Apple反诉、NVIDIA复职</td><td>已知旧事件，无本窗新裁决或任命增量时不重报</td></tr><tr><td>EDK II漏洞</td><td>CVE和上游修复10月已公开；仅收11/30首次披露的AI研究、验证及协调修复经过，明确区分发现、公开和更新交付时间</td></tr><tr><td>AWS Quick Docs</td><td>官方嵌入元数据发布时间为11/29 17:37 UTC，非30日首次发布；本期收30日扩展的Sheets、Slides及协作套件增量，正文不重复计Docs首发</td></tr><tr><td>NVIDIA合规</td><td>Fleet Intelligence于2025年已引入，本窗增量是非美新型云商强制使用及治理职责安排；覆盖10万颗为公司自报，不表示覆盖所有境外云商</td></tr><tr><td>NVIDIA以色列</td><td>总规模是计划分期部署，200MW是签约容量；不把未来GPU、签约电力和即时可用算力混为一谈</td></tr><tr><td>中国机器人出口规则</td><td>整机例外不自动延伸到软件技术；任一特性、关节双条件及基础研究例外分别处理，许可制不写成全面禁运</td></tr><tr><td>英国AI护栏</td><td>委员会与国际原则不等于全球强制标准；DWP攻击的AI属性为政府初步判断，不当作独立取证定案</td></tr><tr><td>NUVACORE融资</td><td>官方为正在敲定、Arm计划参与、估值待交割；与部分媒体“已完成”措辞冲突时以官方为准</td></tr><tr><td>TensorOrbit与长沙路测</td><td>仿真性能不是独立实测；道路测试许可不是已开放无人收费服务，既有全球车队数字不充当长沙新增车辆</td></tr><tr><td>Qwen-Audio-3.1-Live／Xiaomi Lens-0</td><td>官方日志分别可追溯至11/23及10月发布；30日宣传或转载不计首次可用</td></tr><tr><td>CloudRobo-WM1.2／光象融资</td><td>只见计划开放日、或报道回指此前已公布，未验证窗口内首次执行或披露，不收</td></tr><tr><td>Embo Cortex</td><td>官方新模型可读，但独立交叉来源不足，未为凑机器人条数收录</td></tr><tr><td>Bel-0</td><td>日期及双源核对通过，作为篇幅备选未选；线上演示共享服务端密钥、成本和速度口径必须保留，不宣传成已具备完整隐私条件的产品</td></tr><tr><td>其他候选</td><td>Credo未读到业绩原件；Missouri报告截止未取得结果；Altair等未完成AI战略关联核验；旧展会或旧融资不以新转载日期充数</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。TensorOrbit实验涉及OpenAI模型，条目已就地披露并引用外部来源；未独立复现实验。厂商性能、覆盖数量、预定部署及安全团队人数均按来源归属表述。</li><li>前两日正式归档缺失是实际去重限制，不代表不存在此前研究或其他渠道的报道。未能抓取和日期不足的列表逐项保留，不能由此断言各机构无更新。</li><li>所有正文逐条核对标题、可见字符数、加粗数据、来源链接与日期；新闻正文不承载完整采编过程，附录置于文末并默认收起。</li></ul></div></details>"
+    },
     {
       "id": "2026-11-28",
       "date": "2026-11-28",
