@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:13:21.715Z",
+  "generatedAt": "2026-12-03T01:20:23.689Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,177 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "label": "12月3日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月3日",
+      "summary": "- 🔥 Google升级实时语音模型：高思考档Tau Voice v2从65.1%升至79.6%，消费者分批开放、企业API仍待推出。\n- 🔥 Dots扩至Plus个人订阅：个人用户接入门槛从每月$100降至$20，美国用户的每笔Wallet购买仍须批准。\n- 🔥 Motional在Uber启动全无人商用：拉斯维加斯首批App可匹配车辆不足24辆，机场与高速不在服务内。\n- 🔥 Discovery Loop完成种子轮：融资$12亿，创始团队43人；自动改进循环进展为公司自报，尚无公开独立基准。",
+      "sections": [
+        "AI Labs",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "美方称AI未对加密构成立即普遍威胁",
+          "detail": "对云服务商、金融机构和关键基础设施运营者，官方应对方向是加快安全升级，而非据传闻认定现有加密已被攻破。ONCD、NSA与CISA于12/2发布联合声明，称美国前沿AI企业已负责披露影响部分在用密码系统安全的新发现；经与企业磋商，政府当前判断是尚无「立即且普遍」威胁。声明没有点名…",
+          "links": [
+            {
+              "label": "ONCD / NSA / CISA联合声明",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            },
+            {
+              "label": "Reuters（经RTÉ）",
+              "url": "https://www.rte.ie/news/business/2026/1202/1601472-ai-encryption-us/"
+            }
+          ],
+          "anchor": "美方称ai未对加密构成立即普遍威胁"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "📌 国会议员披露黄仁勋闭门访谈结果",
+          "detail": "问询将从公司合规承诺延伸到证词和留存记录，下一场公开听证已排在12/3，宣布新措施并未结束国会调查。众议院外交委员会在12/1美东晚结束访谈后，首次公开的会后说明落在12/2UTC窗口：委员会称Jensen Huang承认看过芯片转运报道，并未否认这类问题，但对Megaspee…",
+          "links": [
+            {
+              "label": "美国众议院外交委员会",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+            },
+            {
+              "label": "Reuters／Awani",
+              "url": "https://international.astroawani.com/global-news/nvidia-ceo-admitted-some-chips-were-diverted-china-us-lawmaker-says"
+            }
+          ],
+          "anchor": "国会议员披露黄仁勋闭门访谈结果"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Google语音模型首响降至0.39秒",
+          "detail": "高思考档的Tau Voice v2成绩从65.1%升至79.6%，改进不只在更早开口，复杂工具调用也能与对话并行。Google于12/2推出Gemini 4 Live及Live Translate，前者首段音频等待降至0.39秒，但这是公布评测中的首响指标，不能当作所有任务完成…",
+          "links": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            },
+            {
+              "label": "Android Authority",
+              "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/"
+            }
+          ],
+          "anchor": "google语音模型首响降至0-39秒"
+        },
+        {
+          "tag": "产品",
+          "impact": "高热",
+          "title": "🔥 OpenAI将Dots扩至$20月费Plus",
+          "detail": "面向个人订阅用户，持续运行的Agent最低门槛从每月$100降至$20，现有Plus用户无需为Dots另付费，免费用户尚无开放时间表。OpenAI于12/2宣布扩大Dots覆盖，并将Dots扩至欧洲经济区、英国和瑞士的相关付费方案用户；这次增量是正式扩围，不能把9月首发重新计入…",
+          "links": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+            }
+          ],
+          "anchor": "openai将dots扩至-20月费plus"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Meta限制未标注拟真AI内容推荐",
+          "detail": "创作者补上标签或申诉成功后，内容可以恢复推荐资格；标签本身不是限流处罚，省略披露才会触发新的分发限制。Meta在12/2更新政策，从当天开始让Instagram与Facebook上未标注的拟真AI图片、视频及音频退出推荐，部分反复违规账号也会受限。这是在已有标识机制上增加分发后…",
+          "links": [
+            {
+              "label": "Meta政策更新",
+              "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+            }
+          ],
+          "anchor": "meta限制未标注拟真ai内容推荐"
+        },
+        {
+          "tag": "芯片",
+          "impact": "关注",
+          "title": "Google扩充佐治亚能源与培训投入",
+          "detail": "这次可确认的增量是能源负担缓解与电工培训承诺，Columbia County园区及其投资规模此前已有地方协议披露。Google于12/2将佐治亚州能源影响资金扩大至$1,500 万，用于房屋节能改造前的修缮、能效升级等项目，并支持全州IBEW/NECA学徒培训中心，目标到203…",
+          "links": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+            },
+            {
+              "label": "WRDW / WAGT",
+              "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/"
+            }
+          ],
+          "anchor": "google扩充佐治亚能源与培训投入"
+        },
+        {
+          "tag": "机器人",
+          "impact": "资本",
+          "title": "Rangeview融$4,300万扩自动化铸造",
+          "detail": "现有工厂按公司口径已排满未来 2 年，新资金将用于完善El Segundo厂并筹建更大的第二处设施，而非宣布新产能已经投运。12/2，Rangeview 披露获 $4,300 万 A轮融资，由 Sequoia Capital 领投，扩充面向航空、国防及能源客户的自动化熔模铸造。…",
+          "links": [
+            {
+              "label": "Rangeview／GlobeNewswire（经WXOW）",
+              "url": "https://wxow.marketminute.com/article/gnwcq-2026-12-2-rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-us-manufacturing-capacity"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/rangeview-43m-series-a-sequoia-automated-foundry"
+            }
+          ],
+          "anchor": "rangeview融-4-300万扩自动化铸造"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Motional在Uber上线全无人载客",
+          "detail": "首批可在App上匹配的车辆不足 24 辆，服务不含机场和高速公路，扩张仍取决于下一代车型与硬件成本。12/2，Motional 在拉斯维加斯通过 Uber 启动不配车内安全员的商业载客服务，车型为 IONIQ 5，覆盖Strip赌场上下客区、市中心及购物区。用户申请普通网约车时…",
+          "links": [
+            {
+              "label": "Motional",
+              "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+            },
+            {
+              "label": "Reuters（经KFGO）",
+              "url": "https://kfgo.com/2026/12/02/hyundai-backed-motional-launches-driverless-robotaxis-on-uber-in-las-vegas/"
+            }
+          ],
+          "anchor": "motional在uber上线全无人载客"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Discovery Loop获$12亿种子融资",
+          "detail": "公司称已完成逾 5,000 轮 自动改进循环，但公开材料尚未提供独立性能基准或可供普遍使用的产品。12/2，Jeff Dean领导的 Discovery Loop 宣布完成超额认购的 $12 亿 种子轮，由Radical Ventures与Khosla Ventures领投，A…",
+          "links": [
+            {
+              "label": "Discovery Loop",
+              "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+            },
+            {
+              "label": "Reuters（经 Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html"
+            }
+          ],
+          "anchor": "discovery-loop获-12亿种子融资"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-03.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>Google升级实时语音模型</strong>：高思考档Tau Voice v2从<strong>65.1%</strong>升至<strong>79.6%</strong>，消费者分批开放、企业API仍待推出。</li><li>🔥 <strong>Dots扩至Plus个人订阅</strong>：个人用户接入门槛从每月<strong>$100</strong>降至<strong>$20</strong>，美国用户的每笔Wallet购买仍须批准。</li><li>🔥 <strong>Motional在Uber启动全无人商用</strong>：拉斯维加斯首批App可匹配车辆不足<strong>24辆</strong>，机场与高速不在服务内。</li><li>🔥 <strong>Discovery Loop完成种子轮</strong>：融资<strong>$12亿</strong>，创始团队<strong>43人</strong>；自动改进循环进展为公司自报，尚无公开独立基准。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"美方称ai未对加密构成立即普遍威胁\">美方称AI未对加密构成立即普遍威胁</h4>\n<p>对云服务商、金融机构和关键基础设施运营者，官方应对方向是加快安全升级，而非据传闻认定现有加密已被攻破。<strong>ONCD</strong>、<strong>NSA</strong>与<strong>CISA</strong>于12/2发布联合声明，称美国前沿AI企业已负责披露影响部分在用密码系统安全的新发现；经与企业磋商，政府当前判断是尚无「立即且普遍」威胁。声明没有点名具体公司、算法或已失守的系统，也没有公布新的强制迁移截止日。路透将此次表态置于Anthropic此前披露理论性密码研究的背景下，但该背景不能替代官方对个别技术漏洞的确认。政府同时扩大与AI开发商、云厂商、半导体企业及关键基础设施提供者的协作，推动数字基础设施更新。其边界是当前整体风险评估：既不证明所有系统长期安全，也不支持把研究进展直接写成可实施攻击。 <span class=\"inline-source\">（来源：<a href=\"https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf\" target=\"_blank\" rel=\"noreferrer\">ONCD / NSA / CISA联合声明</a> / <a href=\"https://www.rte.ie/news/business/2026/1202/1601472-ai-encryption-us/\" target=\"_blank\" rel=\"noreferrer\">Reuters（经RTÉ）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"国会议员披露黄仁勋闭门访谈结果\">📌 国会议员披露黄仁勋闭门访谈结果</h4>\n<p>问询将从公司合规承诺延伸到证词和留存记录，下一场公开听证已排在<strong>12/3</strong>，宣布新措施并未结束国会调查。众议院外交委员会在12/1美东晚结束访谈后，首次公开的会后说明落在12/2UTC窗口：委员会称<strong>Jensen Huang</strong>承认看过芯片转运报道，并未否认这类问题，但对Megaspeed交易、客户尽调等细节多次表示不记得。民主党议员Meeks在书面声明中使用了更强的NVIDIA芯片转运表述；Reuters转述其记者会时则保留不一定属于NVIDIA芯片的限定，两种口径不能拼成公司已承认违法。委员会还把合规职责追问指向总法律顾问<strong>Tim Teter</strong>。这是11/30公司合规计划之后的外部监督增量，详见12-01归档§1。对芯片客户而言，是否实际违反许可仍待文件和调查结论，议员会后说法不能替代裁决。 <span class=\"inline-source\">（来源：<a href=\"https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee\" target=\"_blank\" rel=\"noreferrer\">美国众议院外交委员会</a> / <a href=\"https://international.astroawani.com/global-news/nvidia-ceo-admitted-some-chips-were-diverted-china-us-lawmaker-says\" target=\"_blank\" rel=\"noreferrer\">Reuters／Awani</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"google语音模型首响降至0-39秒\">🔥 Google语音模型首响降至0.39秒</h4>\n<p>高思考档的Tau Voice v2成绩从<strong>65.1%</strong>升至<strong>79.6%</strong>，改进不只在更早开口，复杂工具调用也能与对话并行。Google于12/2推出Gemini 4 Live及Live Translate，前者首段音频等待降至<strong>0.39秒</strong>，但这是公布评测中的首响指标，不能当作所有任务完成耗时。两款模型分别面向实时交互和语音翻译，翻译覆盖<strong>70多种语言</strong>，并扩展声音选项与开发者主动视频能力。消费者端开始分批进入Gemini、Search Live和Translate；Live在Antigravity、AI Studio及Live API为预览，企业API仍标即将推出。开发者可为简单对话降低思考预算、为多步任务提高预算，但速度、推理质量与实际接入环境仍须分别验证。搭载新模型的智能眼镜计划在<strong>12/10</strong>上市，首批市场和各应用开放节奏不同，不能把发布模型写成所有终端同步可用。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noreferrer\">Google</a> / <a href=\"https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/\" target=\"_blank\" rel=\"noreferrer\">Android Authority</a>）</span></p>\n<h3 id=\"3-ai-产品更新\">3. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"openai将dots扩至-20月费plus\">🔥 OpenAI将Dots扩至$20月费Plus</h4>\n<p>面向个人订阅用户，持续运行的Agent最低门槛从每月<strong>$100</strong>降至<strong>$20</strong>，现有Plus用户无需为Dots另付费，免费用户尚无开放时间表。OpenAI于12/2宣布扩大<strong>Dots</strong>覆盖，并将Dots扩至欧洲经济区、英国和瑞士的相关付费方案用户；这次增量是正式扩围，不能把9月首发重新计入。用户可以授权它调用连接的邮箱、日历及网站处理任务，美国Plus与Pro用户还可使用Wallet，但每笔购买仍须本人审阅批准。移动端同步调整导航，把助手入口前置；独立邮箱地址和会议协助仍属后续能力，不能写成已全部交付。更低门槛扩大了后台任务型产品的潜在用户群，实际价值仍取决于接入权限、任务可靠性和用户对长期运行的控制。企业免费试用截至<strong>2027年1/13</strong>，次日起计费；由Dots启动的Codex与Work任务仍计入原有额度。 <span class=\"inline-source\">（来源：<a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\" target=\"_blank\" rel=\"noreferrer\">OpenAI</a> / <a href=\"https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<p>利益披露：本报告由OpenAI Codex生成；本条涉及OpenAI产品，依据OpenAI公告与The Verge外部报道，未独立测试产品。</p>\n<h4 class=\"entry-heading\" id=\"meta限制未标注拟真ai内容推荐\">Meta限制未标注拟真AI内容推荐</h4>\n<p>创作者补上标签或申诉成功后，内容可以恢复推荐资格；标签本身不是限流处罚，省略披露才会触发新的分发限制。Meta在12/2更新政策，从当天开始让<strong>Instagram</strong>与<strong>Facebook</strong>上未标注的拟真AI图片、视频及音频退出推荐，部分反复违规账号也会受限。这是在已有标识机制上增加分发后果，并非首次识别AI内容。看起来可能被误认成实拍的生成图片被纳入要求，轻微AI编辑、卡通或明显风格化作品仍有例外。发布前，Instagram和Edits会提示文件中检测到的AI信号，创作者仍须自行判断是否披露；Facebook相关页面标记也调整为<strong>AI-generated Page</strong>。对依赖推荐触达新受众的虚拟人物与商业账号，披露已直接影响获客入口。Meta承认检测会误报和漏报，因此推荐资格通知与复核机制仍是执行边界，不能把限推荐写成平台全面删帖。 <span class=\"inline-source\">（来源：<a href=\"https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/\" target=\"_blank\" rel=\"noreferrer\">Meta政策更新</a> / <a href=\"https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<h3 id=\"4-芯片与算力\">4. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"google扩充佐治亚能源与培训投入\">Google扩充佐治亚能源与培训投入</h4>\n<p>这次可确认的增量是能源负担缓解与电工培训承诺，Columbia County园区及其投资规模此前已有地方协议披露。<strong>Google</strong>于12/2将佐治亚州能源影响资金扩大至<strong>$1,500 万</strong>，用于房屋节能改造前的修缮、能效升级等项目，并支持全州IBEW/NECA学徒培训中心，目标到<strong>2030年</strong>培养超过<strong>2,700名</strong>新学徒。Google将上述举措与其既有数据中心项目一并对外说明；WRDW记者在当天现场采访了公司公共事务负责人、培训中心主管及供电方，核实新增社区与劳动力投入。对算力扩张而言，资金用途从购买设备延伸至当地电力负担与熟练工供给，但公告没有给出园区投运日、可用算力或用电容量。培训人数是公司目标，尚非新增持证电工或已填补岗位；配套承诺也不能当作园区已投入运营的证据。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/\" target=\"_blank\" rel=\"noreferrer\">Google</a> / <a href=\"https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/\" target=\"_blank\" rel=\"noreferrer\">WRDW / WAGT</a>）</span></p>\n<h3 id=\"5-机器人与物理-ai\">5. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"rangeview融-4-300万扩自动化铸造\">Rangeview融$4,300万扩自动化铸造</h4>\n<p>现有工厂按公司口径已排满未来 <strong>2 年</strong>，新资金将用于完善El Segundo厂并筹建更大的第二处设施，而非宣布新产能已经投运。12/2，<strong>Rangeview</strong> 披露获 <strong>$4,300 万</strong> A轮融资，由 <strong>Sequoia Capital</strong> 领投，扩充面向航空、国防及能源客户的自动化熔模铸造。其流程从数字文件打印工装，再让机器人参与熔炼和后加工；每次浇注的数据回流模型，改进制造控制。与只向工厂出售设备不同，公司交付的是可承受高温的金属铸件，潜在需求包括为数据中心供电的燃气轮机零件。团队称可把首件交付从数月缩短至数周，但未公布统一产量、良率或成本对照，不能外推为所有零件固定提速。第二处工厂能否复制现有流程及质量控制，将决定软件与自动化能否转成持续供应能力。 <span class=\"inline-source\">（来源：<a href=\"https://wxow.marketminute.com/article/gnwcq-2026-12-2-rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-us-manufacturing-capacity\" target=\"_blank\" rel=\"noreferrer\">Rangeview／GlobeNewswire（经WXOW）</a> / <a href=\"https://thenextweb.com/news/rangeview-43m-series-a-sequoia-automated-foundry\" target=\"_blank\" rel=\"noreferrer\">The Next Web</a>）</span></p>\n<h3 id=\"6-自动驾驶\">6. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"motional在uber上线全无人载客\">🔥 Motional在Uber上线全无人载客</h4>\n<p>首批可在App上匹配的车辆不足 <strong>24 辆</strong>，服务不含机场和高速公路，扩张仍取决于下一代车型与硬件成本。12/2，<strong>Motional</strong> 在拉斯维加斯通过 <strong>Uber</strong> 启动不配车内安全员的商业载客服务，车型为 <strong>IONIQ 5</strong>，覆盖Strip赌场上下客区、市中心及购物区。用户申请普通网约车时可能被匹配，无须额外加价，也可拒绝并改乘人工驾驶车辆；这与能直接预订指定品牌的产品不同。公司与Uber此前开展的是有人监督的试点，本次新增量是撤去安全员后的收费运营。CEO Laura Major向Reuters表示，远程人员可以给出避开某条道路等指引，但不会远程驾驶车辆；她同时称商业化盈利仍是行业尚未解决的问题。对Uber，这增加了平台内可匹配的无人车供给；对Motional，能否持续降低设备成本并扩大服务范围，比宣布上线本身更影响后续经营。 <span class=\"inline-source\">（来源：<a href=\"https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas\" target=\"_blank\" rel=\"noreferrer\">Motional</a> / <a href=\"https://kfgo.com/2026/12/02/hyundai-backed-motional-launches-driverless-robotaxis-on-uber-in-las-vegas/\" target=\"_blank\" rel=\"noreferrer\">Reuters（经KFGO）</a>）</span></p>\n<h3 id=\"7-创业融资与并购\">7. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"discovery-loop获-12亿种子融资\">🔥 Discovery Loop获$12亿种子融资</h4>\n<p>公司称已完成逾 <strong>5,000 轮</strong> 自动改进循环，但公开材料尚未提供独立性能基准或可供普遍使用的产品。12/2，Jeff Dean领导的 <strong>Discovery Loop</strong> 宣布完成超额认购的 <strong>$12 亿</strong> 种子轮，由Radical Ventures与Khosla Ventures领投，Alphabet、Lightspeed等参与。公司在8月成立，本次新增量是融资完成及研发进展，并非团队当天首次亮相；目前创始团队为 <strong>43 人</strong>。其目标是让AI在机器学习、科学与工程中提出修改、运行实验，再依据结果改进模型及基础设施，为此自建版本控制、分布式文件系统、集群调度与协作代码环境。资金主要支持招募人才与计算资源，早期成果已向少数公司展示；这些都是公司披露，不能把循环次数等同于已取得科学发现。与训练单个模型相比，这一轮押注的是实验与迭代体系，最终仍要用外部可检验的任务成果证明投入产生了什么。 <span class=\"inline-source\">（来源：<a href=\"https://www.discoveryloop.com/blog/our-seed-round/\" target=\"_blank\" rel=\"noreferrer\">Discovery Loop</a> / <a href=\"https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html\" target=\"_blank\" rel=\"noreferrer\">Reuters（经 Yahoo Finance）</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>12/3美东10:00</strong> — Jensen Huang计划出席参议院银行委员会公开听证，核对出口管制证词与此前闭门访谈会后说法；此时对应北京时间12/3 23:00（详见§1）。</li><li><strong>12/10</strong> — 搭载Gemini 4 Live与Live Translate的Google智能眼镜计划上市；核对首批美国、韩国市场的实际销售与功能范围（详见§2）。</li><li><strong>2027年1/13至1/14</strong> — Dots企业免费试用结束并开始计费；核对企业部署与额度口径，Codex和Work任务仍计原有额度（详见§3）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-03 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-02 00:00 至 2026-12-03 00:00</td></tr><tr><td>对应北京时间</td><td>12/2 8:00 至 12/3 8:00</td></tr><tr><td>归档比对</td><td>12/1正式稿在源目录与仓库均存在并已全文比对；12/2正式稿在两处均缺失，无法完成该期已发表内容去重，不把研究底稿当成已发布归档</td></tr><tr><td>已刊去重</td><td>12/1已收中国出口管制、NVIDIA合规、英国AI委员会、Anthropic延后预训练、EDK II研究披露、Quick套件、Siri新闻授权、以色列GPU、TensorOrbit、长沙路测与Nuvacore拟融资。本期不重报；NVIDIA仅收会后监督增量，标📌并回指12-01归档§1</td></tr><tr><td>前刊跟踪</td><td>12/1前刊的Quick Docs“12月内”窗口仍在进行。已重新打开AWS原文，仍为申请获批后从12月接入，未核实统一开放或全部申请交付，未写成已全面可用；12/9英国计划、12/29出口规则和2027年1月预训练均未到期。12/2缺档，无法核查该期独有跟踪事项</td></tr><tr><td>跟踪与排序</td><td>共9条、7个板块；先列政府风险评估与国会监督，随后为模型、产品、算力配套、物理自动化、全无人商用和研究融资。同一融资不跨机器人与资本板块重复计数</td></tr><tr><td>后续节点</td><td>仅列已明确排期的听证、硬件上市和企业计费变化；后两项跨周，年份及适用对象分别注明，不为满足数量编造短期验证点</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>已直取；可读列表无窗口内新条目</td><td>可见列表最新11/20，仅代表该入口；另取RSP页面，12/2公开的内部审查摘录因缺独立二源未选</td></tr><tr><td>OpenAI News</td><td>有窗口内新条目</td><td>12/2需求研究、Salesforce合作和Dots扩展；Dots收§3，其余未选</td></tr><tr><td>Google DeepMind Blog</td><td>有窗口内新条目</td><td>12月模型卡后直接核对单篇日级日期；Gemini 4 Live与Live Translate收§2</td></tr><tr><td>Google Blog</td><td>日期不足</td><td>主推卡与部分条目无完整日级日期，不凭首页断言无更新；已另核模型及佐治亚单篇收§2、§4</td></tr><tr><td>Meta AI Blog</td><td>日期不足</td><td>返回截至7月旧列表，不能据此判断12月完整性</td></tr><tr><td>Meta Newsroom及政策原文</td><td>有窗口内新条目与旧页新增更新</td><td>Newsroom有12/2交友资料功能；标签政策旧页明确新增12/2 8:00AM PT更新，收§3，不将2024首发或12/3修改时间当本次增量日期</td></tr><tr><td>xAI News</td><td>已直取；重定向后的可读列表未见窗口内新条目</td><td>当前转至SpaceXSI新闻，最新可见10/22，结论不外推到其他产品渠道</td></tr><tr><td>Microsoft公司博客</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/17，仅限该列表</td></tr><tr><td>NVIDIA Newsroom</td><td>有窗口内新条目</td><td>12/2 Genesis Mission周年对话及Agent Safety Panel博客可读，未将周年讨论当新芯片交付</td></tr><tr><td>Claude Code Releases</td><td>有窗外新版本；窗口内独立增量未核足</td><td>最新12/3 00:17 UTC已超窗口，未将其算作12/2发布</td></tr><tr><td>Cursor Changelog</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/6，不代替其他品牌及公告渠道</td></tr><tr><td>GitHub Blog</td><td>有窗口内新条目</td><td>实际重定向至blog.github.com，12/2文章可见，未入最终选题</td></tr><tr><td>GitHub Changelog</td><td>有窗口内新条目</td><td>12/2模型token统计、账单窗口及用户ID等；功能细项未分拆成多条新闻</td></tr><tr><td>DeepSeek更新日志</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/13</td></tr><tr><td>Qwen Blog</td><td>未能直取有效列表</td><td>空页，不判断无新条目</td></tr><tr><td>智谱</td><td>日期不足</td><td>重定向英文产品页，未取得完整当期日期列表</td></tr><tr><td>Moonshot研究博客</td><td>已直取；可读研究列表无窗口内新条目</td><td>最新可见10/24，不代表所有产品渠道</td></tr><tr><td>MiniMax News</td><td>未能直取有效列表</td><td>仅导航、产品与页脚，无日期列表</td></tr><tr><td>字节Seed Blog</td><td>未能直取有效列表</td><td>空页，不判断无新条目</td></tr><tr><td>White House</td><td>有窗口内新条目</td><td>网页抓取返回导航不足，普通HTTP已取得完整列表；12/2纪念、签署法案及活动条目未选。另直接读取密码联合声明PDF，收§1</td></tr><tr><td>Federal Register按日目录</td><td>未能直取有效列表</td><td>网页抓取失败，普通HTTP进入验证页，未把验证页当作目录</td></tr><tr><td>Federal Register公检</td><td>有窗口内新条目</td><td>已读12/2特别及常规公检标题，未选出本窗口独立AI硬新闻；公检不等于当日生效或首次宣布</td></tr><tr><td>欧盟委员会Press Corner</td><td>未能直取有效列表</td><td>网页抓取零可读行，普通HTTP亦无有效列表</td></tr><tr><td>NHTSA</td><td>有窗口内新条目（非AI）</td><td>12/2 Ford一氧化碳召回；自动紧急制动相关延期为11/24旧闻，未选</td></tr><tr><td>FTC</td><td>有窗口内新条目（非AI）</td><td>12/2乙醇市场报告及此前项目可见，未核得可收本期AI增量</td></tr><tr><td>SEC新闻稿</td><td>有窗口内新条目（非本期AI）</td><td>12/2投顾代理投票指南可读，不代表EDGAR所有公司文件均无AI披露</td></tr><tr><td>中国网信办发布列表</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/27，仅限本次所读列表</td></tr><tr><td>工信部</td><td>有窗口内新条目</td><td>中小企业AI应用参考读本、“智赋万企”与数智化评测等；未完成原件首披及独立交叉核查，未选</td></tr><tr><td>NVIDIA投资者关系</td><td>未能直取有效列表</td><td>访问403，不判断无财务更新</td></tr><tr><td>Marvell投资者关系</td><td>已直取；可读列表无窗口内新条目</td><td>最新12/1财报与交易信息，不能改写为12/2首披</td></tr><tr><td>Snowflake投资者关系与公司新闻</td><td>有窗口内新财报；入口访问不稳定</td><td>初次列表访问失败或只显示旧项，补查已取得12/2 Q3原件及演示PDF；本轮未读到独立财报报道，未收。Azure合作公告原日期12/1，不作为12/2新合同</td></tr><tr><td>HPE Newsroom</td><td>有窗口内新条目</td><td>12/2 AMD合作及主权云等可见；AMD正文与较早HTML时间冲突，保守未选；其余未入最终选题</td></tr><tr><td>美国众议院外交委员会</td><td>有窗口内新披露</td><td>会后说明页面标12/1美东，HTML首发12/1 21:35:40−05:00，即12/2 02:35:40 UTC；收§1，区分议员说法和调查定论</td></tr><tr><td>美国参议院银行委员会</td><td>已直取明确排期</td><td>12/3美东10:00公开听证及证人名单，列入跟踪，不当作已经举行</td></tr><tr><td>Waymo Blog</td><td>已直取；可读列表无窗口内新条目</td><td>可见最新12/1，AMD合作不换日重报</td></tr><tr><td>Tesla Blog</td><td>日期不足</td><td>主要返回2024年及更早，不能判断当期完整性</td></tr><tr><td>Pony.ai IR</td><td>已直取；可读列表无窗口内新条目</td><td>最新11/30长沙测试许可，不重报</td></tr><tr><td>WeRide Press</td><td>已直取；可读列表无窗口内新条目</td><td>最新11/30软件更新认证，不重报</td></tr><tr><td>Baidu IR</td><td>未能直取</td><td>不作无新判断</td></tr><tr><td>Unitree News</td><td>日期不足</td><td>返回5—8月旧列表，窗口覆盖不足</td></tr><tr><td>Figure News</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见9/30，仅限本入口</td></tr><tr><td>1X Discover</td><td>日期不足</td><td>抓取主要6—7月旧项，窗口覆盖不足</td></tr><tr><td>NEURA News</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/27 Aragon合作</td></tr><tr><td>Alps Alpine News</td><td>已直取；可读列表无窗口内新条目</td><td>最新12/1触觉展示预告；没有新执行事实，不以展会首日换日重报</td></tr><tr><td>Yaskawa Newsrelease</td><td>已直取；可读列表无窗口内新条目</td><td>最新可见11/30 IR条目</td></tr><tr><td>Motional News</td><td>有窗口内新条目</td><td>12/2全无人Uber商用公告，收§6</td></tr><tr><td>Uber Newsroom</td><td>地区重定向；已另取美国入口</td><td>默认澳洲入口不代表美国；美国列表未列本次合作，采用Motional原始公告与Reuters采访</td></tr><tr><td>Discovery Loop Blog</td><td>有窗口内新条目</td><td>12/2融资完成收§7；8/5公司成立是旧事</td></tr><tr><td>Rangeview公司与发布者归档</td><td>有窗口内新条目</td><td>公司首页仍以7—8月旧合同为主；发布者归档与完整公司发布稿12/2融资可读，收§5，新闻稿载体不算独立第二来源</td></tr><tr><td>Sunrise Robotics</td><td>日期不足</td><td>主页无完整日期列表；融资独立报道可追至12/1，未收</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>检索覆盖</th><th>深核前初始线索数</th><th>最终收录</th></tr></thead><tbody><tr><td>政策与监管</td><td>至少2轮，2条英文及2条中文日期查询</td><td>4</td><td>2条；会后监督为初池后补充并重新核实</td></tr><tr><td>司法与诉讼</td><td>至少2轮，2条英文及2条中文日期查询</td><td>3</td><td>未核得首披在窗内且满足双源的独立裁决，不设正文板块</td></tr><tr><td>主要Labs与AI安全</td><td>至少2轮，2条英文及2条中文日期查询</td><td>6</td><td>1条</td></tr><tr><td>AI Agent与网络安全</td><td>至少2轮，2条英文及2条中文日期查询</td><td>4</td><td>单独安全候选为旧披露或日期不足；Dots作为产品只计一次，未设独立Agent板块</td></tr><tr><td>AI产品更新</td><td>至少2轮，2条英文及2条中文日期查询</td><td>5</td><td>2条</td></tr><tr><td>芯片与算力</td><td>至少2轮，2条英文及2条中文日期查询</td><td>9</td><td>1条，仅讲能源资金与电工培训新承诺，不重报既有园区投资额</td></tr><tr><td>机器人与物理AI</td><td>至少2轮，2条英文及2条中文日期查询</td><td>5</td><td>1条；同场Cinnamon2线索合并，不拆条</td></tr><tr><td>自动驾驶</td><td>至少2轮，2条英文及2条中文日期查询</td><td>3</td><td>1条</td></tr><tr><td>创业融资与并购</td><td>至少2轮，2条英文及2条中文日期查询</td><td>6</td><td>1条；Rangeview只计物理自动化，不再计融资板块</td></tr></tbody></table></div>\n<ul><li>九个板块共完成至少36条英中文日期查询后，先登记46项候选线索，保守合并同场机器人线索后为45项，再进入逐条深核；后续追加的国会会后披露单独核实。数量是已登记线索，包含待剔除和旧闻候选，不是合格新闻数，也不是搜索引擎全网命中数。</li><li>TechCrunch 12/2、12/1日档及12月月档均尝试直取；普通HTTP日档与月档均403，未声称完成不可读页面的全部标题扫描。The Verge AI与VentureBeat AI已直接打开并检查12/2附近所有可见标题；VentureBeat合作方旧卡片与8月材料不算当日更新。Reuters Technology、AP Technology与EC Press Corner未能取得有效列表，改核具体通讯社原文与独立报道，不能据此保证完整召回。</li><li>补读Techmeme River完整公开列表，逐项追溯原文；聚合只用于线索，不算独立第二来源。美东12/1晚的披露须换算UTC；12/2美东19时后的索引可能已超本期窗口，未核出更早首披者不收。</li><li>普通HTTP与网页抓取可读性不同：部分StreetInsider通讯社稿直开403，后已改用普通HTTP可读的RTÉ与KFGO完整Reuters稿，并核对为同一署名原文；未将摘要当全文。Rangeview采用可读的WXOW/MarketMinute公司发布稿载体。正文18个来源链接均已普通HTTP取得200响应；Fortune及Bloomberg付费内容不用于补全未读事实，转载同一通讯社稿不算两个独立来源。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Google佐治亚园区$170亿</td><td>金额此前已见8/26地方协议及9月官方经济影响报告，不作为12/2新投资，更不标🔥。仅收当天新增能源资金与培训承诺；2,700人是2030目标，不是现有持证电工</td></tr><tr><td>NVIDIA会后披露</td><td>采用首次会后说明的UTC时间，不沿用报道URL日期或存在矛盾的时区元数据。多数党说明、Meeks书面声明与Reuters记者会转述强弱不同，正文逐一保留归属，不能合成为公司已认定违法。补充原件：Meeks声明；公开听证排期</td></tr><tr><td>密码联合声明</td><td>当前没有立即且普遍威胁，不等于永久安全或所有系统无风险；协作升级方向不写成新增强制迁移期限，不用理论研究推出已实施的通用攻击</td></tr><tr><td>Gemini 4 Live</td><td>65.1%与79.6%为Google公布的高思考档Tau Voice v2原始值，不沿用二手“提升14%”；0.39秒是首响，不能当全任务耗时。翻译语言范围、预览、企业即将提供和眼镜计划分开写</td></tr><tr><td>Dots</td><td>$100→$20限定个人订阅门槛；地区扩围的是Dots功能，不是ChatGPT付费方案首次进入当地。独立邮箱和会议协助仍未全部交付，Wallet逐笔审批；企业试用结束日来自官方原文，临时额度不写成无限使用</td></tr><tr><td>Meta标签</td><td>2024旧URL中有明确12/2新政策段落。未标注拟真内容退出推荐不等于全面删帖；标签本身不惩罚分发，轻微编辑与明显风格化内容有例外，误判仍可复核</td></tr><tr><td>Motional</td><td>不足24辆指App可匹配首批商业车辆，不用包含测试车的年末数百辆替代；远程指导不等于远程驾驶。新量为撤去车内安全员的收费运营，不重报有人试点</td></tr><tr><td>Rangeview</td><td>工厂两年排单、交付速度与扩厂均保留公司归属；第二厂未投运。具体陶瓷/配比工艺另查投资者原文后，正文收窄为所附公司发布稿与TNW均覆盖的工装、机器人及数据回流，不把工装打印写成直接打印金属零件。7—8月旧合同不当新融资日的新合同</td></tr><tr><td>Discovery Loop</td><td>8月成立与12/2融资完成分开；$12亿换算已核对。逾5,000轮为公司自报迭代次数，43人是创始团队规模，不代表43位共同创始人；循环次数不等于科学发现或独立测试成绩</td></tr><tr><td>Anthropic RSP与内部审查</td><td>RSP 3.4版本可追至7/8，不能将规则修改写成12/2新生效。12/2首次公开8月内部审查摘录虽属新披露，缺独立第二来源，未收；不将审查写成当天发生新事故</td></tr><tr><td>Docker、Muse及SDK安全线索</td><td>Docker漏洞首披与修复为11/30；Muse研究11/19—24已公开，Agents SDK相关修复12/1已发布；没有窗口内实质新量，剔除</td></tr><tr><td>Anthropic诉讼、Doe v xAI</td><td>修正期限不是实际新提交结果；旧命令及程序通知未核得新的实体裁决，不为了司法覆盖收旧闻</td></tr><tr><td>AMD/HPE与Siemens蓝图</td><td>AMD正文12/2与HTML 12/1 20:34 UTC冲突，未取得足以排除前日公开的证据，保守剔除；Siemens 100MW原公告12/1，不收12/2转载</td></tr><tr><td>Snowflake与Marvell</td><td>Snowflake当期财报原件已取得，但可读独立二源不足，未收；Azure合作原公告12/1，不能作为12/2新合同。Marvell本次结果12/1已披露，未换日重报</td></tr><tr><td>其他物理AI与融资候选</td><td>Xiaomi U1、Cinnamon2、西松试验、Tesla Miami等未完成首披及独立双源；Sunrise、AgiBot、Waymo×AMD、Kernel、TerraFirma均可追至12/1或更早。Ora、OceanBase、Chaos及Character.AI未进入本期最终选择，不据此断言没有新闻，洽谈不写成完成融资</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。Dots涉及OpenAI产品，已就地披露并列公司公告与外部独立报道；未独立测试产品、复现模型评测、验证工厂良率或检验自动驾驶安全性能。</li><li>性能、资金用途、排单、培训目标、迭代次数与预期可用性均按来源归属表述；两篇独立报道不等于两项独立实验。缺12/2正式归档及若干列表访问失败，是实际去重与召回限制。</li><li>新闻窗口固定按UTC核对，不以当前时刻滚动扩大范围。正文9条均已逐条计数、核对加粗数据与首披证据，并经交叉审稿；所有采编过程放在文末默认收起的附录中。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-01",
       "date": "2026-12-01",
