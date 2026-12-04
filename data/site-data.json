@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:20:23.689Z",
+  "generatedAt": "2026-12-04T01:19:39.002Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,212 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "label": "12月4日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月4日",
+      "summary": "- 🔥 BAAJA能源许可改革签署成法：数据中心新增供电成本不得转嫁给非算力用户；FERC须在90天内修订政策声明并发布拟议规则。\n- 🔥 欧盟初步认定Meta诈骗广告治理不足：尚未开罚，若最终确认违规，DSA罚款上限可达全球年营业额的6%。\n- 🔥 MiniMax发布M4，权重仍待开放：总参数2.74万亿、每次激活660亿，当前先经API及订阅调用。\n- 🔥 DeepSeek为前沿权重设发布门槛：政策分4类风险、3档能力，不等于停止全部开放权重发布。\n- 🔥 Cognition完成新一轮融资：金额逾$30亿、投后估值$780亿；收入运行率与全年已实现收入分别看待。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 特朗普签署BAAJA能源许可法",
+          "detail": "数据中心的新增供电成本不得转嫁给居民等非算力用户，提前退出供电合约也不能免除尚未回收的增量成本。12/3，Donald Trump将H.R.2347所载的BAAJA能源许可改革签署成法；该法以原有税法议案为载体，最终文本同时纳入环境许可、能源设施与输电改革。法律要求FERC在成…",
+          "links": [
+            {
+              "label": "美国国会最终送签法案（GovInfo）",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc"
+            }
+          ],
+          "anchor": "特朗普签署baaja能源许可法"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "📌 黄仁勋出席公开听证，参院要求保全记录",
+          "detail": "公司须在12/10前书面确认已下达记录保全令，调查已从听取解释推进到保存证据。12/3，Jensen Huang按前期预告出席参议院银行委员会公开听证；据AP会场报道，他承认NVIDIA产品存在被走私至中国的情况，同时维持公司未向其认为会转运的客户出售受限产品的说法。主席Tim…",
+          "links": [
+            {
+              "label": "美国参议院银行委员会主席保全信",
+              "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+            }
+          ],
+          "anchor": "黄仁勋出席公开听证-参院要求保全记录"
+        },
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 欧盟初认Meta未充分阻止诈骗广告",
+          "detail": "若初步结论最终获确认，罚款上限可达全球年营业额的6%，但公司仍有答辩机会，尚非已开罚。欧委会于12/3就Meta发布DSA初步调查结果，认为Facebook与Instagram没有充分评估并缓解诈骗广告风险，尤其是用AI生成或篡改公众人物形象、虚构投资获利的广告。调查称数百万条…",
+          "links": [
+            {
+              "label": "欧盟委员会",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+            },
+            {
+              "label": "Anadolu通讯社",
+              "url": "https://www.aa.com.tr/en/europe/-eu-says-meta-failed-to-protect-facebook-instagram-users-from-scam-advertisements/4146962"
+            }
+          ],
+          "anchor": "欧盟初认meta未充分阻止诈骗广告"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 MiniMax发布2.74万亿参数M4",
+          "detail": "权重尚未开放下载，开发者现阶段先通过API及订阅产品调用，不能把模型发布当成已可私有化部署。12/3，MiniMax推出M4，官方给出的总参数为2.74万亿、每次激活660亿，上下文为100万token，面向长程编程、Agent及多模态任务。公司以稀疏注意力和将部分KV缓存移至…",
+          "links": [
+            {
+              "label": "MiniMax官方技术仓库",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+            },
+            {
+              "label": "TNW（引Bloomberg）",
+              "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+            }
+          ],
+          "anchor": "minimax发布2-74万亿参数m4"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 DeepSeek为前沿权重设置安全门槛",
+          "detail": "达到全球前沿水平的模型不再自动获得公开下载资格，但这不等于公司已经停止所有开放权重发布。12/3，DeepSeek对外公布系统性风险管理政策摘要，将网络攻击、化学生物威胁、有害操纵和失控列为4类风险，并按各领域能力分成3档，不只看综合榜单排名。低于最强开放权重参照的模型可走发布…",
+          "links": [
+            {
+              "label": "DeepSeek政策原文",
+              "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+            },
+            {
+              "label": "Reuters（经MarketScreener）",
+              "url": "https://www.marketscreener.com/news/china-s-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount-ce7851dddf88f420"
+            }
+          ],
+          "anchor": "deepseek为前沿权重设置安全门槛"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "📌 Cloudflare将抗量子迁移提前两年",
+          "detail": "已有加密覆盖率不能代表身份认证链也已升级：公司自报73%浏览器连接使用抗量子加密，但仍依赖传统证书确认对端身份。Cloudflare在12/3将全部产品及内部基础设施的迁移目标从2029年提前至2027年，新增量是企业执行路线图，政府前一日风险评估详见12-03归档§1。公司称…",
+          "links": [
+            {
+              "label": "Cloudflare",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
+            },
+            {
+              "label": "AP（经The Herald Review）",
+              "url": "https://www.theheraldreview.com/business/article/tech-companies-back-us-call-to-upgrade-encryption-22562202.php"
+            }
+          ],
+          "anchor": "cloudflare将抗量子迁移提前两年"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Google推出Pillowfort游戏共创工具",
+          "detail": "完整项目可导出为ZIP继续开发，当前链接分享与未来接入Playground是不同阶段，创作者不必把成果只留在聊天窗口。Google Labs于12/3推出Pillowfort实验画布，基于Gemini 4帮助用户制作可玩的2D及3D游戏；可从设想、手绘草图、自有素材或社区作品改…",
+          "links": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+            }
+          ],
+          "anchor": "google推出pillowfort游戏共创工具"
+        },
+        {
+          "tag": "芯片",
+          "impact": "资本",
+          "title": "Majestic称获逾$6亿服务器订单",
+          "detail": "供货仍排在2027年，这批订单尚不能当成已确认收入或已运行的客户产能。Majestic Labs于12/3宣布，其以大容量内存为核心的Prometheus服务器已获超过$6亿客户订单，采购方包括规划下一代部署的AI基础设施运营商；公司未公开客户名单，Globes记者同日另作报道…",
+          "links": [
+            {
+              "label": "Majestic Labs／Business Wire",
+              "url": "https://www.businesswire.com/news/home/20261203125247/en/Majestic-Labs-Lands-Over-%24600-Million-in-Customer-Orders-as-Prometheus-Outperforms-Leading-Servers-for-Agentic-AI-Workloads"
+            },
+            {
+              "label": "Globes",
+              "url": "https://en.globes.co.il/en/article-nvidia-rival-majestic-labs-reports-600m-orders-for-ai-server-1001566196"
+            }
+          ],
+          "anchor": "majestic称获逾-6亿服务器订单"
+        },
+        {
+          "tag": "机器人",
+          "impact": "关注",
+          "title": "Mistral开放碰撞物理模型预览",
+          "detail": "可下载权重计划在 2027 年 1 月 才发布，目前先向伙伴和客户提供早期预览，不能把演示当成安全认证工具。12/3，Mistral 推出Crash Dynamics，别名 Crashtral，用于预测整车正面碰撞中的结构变形。其最大版本为 15 亿参数，预训练使用4万次整车模…",
+          "links": [
+            {
+              "label": "Mistral",
+              "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+            },
+            {
+              "label": "Reuters（经 Yahoo）",
+              "url": "https://tech.yahoo.com/ai/deals/articles/mistral-unveils-ai-model-car-140306019.html"
+            }
+          ],
+          "anchor": "mistral开放碰撞物理模型预览"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Ford将新辅助驾驶硬件标配Fathom",
+          "detail": "硬件随车标配，但启用辅助驾驶的订阅或买断费用尚未公布，基础车价也不包含 $1,595 运费。12/3，Ford 详述由Latitude AI开发的新一代系统，将首先用于计划 2027 年 上市、起价 $28,350 的Fathom电动皮卡。它以摄像头和雷达配合自训驾驶模型，首发…",
+          "links": [
+            {
+              "label": "Ford",
+              "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-fathom-latitude-ai-advanced-driving-system"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
+            }
+          ],
+          "anchor": "ford将新辅助驾驶硬件标配fathom"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Cognition融逾$30亿",
+          "detail": "公司自报年化收入运行率已从9月近 $9 亿 升至逾 $14 亿，这一口径不是已确认的全年收入。12/3，Cognition 宣布融资超过 $30 亿，投后估值$780亿，由Founders Fund、General Catalyst、Lightspeed、Khosla Vent…",
+          "links": [
+            {
+              "label": "Cognition",
+              "url": "https://cognition.com/blog/cognition-at-78b"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
+            }
+          ],
+          "anchor": "cognition融逾-30亿"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-04.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>BAAJA能源许可改革签署成法</strong>：数据中心新增供电成本不得转嫁给非算力用户；FERC须在<strong>90天</strong>内修订政策声明并发布拟议规则。</li><li>🔥 <strong>欧盟初步认定Meta诈骗广告治理不足</strong>：尚未开罚，若最终确认违规，DSA罚款上限可达全球年营业额的<strong>6%</strong>。</li><li>🔥 <strong>MiniMax发布M4，权重仍待开放</strong>：总参数<strong>2.74万亿</strong>、每次激活<strong>660亿</strong>，当前先经API及订阅调用。</li><li>🔥 <strong>DeepSeek为前沿权重设发布门槛</strong>：政策分<strong>4类</strong>风险、<strong>3档</strong>能力，不等于停止全部开放权重发布。</li><li>🔥 <strong>Cognition完成新一轮融资</strong>：金额逾<strong>$30亿</strong>、投后估值<strong>$780亿</strong>；收入运行率与全年已实现收入分别看待。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"特朗普签署baaja能源许可法\">🔥 特朗普签署BAAJA能源许可法</h4>\n<p>数据中心的新增供电成本不得转嫁给居民等非算力用户，提前退出供电合约也不能免除尚未回收的增量成本。12/3，Donald Trump将<strong>H.R.2347</strong>所载的<strong>BAAJA</strong>能源许可改革签署成法；该法以原有税法议案为载体，最终文本同时纳入环境许可、能源设施与输电改革。法律要求<strong>FERC</strong>在成法后<strong>90天</strong>内修订输电定价政策声明并发布拟议规则，明确算力负荷承担相应增量成本，同时扩大联邦对跨州输电项目的选址、审批与规划权限。改革还调整环境审查和许可诉讼规则，影响数据中心所依赖的电源、线路及其他基础设施建设。增量是总统签署，不是重报此前众院表决；但签署不代表所有电网项目已获批，也不保证居民电价立即下降。后续成本如何核定及项目如何接网，仍取决于联邦与州层面的实施规则和具体监管程序。 <span class=\"inline-source\">（来源：<a href=\"https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf\" target=\"_blank\" rel=\"noreferrer\">美国国会最终送签法案（GovInfo）</a> / <a href=\"https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc\" target=\"_blank\" rel=\"noreferrer\">AP</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"黄仁勋出席公开听证-参院要求保全记录\">📌 黄仁勋出席公开听证，参院要求保全记录</h4>\n<p>公司须在<strong>12/10</strong>前书面确认已下达记录保全令，调查已从听取解释推进到保存证据。12/3，<strong>Jensen Huang</strong>按前期预告出席参议院银行委员会公开听证；据AP会场报道，他承认NVIDIA产品存在被走私至中国的情况，同时维持公司未向其认为会转运的客户出售受限产品的说法。主席<strong>Tim Scott</strong>当日签发保全信，要求公司、董事会、管理层及相关人员保存<strong>2023/1/1</strong>以来涉及Megaspeed等交易方的出口许可、客户尽调、禁售名单及政府沟通记录，并暂停公司设备和用于公司业务的个人设备自动删除。信中还涵盖内部调查结果与董事会会议记录。这是前刊「本周值得盯」的已发生结果，详见12-03归档§1；公开证词和保全要求都不等同于已经认定出口违法，也不能把泛指存在走私改写成承认某一笔客户交易违法。 <span class=\"inline-source\">（来源：<a href=\"https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf\" target=\"_blank\" rel=\"noreferrer\">美国参议院银行委员会主席保全信</a> / <a href=\"https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634\" target=\"_blank\" rel=\"noreferrer\">AP</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"欧盟初认meta未充分阻止诈骗广告\">🔥 欧盟初认Meta未充分阻止诈骗广告</h4>\n<p>若初步结论最终获确认，罚款上限可达全球年营业额的<strong>6%</strong>，但公司仍有答辩机会，尚非已开罚。欧委会于12/3就<strong>Meta</strong>发布<strong>DSA</strong>初步调查结果，认为Facebook与Instagram没有充分评估并缓解诈骗广告风险，尤其是用AI生成或篡改公众人物形象、虚构投资获利的广告。调查称数百万条欺诈广告在欧盟产生数十亿次展示，带来严重财务损失风险；这些是监管方对广告与展示的统计，不等于已查实同等数量的受害人。欧委会还指向批量投放广告的虚假账号识别不足、用户举报工具不充分，要求强化广告主核验、便利举报，并与银行等第三方交换可疑信息。对广告平台，治理责任覆盖投放者、传播与反馈全链路，给内容加AI标签本身不足以回应这些指控；本次监管程序也不应与Meta前一日自行调整未标注AI内容推荐资格混为一谈。 <span class=\"inline-source\">（来源：<a href=\"https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and\" target=\"_blank\" rel=\"noreferrer\">欧盟委员会</a> / <a href=\"https://www.aa.com.tr/en/europe/-eu-says-meta-failed-to-protect-facebook-instagram-users-from-scam-advertisements/4146962\" target=\"_blank\" rel=\"noreferrer\">Anadolu通讯社</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"minimax发布2-74万亿参数m4\">🔥 MiniMax发布2.74万亿参数M4</h4>\n<p>权重尚未开放下载，开发者现阶段先通过API及订阅产品调用，不能把模型发布当成已可私有化部署。12/3，<strong>MiniMax</strong>推出M4，官方给出的总参数为<strong>2.74万亿</strong>、每次激活<strong>660亿</strong>，上下文为<strong>100万token</strong>，面向长程编程、Agent及多模态任务。公司以稀疏注意力和将部分KV缓存移至SSD的系统设计，降低对高带宽显存容量的依赖，并称模型已适配华为昇腾等不同加速器。其关于国产芯片效率及领先开源同业的比较仍是厂商自报，Bloomberg未能独立核实，不能据此推出芯片本身在所有负载下更快。此次可验证的变化是新模型及调用入口上线，硬件适配路线则为受算力约束的开发商提供另一种模型与系统联合优化方案。官方代码仓库仍注明权重将随后发布，尚未给出确定下载日期。 <span class=\"inline-source\">（来源：<a href=\"https://github.com/MiniMax-AI/MiniMax-M4\" target=\"_blank\" rel=\"noreferrer\">MiniMax官方技术仓库</a> / <a href=\"https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips\" target=\"_blank\" rel=\"noreferrer\">TNW（引Bloomberg）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"deepseek为前沿权重设置安全门槛\">🔥 DeepSeek为前沿权重设置安全门槛</h4>\n<p>达到全球前沿水平的模型不再自动获得公开下载资格，但这不等于公司已经停止所有开放权重发布。12/3，<strong>DeepSeek</strong>对外公布系统性风险管理政策摘要，将网络攻击、化学生物威胁、有害操纵和失控列为<strong>4类</strong>风险，并按各领域能力分成<strong>3档</strong>，不只看综合榜单排名。低于最强开放权重参照的模型可走发布流程；达到开放前沿但未到全球前沿者须增加红线分析与批准；进入<strong>L3</strong>者，只有内部记录的证据显示留有安全余量，才可开放权重。下载权重与网页、API服务分别评估，公开权重候选还须关闭服务端过滤措施后测试，因为这些保护不会随下载文件一起交付。政策改变的是未来版本的发布条件，并未点名取消某款已开放模型。对依赖本地部署的团队，技术能力提升与权重可得性将更难直接画等号，API可用也不能视为下载许可。 <span class=\"inline-source\">（来源：<a href=\"https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf\" target=\"_blank\" rel=\"noreferrer\">DeepSeek政策原文</a> / <a href=\"https://www.marketscreener.com/news/china-s-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount-ce7851dddf88f420\" target=\"_blank\" rel=\"noreferrer\">Reuters（经MarketScreener）</a>）</span></p>\n<h3 id=\"3-ai-agent-与网络安全\">3. AI Agent 与网络安全</h3>\n<h4 class=\"entry-heading\" id=\"cloudflare将抗量子迁移提前两年\">📌 Cloudflare将抗量子迁移提前两年</h4>\n<p>已有加密覆盖率不能代表身份认证链也已升级：公司自报<strong>73%</strong>浏览器连接使用抗量子加密，但仍依赖传统证书确认对端身份。Cloudflare在12/3将全部产品及内部基础设施的迁移目标从<strong>2029年</strong>提前至<strong>2027年</strong>，新增量是企业执行路线图，政府前一日风险评估详见12-03归档§1。公司称内部风险分析与AI加速的密码研究促使其提速，后续还要推动关键供应商迁移，不能把目标当作当前完成状态。计划先让内部证书机构等关键组件具备支持能力，再于明年首季准备签发抗量子MTC证书；之后扩展到JWT以及TLS、SSH的加密和认证。传输保密与身份核验的分工决定了迁移不能只替换一种算法，浏览器、标准与供应商都要配合。公司没有公开能实用攻破所有传统加密的证据，具体里程碑比社交媒体对风险的推测更适合检验执行。 <span class=\"inline-source\">（来源：<a href=\"https://blog.cloudflare.com/project-quantum-leap/\" target=\"_blank\" rel=\"noreferrer\">Cloudflare</a> / <a href=\"https://www.theheraldreview.com/business/article/tech-companies-back-us-call-to-upgrade-encryption-22562202.php\" target=\"_blank\" rel=\"noreferrer\">AP（经The Herald Review）</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"google推出pillowfort游戏共创工具\">Google推出Pillowfort游戏共创工具</h4>\n<p>完整项目可导出为<strong>ZIP</strong>继续开发，当前链接分享与未来接入Playground是不同阶段，创作者不必把成果只留在聊天窗口。Google Labs于12/3推出<strong>Pillowfort</strong>实验画布，基于<strong>Gemini 4</strong>帮助用户制作可玩的2D及3D游戏；可从设想、手绘草图、自有素材或社区作品改编开始，由模型处理代码、素材生成与重复配置。编辑者能暂停游戏，直接圈选画面、涂画或固定评语，再结合对话调整机制和视觉表现，迭代后立即试玩。首批面向美国、印度、日本等已列市场的<strong>18岁以上</strong>用户，其余地区进入候补名单。公司称上传内容不用于训练模型，但公告没有给出生产级游戏的错误率、性能或商业收益数据。与只输入提示等成品相比，这一入口增加了在画布上定位修改和带走项目的控制；直接发布到Playground仍标为未来数月提供，不能把托管链接写成已打通全部分发渠道。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/\" target=\"_blank\" rel=\"noreferrer\">Google</a> / <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"majestic称获逾-6亿服务器订单\">Majestic称获逾$6亿服务器订单</h4>\n<p>供货仍排在<strong>2027年</strong>，这批订单尚不能当成已确认收入或已运行的客户产能。<strong>Majestic Labs</strong>于12/3宣布，其以大容量内存为核心的<strong>Prometheus</strong>服务器已获超过<strong>$6亿</strong>客户订单，采购方包括规划下一代部署的AI基础设施运营商；公司未公开客户名单，Globes记者同日另作报道。与优先扩充GPU计算资源不同，产品试图让长时间运行的Agent保留更多上下文，减少等待工具或人工输入后恢复任务时的重算成本。公司同时发布性能模型，重放公开AgentX基准中的真实会话，模拟大量Agent并行，并把设备与用电成本计入多年总拥有成本。其每美元可服务Agent数量优于NVIDIA系统的说法属于厂商模型推演，并非已交付设备的独立实测。订单说明有客户愿意预订替代架构，但约束仍在制造、客户验收和实际工作负载表现；公告没有给出已交付数量或已实现收入。 <span class=\"inline-source\">（来源：<a href=\"https://www.businesswire.com/news/home/20261203125247/en/Majestic-Labs-Lands-Over-%24600-Million-in-Customer-Orders-as-Prometheus-Outperforms-Leading-Servers-for-Agentic-AI-Workloads\" target=\"_blank\" rel=\"noreferrer\">Majestic Labs／Business Wire</a> / <a href=\"https://en.globes.co.il/en/article-nvidia-rival-majestic-labs-reports-600m-orders-for-ai-server-1001566196\" target=\"_blank\" rel=\"noreferrer\">Globes</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"mistral开放碰撞物理模型预览\">Mistral开放碰撞物理模型预览</h4>\n<p>可下载权重计划在 <strong>2027 年 1 月</strong> 才发布，目前先向伙伴和客户提供早期预览，不能把演示当成安全认证工具。12/3，<strong>Mistral</strong> 推出Crash Dynamics，别名 <strong>Crashtral</strong>，用于预测整车正面碰撞中的结构变形。其最大版本为 <strong>15 亿参数</strong>，预训练使用4万次整车模拟，覆盖8种车辆；公司称可把传统耗时数小时的计算缩短到数秒，精度及提速仍是其自评口径。模型读取车辆网格、材料部件和碰撞条件，输出位移、应力与塑性应变，让工程师先筛选设计，再投入高保真仿真和实车试验。Stellantis正用自身碰撞数据评估，侧碰和追尾仍在后续计划中；不能将正面碰撞效果外推到所有工况。论文此前已提交，本次新增量是官方预览与客户评估安排。传统模拟、物理测试和工程签核仍承担验证与认证责任。 <span class=\"inline-source\">（来源：<a href=\"https://mistral.ai/news/mistral-crash-dynamics/\" target=\"_blank\" rel=\"noreferrer\">Mistral</a> / <a href=\"https://tech.yahoo.com/ai/deals/articles/mistral-unveils-ai-model-car-140306019.html\" target=\"_blank\" rel=\"noreferrer\">Reuters（经 Yahoo）</a>）</span></p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"ford将新辅助驾驶硬件标配fathom\">Ford将新辅助驾驶硬件标配Fathom</h4>\n<p>硬件随车标配，但启用辅助驾驶的订阅或买断费用尚未公布，基础车价也不包含 <strong>$1,595</strong> 运费。12/3，<strong>Ford</strong> 详述由Latitude AI开发的新一代系统，将首先用于计划 <strong>2027 年</strong> 上市、起价 <strong>$28,350</strong> 的Fathom电动皮卡。它以摄像头和雷达配合自训驾驶模型，首发面向符合条件的预映射高速公路，可覆盖匝道进入至驶离的行程；仍属需司机持续观察并准备接管的L2辅助驾驶，不能等同无安全员Robotaxi。公司通过自有数据中心训练，并与芯片伙伴协同设计车载计算，以扩大不同车型的适配范围。此后计划借软件更新拓展道路，但完整点到点功能还要增加摄像头等硬件，早期买家不能只靠OTA解锁全部路线图。本次披露的是技术与商业部署方案，不是系统已经交付或安全效果已获独立验证。 <span class=\"inline-source\">（来源：<a href=\"https://www.fromtheroad.ford.com/us/en/articles/2026/ford-fathom-latitude-ai-advanced-driving-system\" target=\"_blank\" rel=\"noreferrer\">Ford</a> / <a href=\"https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"cognition融逾-30亿\">🔥 Cognition融逾$30亿</h4>\n<p>公司自报年化收入运行率已从9月近 <strong>$9 亿</strong> 升至逾 <strong>$14 亿</strong>，这一口径不是已确认的全年收入。12/3，<strong>Cognition</strong> 宣布融资超过 <strong>$30 亿</strong>，投后估值$780亿，由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures及Avenir领投。独立报道指资金将投向协作式编程智能体及软件安全能力；不能将此前洽谈中的金额与已完成本轮相加。公司称Devin合并代码请求的日数量较上轮融资时明显增加，安全相关使用也在上升，但这些运营指标没有披露统一审计口径。与只接单次任务的助手相比，其产品方向是持续维护某一软件领域、处理错误报告并参与安全扫描，让企业采购从个人工具转向团队工作流。高估值依赖运行率继续转成可持续收入，客户效率案例仍应按公司披露看待，不能据此推定所有工程团队都能获得相同回报。 <span class=\"inline-source\">（来源：<a href=\"https://cognition.com/blog/cognition-at-78b\" target=\"_blank\" rel=\"noreferrer\">Cognition</a> / <a href=\"https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin\" target=\"_blank\" rel=\"noreferrer\">The Next Web</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>12/10</strong> — NVIDIA须书面确认已经下达记录保全令；这是确认执行措施的期限，并非交付全部调查材料的期限（详见§1）。</li><li><strong>2026年底</strong> — Cloudflare计划使内部证书机构等关键组件支持抗量子密码，为后续迁移解除技术依赖；不等于全产品当年完成迁移（详见§3）。</li><li><strong>2027年一季度</strong> — Cloudflare计划具备签发抗量子MTC证书的能力；核对认证链升级与现有流量加密覆盖的区别（详见§3）。</li><li><strong>2027年1月</strong> — Mistral计划发布Crashtral可下载权重，当前为伙伴与客户早期预览，不是已经完成开放权重交付（详见§6）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-04 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<ul><li><strong>新闻窗口</strong>：UTC 2026-12-03 00:00至12-04 00:00，即北京时间12/3 08:00至12/4 08:00。按事件首次发生或首次披露时间选题，使用UTC判断跨日，不用转载日期替换首披日期。</li><li><strong>归档比对</strong>：已完整读取12/3正式日报并逐条去重；12/2在正式入口与仓库归档目录均缺失，无法完成该期去重，未把研究稿当作已发布归档。前刊公开听证预告已核查实际结果，以📌回指；12/10眼镜上市、2027年1/13企业试用到期尚未到期。</li><li><strong>选题与顺序</strong>：11条、8个板块。总统签署能源许可新法置首，其后依次为Labs与安全、Agent与网络安全、产品、算力、物理AI、自动驾驶和融资。司法诉讼已完成检索，未核到同时满足本窗口首披、实质新增及双源标准的独立裁决或诉讼事件，未单设板块。其余板块有更多候选，按增量与影响选取，并非没有新闻。</li><li><strong>后续事项</strong>：“本周值得盯”仅列来源明确的时间节点，部分跨周、跨年；厂商计划均保留尚未交付的限定。</li></ul>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>“无窗口内新条目”仅指实际读到的列表范围；日期不完整、返回导航或抓取失败均单列，不推断全站没有更新。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>本次直接打开的列表或官方页面</th><th>巡检结果与采用</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>anthropic.com/news</td><td>可读列表最新11/9，无窗口内新条目；不据此覆盖其全部研究页面。</td></tr><tr><td>OpenAI News</td><td>openai.com/news</td><td>有12/3 alignment测量条目，未选。</td></tr><tr><td>Google DeepMind Blog</td><td>deepmind.google/blog</td><td>返回导航为主，未能直取有效日期列表。</td></tr><tr><td>Google Blog</td><td>blog.google</td><td>栏目日期覆盖不完整；另核实12/3 Pillowfort原文，收§4；MedGemma 2已核但因篇幅取舍未选。</td></tr><tr><td>Meta AI Blog</td><td>ai.meta.com/blog</td><td>返回较早日期，无法确认窗口附近完整更新，不作无新条目判断。</td></tr><tr><td>xAI</td><td>x.ai/news</td><td>重定向至SpaceX相关页面，可读列表最新10/22；所读范围无窗口内新条目。</td></tr><tr><td>Microsoft</td><td>blogs.microsoft.com/blog</td><td>直接抓取失败、普通HTTP403，未能直取。</td></tr><tr><td>NVIDIA Newsroom</td><td>nvidianews.nvidia.com</td><td>有12/3网络集群、电网互动、量子及医疗博客；未核实到足够的独立新增与双源，未选。听证及保全信另核，收§1。</td></tr><tr><td>Claude Code Releases</td><td>github.com/anthropics/claude-code/releases</td><td>有12/3 20:16 UTC的2.1.336版本，企业hooks等更新，未选。</td></tr><tr><td>Cursor Changelog</td><td>cursor.com/changelog</td><td>所读列表最新11/6、11/5，无窗口内新条目。</td></tr><tr><td>GitHub Blog／Changelog</td><td>github.blog；github.blog/changelog</td><td>博客导航为主、changelog返回日期不完整；读到12/2条目，不能据此断定12/3没有更新。</td></tr><tr><td>DeepSeek</td><td>api-docs.deepseek.com/updates</td><td>更新列表最新11/13，无窗口内新条目；另查12/3披露的系统性风险政策PDF及路透报道，收§2。</td></tr><tr><td>Qwen</td><td>qwen.ai/blog</td><td>未取得有效可读列表，未能直取。</td></tr><tr><td>智谱</td><td>zhipuai.cn</td><td>产品卡片日期不足，不能判断窗口附近完整更新。</td></tr><tr><td>Moonshot</td><td>moonshot.cn</td><td>可读研究列表最新10/24，所读范围无窗口内新条目。</td></tr><tr><td>MiniMax</td><td>minimax.io/news；官方Models发布记录</td><td>新闻导航日期不足；另读官方Models发布记录及GitHub当日提交，确认12/3 M4，收§2。</td></tr><tr><td>字节Seed</td><td>seed.bytedance.com/en</td><td>所读列表最新11/30 Seed Audio 1.5，无窗口内新条目。</td></tr><tr><td>White House</td><td>whitehouse.gov/briefings-statements</td><td>12/3有H.R.2347签署及酒驾预防月文告。直接读取签署正文和最终法案后确认BAAJA已成法，收§1；不能按载体原税法短标题将其排除。</td></tr><tr><td>Federal Register</td><td>federalregister.gov/documents/2026/12/03；public-inspection/current</td><td>成功打开12/3当日目录及公检页；摘录不足以逐项排除全部AI事件，未选入合格新事件，不写全站无更新。</td></tr><tr><td>欧盟委员会</td><td>ec.europa.eu/commission/presscorner/home/en；DG CONNECT新闻页</td><td>Press Corner及详细稿未能取得可读正文；DG CONNECT官方简报可读，有12/3 Meta初步认定，收§1。</td></tr><tr><td>NHTSA</td><td>nhtsa.gov/press-releases</td><td>所读列表最新12/2 Ford召回，无窗口内新条目。</td></tr><tr><td>FTC</td><td>ftc.gov/news-events/news/press-releases</td><td>有12/3加盟协议、退款、Cintas并购阻止及Exxon法庭之友等4项，未选AI事件；不是当日无条目。</td></tr><tr><td>SEC</td><td>sec.gov/newsroom/press-releases</td><td>所读新闻稿最新12/2，无窗口内新条目；11/25预告的12/3会议不等于当日已发布会议结果。</td></tr><tr><td>中国网信办</td><td>cac.gov.cn/wxzw/wxfb/A093702index_1.htm</td><td>所读列表最新11/27，无窗口内新条目。</td></tr><tr><td>工信部</td><td>miit.gov.cn</td><td>有12/3地方工作条目；AI读本、企业项目及标准公示原件为12/2，未选。</td></tr><tr><td>NVIDIA IR</td><td>investor.nvidia.com/news/press-releases/default.aspx</td><td>未能直取有效列表。</td></tr><tr><td>Marvell IR</td><td>investor.marvell.com/news-events/press-releases</td><td>所读列表最新12/1财报及合作更新，无窗口内新条目。</td></tr><tr><td>Snowflake IR</td><td>investors.snowflake.com/news/default.aspx</td><td>返回导航为主、日期覆盖不足；另核财报12/2、Azure合作12/1，均不重收。</td></tr><tr><td>Mistral</td><td>mistral.ai/news</td><td>有12/3 Crash Dynamics早期预览，收§6。</td></tr><tr><td>Cognition</td><td>cognition.ai/blog，重定向至cognition.com/blog</td><td>有12/3融资公告，收§8。</td></tr><tr><td>Ford</td><td>media.ford.com及From the Road</td><td>频道返回范围不完整；另直接核实12/3 Fathom辅助驾驶原文，收§7。</td></tr><tr><td>Waymo</td><td>waymo.com/blog</td><td>所读最新12/1 Ride Rewind及AMD条目，无窗口内新条目。</td></tr><tr><td>Tesla</td><td>tesla.com/blog</td><td>返回较早条目，日期覆盖不足。</td></tr><tr><td>Pony.ai</td><td>ir.pony.ai/news-events/press-releases</td><td>所读最新11/30，无窗口内新条目。</td></tr><tr><td>WeRide</td><td>weride.ai/press</td><td>所读最新11/30，无窗口内新条目。</td></tr><tr><td>Baidu IR</td><td>ir.baidu.com/news-and-events/press-releases</td><td>未能直取有效列表。</td></tr><tr><td>Figure／1X／Unitree</td><td>figure.ai/news；1x.tech/discover；unitree.com/news</td><td>仅返回较早、有限条目，不能据此判断全站窗口内无更新。</td></tr><tr><td>NEURA Robotics</td><td>neura-robotics.com/news</td><td>所读最新11/27，无窗口内新条目。</td></tr><tr><td>Serve Robotics</td><td>serve-robotics.com/news</td><td>未能直取有效列表。</td></tr><tr><td>All3</td><td>all3.com</td><td>有12/3页面条目，但Mantis首发为10/7，未重收。</td></tr><tr><td>Isomorphic Labs</td><td>isomorphiclabs.com/news</td><td>Series C原披露11/17，未作为本窗新融资。</td></tr><tr><td>Baseten</td><td>baseten.co/blog</td><td>列表部分无日期，不能确认完整更新；未选未完成窗口核查的融资线索。</td></tr><tr><td>Majestic Labs</td><td>Business Wire公司公告</td><td>12/3自报订单及2027年交付安排，与Globes独立报道交叉，收§5。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<ul><li><strong>广度顺序</strong>：先完成9个板块各两轮、英文和中文共36个带日期查询，再进入逐条深核。初始候选44组，听证与保全记录合并同一事件后为43个不同线索，超过20项门槛。其后追加Cloudflare执行路线、Pillowfort、DeepSeek政策及BAAJA签署等线索，未把后补线索倒算为初始广搜成果。逐条候选与查询记录留在研究目录。</li><li><strong>九个板块</strong>：政策监管、司法诉讼、主要Labs与安全、Agent与网络安全、产品、芯片算力、机器人与物理AI、自动驾驶、融资并购，均至少两轮检索。司法最终没有通过全部门槛的独立事件；其余8域进入正文。</li><li><strong>媒体归档</strong>：TechCrunch 12/3及12/2按日页未能直取；已改读12月月度归档并逐个检查窗口附近标题。月度归档经网页抓取可读，普通HTTP403，两种访问状态分别记录。The Verge AI及VentureBeat AI栏目已直接打开；Reuters Technology、AP Technology及欧委会Press Corner未能直取有效列表，改查可读通讯社文章，不把抓取失败写成无新闻。另读Techmeme按日时间流补线索，它不作为独立事实来源。</li><li><strong>跨时区</strong>：12/2美东晚间等于12/3 UTC，不能仅看当地日期剔除；12/3美东19:00以后则已越过本期UTC截止。相对时间与归档排序只用于召回，入选依据原文与正式披露日期。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<ul><li><strong>BAAJA签署</strong>：最初巡检按H.R.2347旧税法短标题误判，复核白宫<a href=\"https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/\" target=\"_blank\" rel=\"noreferrer\">12/3签署声明</a>与最终送签文本后纠正，按总统成法增量置首。正文不把政府宣称的未来投资额写成已投入资金；90天是FERC修订政策及发起规则制定的期限，不是所有电网项目完成实施的期限。为保持11条上限，舍去已核实的MedGemma 2，未将其临床开发组件写成获批医疗产品。</li><li><strong>前期跟进</strong>：黄仁勋条目只报实际公开听证与记录保全要求，回指12-03归档§1；12/10是确认已下达保全令，不是交付全部文件。保全信仅Tim Scott签署，未写成与Warren联名，也不把调查要求写成违法裁决。Cloudflare只报公司迁移期限由2029提前至2027的新路线，回指前刊政府风险评估；73%是浏览器流量加密覆盖，不是证书认证链全面升级。</li><li><strong>日期冲突</strong>：MiniMax官方博客未来日期字段与实际发布记录不一致，改用官方Models日期、12/3 GitHub提交及当日独立报道；DeepSeek PDF创建时间不当作公开时间，以路透当日披露交叉核实。Mistral论文提交早于当日预览，正文只报12/3客户预览，未称论文首次发表；论文提交时间也不自动等于公开时间。Ford个别报道“Wednesday”与官方及两篇12/3独立报道冲突，采用相互一致的当日资料，不使用冲突来源独有的事实。</li><li><strong>剔除旧闻与不充分线索</strong>：Ayar／MediaTek流片正文和独立报道首披12/2；工信部标准原件12/2，公示期开始不是首披；Colossus 2接电报道引用此前周日帖，首披未核为本窗；CoreWeave贷款本体为旧披露，新增交易细节未获独立双源。Gemini学校诉讼、Flinn及最高法旧意见未证实本窗实质新增，均未借转载日期补配额。</li><li><strong>数字与状态</strong>：Meta为初步认定，6%是可能的罚款上限；MiniMax权重为待开放；DeepSeek门槛按风险领域分档，不等于撤回全部开放模型。Majestic订单不等于收入，性能推演不等于交付设备实测；Cognition收入运行率不等于全年收入；Ford硬件标配不等于软件免费，其L2系统仍须驾驶员负责；Pillowfort当前分享与未来Playground发布分开表述。正文逐条计数字数、标题、加粗项，摘要与5条🔥逐一对应。</li></ul>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li><strong>生成与来源</strong>：本报告由OpenAI Codex生成，事实依据各条所附外部来源；厂商性能、收入运行率、订单及计划明确归属公司，未表示独立复现或审计。</li><li><strong>访问限制</strong>：部分AP、Ford、AA与Reuters转载页面普通HTTP被拒绝或断连，已使用可读网页抓取、通讯社交叉报道及官方原件核查；Majestic Business Wire网页抓取可读、普通HTTP超时。未凭不可读付费墙补写数字，不将同一新闻稿的两个转载计为独立双源。列表返回不完整仍构成覆盖限制，不能保证没有遗漏所有非热门事件。</li><li><strong>归档限制</strong>：12/2正式归档缺失，无法声称已完成两期全部去重；原始查询、候选、来源抓取、计数及审稿证据保存在本期研究目录，未把研究半成品放入正式发布入口。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-03",
       "date": "2026-12-03",
