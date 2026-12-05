@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:19:39.002Z",
+  "generatedAt": "2026-12-05T01:19:57.892Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,193 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "label": "12月5日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月5日",
+      "summary": "- 🔥 Raw Story对OpenAI诉讼获得上诉救济：上诉法院以2比1允许修改DMCA诉请，尚未认定训练侵权或判赔。\n- 🔥 Qwen4中小模型开放权重：主体350亿参数、每token激活30亿；额外嵌入及预测模块仍计入实际部署负担。\n- 🔥 NVIDIA延期申报并披露重大内控缺陷：计划在原期限后5个日历日内补交10-Q，尚未认定历史财报错报。\n- 🔥 TSMC追加美国投资承诺：Phoenix第五期动工，并宣布新增$1,000亿；累计总额报道口径不一致。",
+      "sections": [
+        "AI Labs",
+        "产品",
+        "芯片",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 美上诉法院恢复OpenAI版权案",
+          "detail": "争议重新进入实体审理前的诉讼程序，法院尚未认定模型训练违法或判给赔偿。美国第二巡回上诉法院12/4以2比1撤销下级法院判决，允许Raw Story与AlterNet修改针对OpenAI的DMCA诉请。多数意见认为，拟修订诉状所述文本提取过程，涉嫌在移除作者等版权管理信息时同时制…",
+          "links": [
+            {
+              "label": "第二巡回上诉法院判决",
+              "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/25-1756_complete_opn.pdf"
+            },
+            {
+              "label": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/business-and-practice/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48"
+            }
+          ],
+          "anchor": "美上诉法院恢复openai版权案"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "工信部公开Token与算力计费规范",
+          "detail": "云上智能体复合收费与多轮对话Token计量，须能让客户看清用量、规格和费用构成。工信部12/4公开IDC计费管理通知，将大模型调用Token数量、智能算力卡时或核时，以及云存储读写请求等纳入准确计费要求；账单展示须与明示资费一致，并提供必要的计费提醒与用量预警。文件编号为459…",
+          "links": [
+            {
+              "label": "工信部原文",
+              "url": "https://wap.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_60d2871033df4b51a93d4bcd5cd5d370.html"
+            },
+            {
+              "label": "经济参考网",
+              "url": "https://www.jjckb.cn/20261204/ff0b64ceb81e43168a6f66b001aa43d7/c.html"
+            }
+          ],
+          "anchor": "工信部公开token与算力计费规范"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 千问开放Qwen4首款中小模型",
+          "detail": "稀疏激活降低每步计算量，但本地存储不能只按激活参数估算：官方主体口径之外，还有额外嵌入与预测模块。12/4，千问开放Qwen4-35B-A3B权重，模型主体为350亿参数、每token激活30亿，另含200亿n-gram嵌入及20亿多token预测模块，支持100万token上…",
+          "links": [
+            {
+              "label": "Qwen官方模型卡",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            },
+            {
+              "label": "ITmedia",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+            }
+          ],
+          "anchor": "千问开放qwen4首款中小模型"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "Anthropic公开损失曲线反对单一限速",
+          "detail": "只限制预训练而不约束强化学习，可能把研发投入推向更难监控的后训练阶段，而不是限制最终能力。12/4，Anthropic首席科学家Jared Kaplan公开公司预训练损失曲线，回应OpenAI此前提出的共同限速方案。他举例称，三款Sonnet预训练损失近乎相同，内部AECI能力…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            },
+            {
+              "label": "Unite.AI",
+              "url": "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/"
+            }
+          ],
+          "anchor": "anthropic公开损失曲线反对单一限速"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "OpenAI回应嵌入评估权限争议",
+          "detail": "无法满足的追加访问请求，可以连同公司的理由写入最终报告；审计结论的可信度取决于覆盖范围，也取决于缺失了哪些证据。12/4，OpenAI研究负责人Mark Chen回应Apollo Research的质疑，称已提出开放最新未发布前沿模型的完整强化学习训练谱系，包括公司迄今计算量最…",
+          "links": [
+            {
+              "label": "Mark Chen原帖",
+              "url": "https://x.com/markchen90/status/2128970794877526406"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            }
+          ],
+          "anchor": "openai回应嵌入评估权限争议"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Claude Code支持Git直装插件",
+          "detail": "正在执行的Skill可以转入后台，让用户继续处理当前对话，但第三方模型提供商暂不支持这项切换。12/4，Claude Code发布2.1.337，终端新增/plugin install直接接受Git地址，不必先配置插件市场；Desktop、云端和Remote Control会话…",
+          "links": [
+            {
+              "label": "Anthropic官方Release",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+            },
+            {
+              "label": "MaxAssistant原创AI Radar",
+              "url": "https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/"
+            }
+          ],
+          "anchor": "claude-code支持git直装插件"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 📌 NVIDIA推迟季报并确认内控缺陷",
+          "detail": "公司撤回了此前「内控有效」的结论，但称缺陷尚未造成已发布历史财务报表错报。NVIDIA 12/4向SEC提交延期通知，确认截至10/25季度的10-Q无法按期完成；与管理层关系申报有关的信息未能及时传至财务及披露人员，内部举报处理也存在升级机制缺口。公司同时重评台湾部分受控产品…",
+          "links": [
+            {
+              "label": "NVIDIA延期申报原件",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf"
+            },
+            {
+              "label": "AP（经 KIRO 7）",
+              "url": "https://www.kiro7.com/news/business/nvidia-misses-an-sec/W7DUKQDLPY2CRMRZ7I6BV6F5GY/?outputType=amp"
+            }
+          ],
+          "anchor": "nvidia推迟季报并确认内控缺陷"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 TSMC再承诺$1,000亿美国投资",
+          "detail": "美国扩产计划继续覆盖晶圆制造与先进封装，后者仍是当地生产环节的缺口。TSMC 12/4在Phoenix园区第五期动工仪式上宣布新增$1,000亿投资，C.C. Wei称已没有更多晶圆可分给客户；AMD同时表示，Arizona已出货数百万颗高端EPYC处理器。路透与CNBC均报道…",
+          "links": [
+            {
+              "label": "路透（经 Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+            }
+          ],
+          "anchor": "tsmc再承诺-1-000亿美国投资"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Momenta披露长沙路测许可",
+          "detail": "获批范围是道路测试，尚不能据此在长沙向公众收费载客，也没有披露当地投放车队规模。12/4上午，Momenta通过公众号披露，公司于11/30获颁长沙市自动驾驶汽车测试号牌，将开展 Robotaxi 实车验证；财联社同日发出独立电报确认获牌，新增量是当日公开的具体公司许可信息。长…",
+          "links": [
+            {
+              "label": "财联社",
+              "url": "https://api3.cls.cn/share/article/2552896?app=&os=android&sv=882"
+            },
+            {
+              "label": "IT之家",
+              "url": "https://www.ithome.com/1/036/849.htm"
+            }
+          ],
+          "anchor": "momenta披露长沙路测许可"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "格式塔融超3亿元，投向脑机与模型",
+          "detail": "公司计划在 2027 年 1 月 展示首代产品及研究进展，目前仍在产品验证和注册准备阶段，融资不代表设备已经获批。12/4，格式塔科技宣布完成超 3 亿元 Pre-A轮，鸿瑞达投资领投，京东关联基金、顺禧基金及松青资本等参与；成立以来累计融资近9亿元，不能把累计额当成本轮金额。…",
+          "links": [
+            {
+              "label": "格式塔科技",
+              "url": "https://www.gestala.com/news/32"
+            },
+            {
+              "label": "红星新闻（经凤凰网）",
+              "url": "https://news.ifeng.com/c/8yZqsw86Slk"
+            }
+          ],
+          "anchor": "格式塔融超3亿元-投向脑机与模型"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-05.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>Raw Story对OpenAI诉讼获得上诉救济</strong>：上诉法院以<strong>2比1</strong>允许修改DMCA诉请，尚未认定训练侵权或判赔。</li><li>🔥 <strong>Qwen4中小模型开放权重</strong>：主体<strong>350亿参数</strong>、每token激活<strong>30亿</strong>；额外嵌入及预测模块仍计入实际部署负担。</li><li>🔥 <strong>NVIDIA延期申报并披露重大内控缺陷</strong>：计划在原期限后<strong>5个日历日</strong>内补交10-Q，尚未认定历史财报错报。</li><li>🔥 <strong>TSMC追加美国投资承诺</strong>：Phoenix<strong>第五期</strong>动工，并宣布新增<strong>$1,000亿</strong>；累计总额报道口径不一致。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"美上诉法院恢复openai版权案\">🔥 美上诉法院恢复OpenAI版权案</h4>\n<p>争议重新进入实体审理前的诉讼程序，法院尚未认定模型训练违法或判给赔偿。美国第二巡回上诉法院12/4以<strong>2比1</strong>撤销下级法院判决，允许<strong>Raw Story</strong>与<strong>AlterNet</strong>修改针对OpenAI的DMCA诉请。多数意见认为，拟修订诉状所述文本提取过程，涉嫌在移除作者等版权管理信息时同时制作未获授权的文章副本，足以合理主张具有宪法要求的起诉资格；这不同于仅凭元数据被删除便当然获得诉权。案件将发回下级法院继续处理，出版社仍需证明提取流程及法律要求的主观认知等要件。对新闻训练数据采购，裁决增加的是一条继续诉讼的路径，而非创设必须付费的统一授权价格；多数意见没有裁定所有版权信息删除都构成可诉损害，也没有在本案解决训练是否属于合理使用。 <span class=\"inline-source\">（来源：<a href=\"https://ww3.ca2.uscourts.gov/decisions/OPN/25-1756_complete_opn.pdf\" target=\"_blank\" rel=\"noreferrer\">第二巡回上诉法院判决</a> / <a href=\"https://news.bloomberglaw.com/business-and-practice/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48\" target=\"_blank\" rel=\"noreferrer\">Bloomberg Law</a>）</span></p>\n<p>利益披露：本报告由OpenAI Codex生成，本条依据法院原件及外部报道。</p>\n<h4 class=\"entry-heading\" id=\"工信部公开token与算力计费规范\">工信部公开Token与算力计费规范</h4>\n<p>云上智能体复合收费与多轮对话Token计量，须能让客户看清用量、规格和费用构成。工信部12/4公开<strong>IDC</strong>计费管理通知，将大模型调用<strong>Token</strong>数量、智能算力卡时或核时，以及云存储读写请求等纳入准确计费要求；账单展示须与明示资费一致，并提供必要的计费提醒与用量预警。文件编号为<strong>459号</strong>，成文日是<strong>9/24</strong>，本次收录的是官网公开内容，不把签发写成当日新增。企业需建立计费标准、争议处理和数据管理制度，开展自查整改与标准符合性验证；属地通信管理局可对计费不实、逃避监管等行为采取约谈、通报和限期改正。对采购模型API及云算力的企业，重点变化是费用须可核验与争议可追溯，通知没有统一Token单价，也未给出全行业统一整改截止日。 <span class=\"inline-source\">（来源：<a href=\"https://wap.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_60d2871033df4b51a93d4bcd5cd5d370.html\" target=\"_blank\" rel=\"noreferrer\">工信部原文</a> / <a href=\"https://www.jjckb.cn/20261204/ff0b64ceb81e43168a6f66b001aa43d7/c.html\" target=\"_blank\" rel=\"noreferrer\">经济参考网</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"千问开放qwen4首款中小模型\">🔥 千问开放Qwen4首款中小模型</h4>\n<p>稀疏激活降低每步计算量，但本地存储不能只按激活参数估算：官方主体口径之外，还有额外嵌入与预测模块。12/4，千问开放Qwen4-35B-A3B权重，模型主体为<strong>350亿参数</strong>、每token激活<strong>30亿</strong>，另含200亿n-gram嵌入及20亿多token预测模块，支持<strong>100万token</strong>上下文，采用<strong>Apache 2.0</strong>许可。模型原生处理多模态输入，混合线性与稀疏注意力，面向长程Agent、代码和知识工作；开发者可下载部署，也可走托管API。公司强调用更少交互轮次和更短思考降低任务成本，但独立Artificial Analysis的综合评估仍低于Qwen3.8-Flash-Next，不能把部分任务接近写成全面追平。实际部署还取决于量化、缓存和推理框架，较低激活量不等于所有设备都能承载最长上下文。对需本地保留数据的团队，这次交付的是可用权重及部署生态，而不只是旗舰能力的发布预告。 <span class=\"inline-source\">（来源：<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\" target=\"_blank\" rel=\"noreferrer\">Qwen官方模型卡</a> / <a href=\"https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/\" target=\"_blank\" rel=\"noreferrer\">ITmedia</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"anthropic公开损失曲线反对单一限速\">Anthropic公开损失曲线反对单一限速</h4>\n<p>只限制预训练而不约束强化学习，可能把研发投入推向更难监控的后训练阶段，而不是限制最终能力。12/4，<strong>Anthropic</strong>首席科学家Jared Kaplan公开公司预训练损失曲线，回应OpenAI此前提出的共同限速方案。他举例称，三款Sonnet预训练损失近乎相同，内部<strong>AECI</strong>能力分数却为<strong>130、133和140</strong>；公司还披露，多数当年发布的Claude训练计算量低于<strong>10²⁶ FLOPs</strong>，说明单看算力或损失都可能漏掉算法和强化学习带来的增量。Kaplan主张同时测量训练后的综合能力、规避监控能力，以及AI加速自身研究的程度，并让独立评估者进入实验室测试内部模型。这仍是公司研究与治理建议，不是已经生效的行业上限。两家公司损失测试集不同，数值不能横比；Claude内部最佳设置与OpenAI公开设置也不等价，曲线不构成同条件的厂商排名。 <span class=\"inline-source\">（来源：<a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/\" target=\"_blank\" rel=\"noreferrer\">Unite.AI</a>）</span></p>\n<p>利益披露：本报告由OpenAI Codex生成；本条涉及对OpenAI衡量方案的讨论，依据Anthropic原文与Unite.AI外部报道，未独立复现评测。</p>\n<h4 class=\"entry-heading\" id=\"openai回应嵌入评估权限争议\">OpenAI回应嵌入评估权限争议</h4>\n<p>无法满足的追加访问请求，可以连同公司的理由写入最终报告；审计结论的可信度取决于覆盖范围，也取决于缺失了哪些证据。12/4，<strong>OpenAI</strong>研究负责人<strong>Mark Chen</strong>回应<strong>Apollo Research</strong>的质疑，称已提出开放最新未发布前沿模型的完整强化学习训练谱系，包括公司迄今计算量最高的RL运行，并提出提供文档、检查点抽样访问、训练记录、监控及研究人员交流。Chen称双方仍在讨论初期试点细节，评估方可继续提出追加请求，但未承诺所有请求都会获准。争议起于Apollo此前认为评估被限于单个模型的部分训练，本次增量是公司对具体权限和报告约束的公开回应。上述均为双方关于试点安排的表述，并非独立审计已经完成；访问单个模型的RL训练谱系不等于覆盖全部模型，公开接入清单也不能当作对齐或安全结论。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/markchen90/status/2128970794877526406\" target=\"_blank\" rel=\"noreferrer\">Mark Chen原帖</a> / <a href=\"https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\" target=\"_blank\" rel=\"noreferrer\">TechCrunch</a>）</span></p>\n<p>利益披露：本报告由OpenAI Codex生成；本条依据双方公开表态及TechCrunch外部报道，未参与或独立验证相关审计。</p>\n<h3 id=\"3-ai-产品更新\">3. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"claude-code支持git直装插件\">Claude Code支持Git直装插件</h4>\n<p>正在执行的Skill可以转入后台，让用户继续处理当前对话，但第三方模型提供商暂不支持这项切换。12/4，<strong>Claude Code</strong>发布<strong>2.1.337</strong>，终端新增<strong>/plugin install</strong>直接接受Git地址，不必先配置插件市场；Desktop、云端和Remote Control会话新增<strong>Run in background</strong>，Skill也能显式禁止后台执行。对维护内部工具的团队，插件分发入口更短，长步骤任务则可与交互工作并行，权限规则和组织禁用策略仍然适用。本版还修复会话分叉后定时任务重复运行、慢启动后台会话被误判重启，以及部分地区语言听写退回英语的问题；这些是具体版本修复，并非稳定性已得到独立量化验证。更新同时改善压缩上下文后的工具恢复及长会话内存使用，作用集中在安装、调度和恢复链路。使用第三方接入或受组织策略管理的团队，仍须按各自支持范围判断哪些新入口可用。 <span class=\"inline-source\">（来源：<a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\" target=\"_blank\" rel=\"noreferrer\">Anthropic官方Release</a> / <a href=\"https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/\" target=\"_blank\" rel=\"noreferrer\">MaxAssistant原创AI Radar</a>）</span></p>\n<h3 id=\"4-芯片与算力\">4. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"nvidia推迟季报并确认内控缺陷\">🔥 📌 NVIDIA推迟季报并确认内控缺陷</h4>\n<p>公司撤回了此前「内控有效」的结论，但称缺陷尚未造成已发布历史财务报表错报。<strong>NVIDIA</strong> 12/4向SEC提交延期通知，确认截至<strong>10/25</strong>季度的<strong>10-Q</strong>无法按期完成；与管理层关系申报有关的信息未能及时传至财务及披露人员，内部举报处理也存在升级机制缺口。公司同时重评台湾部分受控产品出货是否符合美国规定，以及相关会计和披露影响，独立董事监督的调查仍在进行。新增量是正式承认重大内控缺陷及撤回相关有效性结论，不能据此断言已经认定非法转运或财报造假；前期国会听证详见12-04归档§1。公司勾选了在原截止日后<strong>5个日历日</strong>内交表的延期安排，并表示拟在该期限内提交；这仍是申报计划，尚未交付完整季报。 <span class=\"inline-source\">（来源：<a href=\"https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf\" target=\"_blank\" rel=\"noreferrer\">NVIDIA延期申报原件</a> / <a href=\"https://www.kiro7.com/news/business/nvidia-misses-an-sec/W7DUKQDLPY2CRMRZ7I6BV6F5GY/?outputType=amp\" target=\"_blank\" rel=\"noreferrer\">AP（经 KIRO 7）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"tsmc再承诺-1-000亿美国投资\">🔥 TSMC再承诺$1,000亿美国投资</h4>\n<p>美国扩产计划继续覆盖晶圆制造与先进封装，后者仍是当地生产环节的缺口。<strong>TSMC</strong> 12/4在Phoenix园区<strong>第五期</strong>动工仪式上宣布新增<strong>$1,000亿</strong>投资，C.C. Wei称已没有更多晶圆可分给客户；AMD同时表示，Arizona已出货数百万颗高端EPYC处理器。路透与CNBC均报道了这笔追加承诺，但对累计总额口径存在冲突，本报不据此自行求和。CNBC还报道，园区计划设置至少两座先进封装设施，目前当地制造的产品仍需赴亚洲完成该环节。对美国AI硬件供应链，制造与封装在同一地区衔接可减少跨境周转，但投资承诺与动工均不等于新增产能已经上线；本次报道未给出这笔新资金完整的投放时间表。 <span class=\"inline-source\">（来源：<a href=\"https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918\" target=\"_blank\" rel=\"noreferrer\">路透（经 Investing.com）</a> / <a href=\"https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html\" target=\"_blank\" rel=\"noreferrer\">CNBC</a>）</span></p>\n<h3 id=\"5-自动驾驶\">5. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"momenta披露长沙路测许可\">Momenta披露长沙路测许可</h4>\n<p>获批范围是道路测试，尚不能据此在长沙向公众收费载客，也没有披露当地投放车队规模。12/4上午，<strong>Momenta</strong>通过公众号披露，公司于<strong>11/30</strong>获颁长沙市自动驾驶汽车测试号牌，将开展 <strong>Robotaxi</strong> 实车验证；财联社同日发出独立电报确认获牌，新增量是当日公开的具体公司许可信息。长沙属于首批车路云一体化应用试点城市，测试路网覆盖商圈、景区、高校及居住区。公司称其无图方案依赖车载传感器感知，不需要先为新城市制作高精地图；量产乘用车与无人出租车共用 世界模型 基座，再用本地道路数据适配。这为跨城部署提供技术路径，但不能由不依赖高精地图直接推出无需本地验证。在长沙之前，公司已在上海、苏州、无锡、深圳、阿布扎比和慕尼黑开展测试或运营，各地阶段不同；本次许可不应与其他城市的载客资格混同。 <span class=\"inline-source\">（来源：<a href=\"https://api3.cls.cn/share/article/2552896?app=&amp;os=android&amp;sv=882\" target=\"_blank\" rel=\"noreferrer\">财联社</a> / <a href=\"https://www.ithome.com/1/036/849.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家</a>）</span></p>\n<h3 id=\"6-创业融资与并购\">6. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"格式塔融超3亿元-投向脑机与模型\">格式塔融超3亿元，投向脑机与模型</h4>\n<p>公司计划在 <strong>2027 年 1 月</strong> 展示首代产品及研究进展，目前仍在产品验证和注册准备阶段，融资不代表设备已经获批。12/4，<strong>格式塔科技</strong>宣布完成超 <strong>3 亿元</strong> Pre-A轮，鸿瑞达投资领投，京东关联基金、顺禧基金及松青资本等参与；成立以来累计融资<strong>近9亿元</strong>，不能把累计额当成本轮金额。资金用于超声波脑机接口产品研发、产业化及AI for Science研究，其中已开展 大脑基础模型 和功能超声运动解码工作。技术路线是记录与神经活动相关的血流变化，再将脑数据用于模型研究、辅助实验设计与神经调控优化；能否形成可迁移的模型能力仍需实验验证。红星新闻对公司及成都产业推进作了独立采访，但未提供模型基准或临床疗效数据。相比一般医疗器械融资，其AI关联在于脑数据与基础模型的联合研发，当前可确认的是新资金和研发方向，不能提前写成全脑读写或治疗效果已经实现。 <span class=\"inline-source\">（来源：<a href=\"https://www.gestala.com/news/32\" target=\"_blank\" rel=\"noreferrer\">格式塔科技</a> / <a href=\"https://news.ifeng.com/c/8yZqsw86Slk\" target=\"_blank\" rel=\"noreferrer\">红星新闻（经凤凰网）</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>约12/9前（为推算）</strong> — NVIDIA按原季报期限后的5个日历日延期安排，计划补交10-Q；是否实际提交及内控披露以正式文件为准（详见§4）。</li><li><strong>12/10</strong> — NVIDIA须书面确认已下达记录保全令；此为前刊明确排定的确认节点，不是全部材料交付期限（详见12-04归档§1）。</li><li><strong>2027年1月</strong> — 格式塔科技计划举行Demo Day，公布首代产品和研究进展；不等于已取得医疗产品注册批准（详见§6）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-05 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-04 00:00至2026-12-05 00:00。按首次发生或首次披露入选，转载与文章更新日期不能替代事件日期。</td></tr><tr><td>对应北京时间</td><td>12/4 08:00至12/5 08:00。</td></tr><tr><td>归档比对</td><td>已完整读取12/4、12/3正式归档，均存在；逐条比对，无需以研究稿补缺。</td></tr><tr><td>前刊跟踪</td><td>前刊没有落在本窗口的明确到期事项。12/10记录保全确认仍未到期；NVIDIA本期只报新公开的SEC申报与内控结论，以📌回指前刊听证。</td></tr><tr><td>收录与排序</td><td>10条、6个新闻板块；先司法与计费监管，再Labs与安全、开发者产品、算力、自动驾驶、融资。独立司法选题并入政策板块，不按每家公司拆分领域以增加覆盖数。</td></tr><tr><td>后续节点</td><td>只列来源明确的安排；NVIDIA约12/9补报日期为推算，2027年1月Demo Day跨周，不是本周已完成交付。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>下表逐站记录本次实际打开的列表。“无窗口内新条目”只适用于所读范围；陈旧、空壳、导航与日期不足不据此推断全站无更新。另行核实的研究页、模型卡、SEC文件和社交声明，不要求一定出现在新闻首页。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>WH</td><td>有窗口内新条目</td><td>未选；结果限本次可读范围。web269行后普通HTTP200已补读完整列表：最新12/4 Hanukkah message；12/3 H.R.2347签署为已刊BAAJA，不能按旧短标题判非AI。所读列表无窗口内新增AI公告，不代表白宫全站无更新</td></tr><tr><td>FR当日</td><td>未能直取</td><td>未选；结果限本次可读范围。直接打开失败，未能直取有效列表</td></tr><tr><td>FR公检</td><td>有窗口内新条目</td><td>未选；结果限本次可读范围。web有效1931行已补核：12/4常规100篇、特殊9篇；特殊BIS多晶硅回岸关税程序12/4 16:15ET，另关税澄清实际12/2提交；常规Nordwind出口权禁令。列表查找Artificial/Data Center/Semiconductor无命中；未见可独立入选AI增量，不将全部109篇概括无新</td></tr><tr><td>EC</td><td>未能直取</td><td>未选；结果限本次可读范围。直接0可读行，未能直取有效列表</td></tr><tr><td>NHTSA</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。已直接有效112行，完整可见列表最新12/2Ford召回，无12/4新条目（仅限该列表）</td></tr><tr><td>FTC</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。已直接190行，最新12/3四项非AI监管稿；所读列表无12/4条目</td></tr><tr><td>SEC</td><td>有窗口内新条目</td><td>未选；结果限本次可读范围。已直接103行，12/4 Nasdaq微盘IPO审查与FreedomHolding欺诈案两篇，非AI；有新条目，不作全站无新判断</td></tr><tr><td>CAC</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。已直接115行，最新11/27身份与数字素养；所读列表无12/4新条目</td></tr><tr><td>MIIT</td><td>有窗口内新条目</td><td>收§1。web366行及HTTP200完整列表：12/4中巴会、中试需求、车辆准入、IDC计费通知及解读均有更新。IDC原件成文9/24、官网发布日期12/4 16:18CST=08:18UTC；经济参考网郭倩记者同日获悉独立报道，原件+记者稿均HTTP全文可读，收录公开披露而非今日签发</td></tr><tr><td>NVIDIA Newsroom</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。web244行后HTTP200完整列表：最新12/3网络连接/电网协作/量子/医疗4篇博客；12/2Genesis与Agent Safety。该新闻列表无12/4新条目；另SEC submissions直接200取到12/4 21:45:13UTC的NT10-Q，并已原件核实收录</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>未选；结果限本次可读范围。直接失败，未能直取</td></tr><tr><td>Marvell IR</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。直接140行有效列表，最新12/1Q3与Lumentum更新，所读列表无12/4条目</td></tr><tr><td>Snowflake IR</td><td>日期不足</td><td>未选；结果限本次可读范围。直接236行IR页面，返回导航为主，日期覆盖不足；此前12/2财报旧不能重收</td></tr><tr><td>DocuSign IR</td><td>未能直取</td><td>未选；结果限本次可读范围。直接失败，未能直取；本周财报候选需公司可读原件补查</td></tr><tr><td>Samsara IR</td><td>日期不足</td><td>未选；结果限本次可读范围。直接46行，返回导航/空列表，日期不足，不能作无新判断</td></tr><tr><td>TSMC新闻列表</td><td>未能直取</td><td>未选；结果限本次可读范围。本次直接抓取/普通HTTP403未能直取新原件；新增承诺采用Reuters一线与CNBC独立现场报道，不伪称官网已确认累计总额</td></tr><tr><td>Solidigm新闻列表</td><td>未能直取</td><td>未选；结果限本次可读范围。直接普通HTTP404，未能直取；未单独入选</td></tr><tr><td>NVIDIA SEC submissions</td><td>有窗口内新条目</td><td>收§4。普通HTTP200有效原始JSON，12/4 NT10-Q接受21:45:13UTC；Form4为21:32:58UTC；延期原件PDF全文已读</td></tr><tr><td>Anthropic</td><td>无窗口内新条目</td><td>另读12/4研究文章，收§2。顶端December5是网页日期非文章；最新公告11/9</td></tr><tr><td>OpenAI</td><td>无窗口内新条目</td><td>另核12/4 Mark Chen公开回应，收§2。最新12/3 Howwemeasurealignment；不把未显示的其他子页视无</td></tr><tr><td>DeepMind</td><td>日期不足</td><td>未选；结果限本次可读范围。仅导航/介绍不能断无更新</td></tr><tr><td>GoogleBlog</td><td>日期不足</td><td>未选；结果限本次可读范围。导航可读，未取齐当日日期文章</td></tr><tr><td>MetaAI</td><td>日期不足</td><td>未选；结果限本次可读范围。7月旧文，不代表MetaNewsroom全部</td></tr><tr><td>xAI</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。转spacexsi可读，最新10/22等旧文</td></tr><tr><td>Microsoft</td><td>未能直取</td><td>未选；结果限本次可读范围。InternalError，不判无</td></tr><tr><td>ClaudeCode</td><td>有窗口内新条目</td><td>收§3。有v2.1.337；另从官方Release API核实published_at为12/4 19:25:32 UTC，原件全文可读。</td></tr><tr><td>Cursor</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。最新11/6、11/5</td></tr><tr><td>GitHubBlog</td><td>日期不足</td><td>未选；结果限本次可读范围。导航可读，无完整日期列表</td></tr><tr><td>GitHubChangelog</td><td>日期不足</td><td>未选；结果限本次可读范围。已打开12月列表，但本次未取得完整逐项标题与发布日期对应，不能据标题月份判断首披日。</td></tr><tr><td>DeepSeek</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。最新11/13；专项风险12/3旧</td></tr><tr><td>Qwen</td><td>未能直取</td><td>另核模型卡与当日独立报道，收§2。0行空壳不能判无；Qwen4候选来自广搜</td></tr><tr><td>智谱</td><td>日期不足</td><td>未选；结果限本次可读范围。产品卡+2025旧研究资讯</td></tr><tr><td>Moonshot</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。最新10/24 K3.1Pro，不保证子产品全量</td></tr><tr><td>MiniMax</td><td>日期不足</td><td>未选；结果限本次可读范围。M4NEW卡片无当日完整日列表；12/3已核旧</td></tr><tr><td>Seed</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。最新11/30 SeedAudio1.5</td></tr><tr><td>Waymo</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。可读；可见最新12/1 Ride Rewind与AMD，没有12/4可见条目；不能覆盖其他渠道。</td></tr><tr><td>Tesla</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，但内容主要旧新闻，无法据此确认2026窗口完整性。</td></tr><tr><td>Pony.ai</td><td>未能直取</td><td>未选；结果限本次可读范围。本次未能直取；不沿用前日成功作为今日无新判断。</td></tr><tr><td>WeRide</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。可读，最新可见11/30 ISO24089，没有窗口条目。</td></tr><tr><td>Baidu IR</td><td>未能直取</td><td>未选；结果限本次可读范围。未能直取，不作无新判断。</td></tr><tr><td>Figure</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，陈旧可见列表，没有窗口标题但完整性有限。</td></tr><tr><td>1X</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，最新可见7/9等旧条目，窗口覆盖不足。</td></tr><tr><td>NEURA</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，当前抽取无足够窗口日期信息，不宣称无新。</td></tr><tr><td>Unitree</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，主要5–8月旧列表，窗口覆盖不足。</td></tr><tr><td>Baseten</td><td>日期不足</td><td>未选；结果限本次可读范围。可读，但可见列表缺少日期，融资首发需另核具体原文，不能仅凭12/4汇编判新。</td></tr><tr><td>Cognition</td><td>无窗口内新条目</td><td>未选；结果限本次可读范围。可读，最新12/3融资，前刊12/4已收；不重报。</td></tr><tr><td>Gestala</td><td>有窗口内新条目</td><td>收§6。可读，12/4公司新闻明确超3亿元PreA、累计近9亿元，进入融资候选；较小融资且AI关联需深核。</td></tr></tbody></table></div>\n<p>另外直接核读第二巡回上诉法院27页判决、工信部IDC通知及政策解读、Qwen模型卡、Anthropic研究正文、Claude Code单版Release、格式塔新闻索引全文，以及Mark Chen原帖镜像。Momenta原公众号未能直取，采用财联社通讯社电报与IT之家当日独立报道，不声称已读公众号原件。</p>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>检索板块</th><th>实际查询</th><th>初始候选组</th><th>最终处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>英文2、中文2</td><td>4</td><td>后补IDC计费公开稿，收§1。</td></tr><tr><td>司法与诉讼</td><td>英文2、中文2</td><td>3</td><td>Raw Story上诉裁决收§1。</td></tr><tr><td>主要Labs与安全</td><td>英文2、中文2</td><td>5</td><td>Qwen、Kaplan及后补OpenAI新回应收§2；同域最多3条。</td></tr><tr><td>Agent与网络安全</td><td>英文2、中文2，另有补搜</td><td>6</td><td>未核到同时通过本窗首披与独立双源要求的新硬新闻；不把旧攻击、旧发布和单源归因补入正文。</td></tr><tr><td>AI产品更新</td><td>英文2、中文2</td><td>6</td><td>Claude Code 2.1.337收§3；其他旧功能或预告不重报。</td></tr><tr><td>芯片与算力</td><td>英文2、中文2</td><td>7</td><td>NVIDIA与TSMC收§4；合并同一事件多篇报道。</td></tr><tr><td>机器人与物理AI</td><td>英文2、中文2，另有补搜</td><td>8</td><td>可核候选为旧披露或缺独立双源，未出现合格本窗硬新闻，不借招聘或转载填补。</td></tr><tr><td>自动驾驶</td><td>英文2、中文2</td><td>6</td><td>Momenta首披许可收§5；测试与载客资格分开。</td></tr><tr><td>融资与并购</td><td>英文2、中文2</td><td>6</td><td>格式塔收§6；金额低于通常优先门槛，因脑数据、基础模型与功能解码的明确AI研发关联选入。</td></tr></tbody></table></div>\n<ul><li><strong>先广后深</strong>：九域共36个日期限定查询完成后，记录51组初始候选线索，再放行逐条深核。候选含旧闻、未核线索与跨域重叠，不等于51条合格新闻。工信部公开稿、OpenAI具体回应等为后补，不倒算为初始广搜成果。原始查询、逐组台账与放行时间留在研究目录。</li><li><strong>媒体归档</strong>：TechCrunch 12/4及12/3按日页未能直取；成功改读12月月度归档及下一页，把窗口附近全部可见标题纳入筛查。The Verge AI、VentureBeat AI栏目已直接打开；后者有Qwen新文、模型调试评测及旧M4内容，评测与新品发布分开。Reuters Technology、AP Technology、欧委会Press Corner未能直取有效列表，不能声称这些栏目没有新闻。另读Techmeme时序作召回，不把它当独立事实来源。</li><li><strong>时区处理</strong>：逐条以原文绝对时间核对，不拿Techmeme收录时刻当事件首披；美东日期与UTC日期分别计算。文章后续更新可以用于核查，但不把窗口后新增事实混入本窗事件。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Raw Story／AlterNet</td><td>12/4新上诉判决；只恢复修改DMCA诉请与继续程序的路径，不是训练侵权、合理使用或赔偿的实体终审。多数意见与异议2比1，细节以法院原件为准。</td></tr><tr><td>工信部IDC计费</td><td>成文9/24、官网12/4 16:18北京时间公开；经济参考网记者同日获悉、独立采访。写“公开”而非当天签发。定向检索未定位到更早公开；8月四省试点仅属旧背景，不当作新措施。无统一Token单价或统一整改期限。</td></tr><tr><td>Qwen参数与部署</td><td>350亿为模型主体，另有200亿n-gram嵌入及20亿多token预测模块；实际权重负担不能只按30亿激活量估算。开放权重与最长上下文的设备可用性分开。独立媒体引用评测不等于本报告复现。</td></tr><tr><td>Kaplan曲线</td><td>为12/4首次公开的公司曲线与治理建议；不同厂商数据集、单位、设置不一致，不可据曲线高低排名。AECI及训练计算量均按公司披露，不把建议当已生效上限。</td></tr><tr><td>OpenAI回应</td><td>Meinke原质疑为12/3旧内容；本期仅收Mark Chen 12/4 21:52 UTC对具体权限与报告约束的新回应。offered access写成“提出开放／提供”，不当成评估方已经收到全部材料；单个模型完整RL谱系不等于全公司或全部预训练。</td></tr><tr><td>Claude Code</td><td>官方Release published_at为12/4 19:25:32 UTC，独立Radar在20:26:58 UTC更新后明确加入本版；不拿编辑稿早先初发时间证明后发功能。Git插件、后台Skill与第三方提供商限制逐项核对，未虚构性能提速数字。</td></tr><tr><td>NVIDIA</td><td>公司内部认定发生12/3，SEC首次公开为12/4 21:45:13 UTC，二者不混用；撤回内控有效性结论不等于历史财报已错报或出口已违法。AP现载体更新到12/5 00:04 UTC，正文事实均由窗口内SEC原件支持，不借更新跨窗。</td></tr><tr><td>TSMC</td><td>只报双方一致确认的新增$1,000亿及第五期动工。Reuters称在原$2,650亿之外追加，CNBC更正称追加后合计$2,650亿；不自行相加成确定$3,650亿。承诺、施工与产能上线分开。</td></tr><tr><td>Momenta</td><td>12/4首次披露11/30获测试号牌；日期与财联社、IT之家原文对应，不改成12/4获批。无图方案等为公司说法，未独立验证安全性能，测试许可不推出收费载客。</td></tr><tr><td>格式塔</td><td>新Pre-A超3亿元人民币、累计近9亿元；资金与模型研究方向具体可核，设备验证、注册准备及2027年1月展示计划不写成获批或已有临床疗效。</td></tr><tr><td>Chrome P-256</td><td>Google原公告published_at为12/3 22:26 UTC，虽12/4修改及被媒体集中报道，仍属窗外，剔除。12/4 CQRP正式政策另有新版本，但未取得足够独立交叉报道，不另写一条。</td></tr><tr><td>DoorDash／Endor／Terraform／Copilot</td><td>DoorDash更早披露12/3 23:10 UTC及更早本地报道；Endor原通稿12/3美东09:00；Terraform原登记与官方帖12/3；Copilot同版同地域可用性已见11/20官方说明。均不因12/4报道或博客再收。</td></tr><tr><td>News Corp／Brave、F5／Zenity</td><td>前者12/2撤诉协议、12/3结案，路透载体12/3 23:02 UTC已报；后者公告12/3 18:00美东即23:00 UTC。12/4转载、SEC上传或新的收购金额转述不改变旧首披，剔除。</td></tr><tr><td>机器人及其他融资</td><td>Sunday演示原披露12/3；PIA／Siemens11/30；Waabi／Crusoe12/2；LEMO平台此前已发布、当日视频缺新版本与独立核实。三星洽购Modexus仍为同一匿名Bloomberg链，未补为独立双源。Baseten、Cognition等旧融资不因前刊取舍而变成本窗新融资。</td></tr><tr><td>腾讯数学与模型线索</td><td>部分12/4汇编将HyProver及52道数学题轨迹写作当日更新；官方GitHub明确为11/26及12/1旧披露，剔除。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li><strong>生成者与归属</strong>：本报告由OpenAI Codex生成；涉及OpenAI的条目已就地披露并引用外部报道。厂商指标、计划、订单与研究主张保留归属，不声称本报告独立复现、审计或临床验证。</li><li><strong>访问限制</strong>：Bloomberg Law仅公开前段可读，未使用不可读付费部分补数字，裁决细节来自法院原件。Mark Chen直接X页未能取得可读正文，逐字读取同一原帖镜像及明确UTC日期，镜像不计为第二独立来源；另有TechCrunch独立报道交叉。TechCrunch与路透Investing载体普通HTTP403，采用可读网页抓取及原件交叉；部分列表抓取失败或日期不足，已逐站保留限制。</li><li><strong>格式塔原页</strong>：/news/32可从网页检索读取公司文章全文，普通HTTP却返回首页SSR；没有将HTTP200误作文章全文读取成功。另一来源为红星新闻记者王俊峰的独立采访稿，已读全文。</li><li><strong>后续日期口径</strong>：NVIDIA约12/9为推算，依据10/25季度结束、<a href=\"https://www.sec.gov/about/forms/form10-q.pdf\" target=\"_blank\" rel=\"noreferrer\">SEC Form 10-Q</a>加速申报40日规则及公司原期限后5个日历日的申报安排；不是公司保证届时完成调查。12/10保全确认沿用前刊明确的原信期限，不与季报补交合并。</li><li><strong>质量校验</strong>：10段正文均逐条计数为280–390字符，标题不超过26字，摘要与4条🔥对应；前两期正式稿、数字、日期、独立来源及公开／计划／实际完成的区别均经过交叉审稿。研究稿与正式入口隔离，全部自检完成后才发布。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
