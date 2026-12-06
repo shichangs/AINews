@@ -8,13 +8,9 @@
 ## 🔥 本周亮点（Top 5）
 
 1. **Oracle的客户增长预期转弱，组合最大周跌同时伴随信用压力**。2026-12-04股价跌9.4%，全周跌**9.0%**至**$97.52**。路透将股债走弱联系到WSJ关于OpenAI未达内部收入目标的报道；内部目标不是已审计收入，市场担忧也不是合同已违约。相比上期融资缓解，持仓逻辑受到的挑战转为客户需求、回款及自身融资成本能否同时兑现。（来源：[路透：Oracle信用重新定价](https://www.investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707) · [Yahoo Finance：12-04市场时序](https://au.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html)）
-
 2. **NVIDIA的披露控制成为新增风险，盘中预期与盘后文件分别看待**。2026-12-04公司正式提交延期通知，确认重大内控缺陷并撤回相关内控有效性结论；公司仍称没有造成历史财务报表错报。股价全周跌**7.8%**，周五跌幅与媒体提前报道的延期预期有关，不能倒因为收盘后文件。约12-09交表为期限推算，12-10确认记录保全则是另一项已排定要求。（来源：[NVIDIA：12-04延期申报原件](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf) · [路透：12-04盘中延期预期与股市下跌](https://www.investing.com/news/economy-news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-5066825)）
-
 3. **SpaceX签下最终设备租约，融资落实伴随明确的现金和利息约束**。2026-12-04披露的合同把设备采购上限**$513亿**与租赁融资本金约**$436亿**分开：设备分批交付，每批有预付款，不能将上限视为已到账现金或投运规模。相较上期融资承诺与定价，本周新增的是最终协议；12-08锁定期节点又带来潜在供给变化，但解除限制不等于股东必然出售。（来源：[SpaceX / SEC：Apollo 最终设备租赁协议](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) · [SpaceX / SEC：IPO 与锁定期原始条款](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm)）
-
 4. **Amazon同时兑现产品发布和可转债交割，经营回报仍待独立验证**。2026-12-01推出Ergo模型服务，标准部署与Turbo限量预览的开放范围不同；12-04又完成**$130亿**、票息**0.75%**的可转债。模型性能属于公司自报，融资所得不是AWS收入，低票息也不消除转换义务。相较上期技术合作协议，本周增加了实际产品和资金落点，但AMZN全周仅涨0.2%，不能把发布会进度等同利润已兑现。（来源：[Amazon：re:Invent实际发布汇总](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [SEC：12/4可转债完成交割](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm)）
-
 5. **Micron领涨组合，存储需求判断与台湾劳资风险仍须分开**。全周涨**12.4%**至**$727.08**，最大单日上涨在2026-11-30，可信市场报道指向存储股共同反弹，未核到一笔新增订单足以解释全部涨幅。12-01管理层供需判断不能倒填为周一催化；12-04调解仍无共识，工会已宣布12-07抗议安排。景气预期与实际劳动协议分别影响经营，不能把抗议计划直接写成全厂停工。（来源：[Yahoo Finance：11-30存储股共同反弹](https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html) · [公视：12-04调解未果及后续安排](https://news.pts.org.tw/article/838589)）
 
 *相关披露：本报告由OpenAI Codex生成；OpenAI相关经营报道采用外部来源，未取得其内部财务数据。*
