@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:26:43.732Z",
+  "generatedAt": "2026-12-09T01:15:28.745Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,195 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "label": "12月9日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月9日",
+      "summary": "- 🔥 欧盟正式指定两大云平台为守门人：AWS与Azure进入DMA监管范围，有6个月落实相关合规义务。\n- 🔥 美司法部追加GPU转运案被告：解封涉及3名个人的追加起诉书，新列Shao为被告，并指其为Megaspeed采购融资及转运；尚未经定罪。\n- 🔥 Anthropic禁止研发密码破解方法：政策覆盖全部客户，公司预计新护栏影响不足0.006%的Opus会话。\n- 🔥 Meta更新轻量模型并降价：Ember 1.1输入、输出token单价降30%，官方免费期持续至12/15。\n- 🔥 Samsung签约收购散热设备商：交易对应约$145亿股权价值，预计2027年中交割，尚待股东及监管批准。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 欧盟将AWS与Azure列为守门人",
+          "detail": "两家云商有6个月落实相关义务，现阶段是正式纳入监管，而非已经因不合规被罚。欧盟委员会12/8将Amazon的AWS与Microsoft的Azure指定为DMA云计算守门人，确认此前初步判断；委员会认为，专有技术、服务广度及AI投资强化了客户对两套生态的依赖。路透援引欧盟官员称，…",
+          "links": [
+            {
+              "label": "欧盟委员会正式公告",
+              "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+            },
+            {
+              "label": "路透（经Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
+            }
+          ],
+          "anchor": "欧盟将aws与azure列为守门人"
+        },
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 📌 美国追加起诉Shao涉GPU转运",
+          "detail": "检方首次在这份追加起诉书中明确指称Shao为Megaspeed采购融资并安排转运，但案件仍处指控阶段。美国司法部12/8解封文件，将Shuwei “Sam” Shao加入Liaw与Chang此前被控的服务器转运案，指其以自有企业掩盖实际下游买家为Megaspeed及中国客户。检…",
+          "links": [
+            {
+              "label": "美国司法部追加起诉公告",
+              "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            },
+            {
+              "label": "路透（经AOL）",
+              "url": "https://www.aol.com/articles/three-people-charged-conspiring-divert-163143000.html"
+            }
+          ],
+          "anchor": "美国追加起诉shao涉gpu转运"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Claude 禁止研发新密码破解法",
+          "detail": "新限制覆盖所有客户，加入网络安全验证计划也不能豁免；为应用加入加密、修复密码代码漏洞仍属允许用途。Anthropic 12/8 更新 Usage Policy，禁止用 Claude 开发破解广泛使用密码体系的新方法、改进现有攻击，或求解其安全性依赖的数学问题。扩展护栏已部署到…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+            },
+            {
+              "label": "Engadget",
+              "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+            }
+          ],
+          "anchor": "claude-禁止研发新密码破解法"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Meta发布Ember 1.1，单价降30%",
+          "detail": "开发者复用长上下文不再支付长度溢价，短期还可免费测试，但这次是托管模型更新，并非开放权重。Meta 12/8 推出 Muse Ember 1.1，面向 Agent、编码和多模态任务；新输入及输出 token 标价较前代降低 30%，缓存输入读取降 50%。免费期结束后的标准价格…",
+          "links": [
+            {
+              "label": "Meta",
+              "url": "https://research.meta.ai/blog/muse-ember-1-1"
+            },
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"
+            }
+          ],
+          "anchor": "meta发布ember-1-1-单价降30"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Canva推出Cora，整合设计流程",
+          "detail": "交付物可以直接改文字、图片和版式，用户不必为局部调整重新生成整张设计。Canva 12/8 推出 Cora，将此前分散处理任务的多个 Agent 合并为能执行完整项目的单一助手：从简报生成演示、网页、社交内容等，并可在后台继续工作。其核心是原生理解 Canva Design F…",
+          "links": [
+            {
+              "label": "Canva",
+              "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+            },
+            {
+              "label": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+            }
+          ],
+          "anchor": "canva推出cora-整合设计流程"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Nano Banana 3新增分层编辑",
+          "detail": "输出开始从不可拆分的图片转向可继续编辑的素材：API 和 Flow 能生成分层 SVG，让文字保留可编辑状态，阴影与反射随场景调整。Google 12/8 发布 Nano Banana 3，可用点选、涂画或文字定位对象，拆出背景、物体和文字层，并补齐被遮挡部分；透明背景、指定色…",
+          "links": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+            }
+          ],
+          "anchor": "nano-banana-3新增分层编辑"
+        },
+        {
+          "tag": "芯片",
+          "impact": "资本",
+          "title": "Synopsys季收$26.12亿，订单攀升",
+          "detail": "财年末积压订单升至约$140亿，较上一季增加逾$30亿，需求可见性提高，但订单尚未全部确认为收入。Synopsys于12/8公布截至10/31的第四财季业绩，收入$26.12亿，上年同期为$22.55亿；公司将增长与AI驱动的芯片设计、IP及仿真需求联系起来。同期GAAP净利润…",
+          "links": [
+            {
+              "label": "Synopsys财报原件",
+              "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+            },
+            {
+              "label": "Benzinga",
+              "url": "https://www.benzinga.com/markets/earnings/26/12/63979884/snps-q4-26-earnings"
+            }
+          ],
+          "anchor": "synopsys季收-26-12亿-订单攀升"
+        },
+        {
+          "tag": "机器人",
+          "impact": "资本",
+          "title": "Overland筹$3.6亿扩产自主地面车",
+          "detail": "新增融资安排含扩大的$6,000万风险债务额度，公布金额不能全部算作股权融资。12/8，Overland AI公布$3.6亿融资安排，由Benchmark领投，估值达$15亿；CEO向CNBC确认，这笔融资结束了B轮募集，连同2月首批资金，该轮股权与债务安排累计$4.6亿。公司…",
+          "links": [
+            {
+              "label": "Overland AI",
+              "url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+            },
+            {
+              "label": "GeekWire",
+              "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+            }
+          ],
+          "anchor": "overland筹-3-6亿扩产自主地面车"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Waymo在五地扩区逾230平方英里",
+          "detail": "达拉斯新增服务区覆盖Medical City Dallas医院、Preston Hollow及Topgolf一带，方便居民就医及出行。12/8，Waymo宣布扩大得州与佛州五个大都会区的运营范围，新增总面积超过230平方英里，涉及Dallas、Houston、Miami、Orl…",
+          "links": [
+            {
+              "label": "Waymo",
+              "url": "https://waymo.com/blog/shorts/holidays-expansion-26/"
+            },
+            {
+              "label": "Dallas Morning News / Yahoo",
+              "url": "https://autos.yahoo.com/ev-and-future-tech/articles/waymo-dallas-area-grows-85-170000888.html"
+            }
+          ],
+          "anchor": "waymo在五地扩区逾230平方英里"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Samsung拟以$145亿收购Modexus",
+          "detail": "交易预计于2027年中交割，仍需至少三分之二Modexus在外普通股同意，并通过美国反垄断与外资安全审查。12/8 UTC，Samsung与Modexus公布确定协议：Samsung拟以每股$267.35现金收购标的全部股权，对应约$145亿股权价值，由现有现金支付；这比此前匿…",
+          "links": [
+            {
+              "label": "Samsung Newsroom",
+              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+            },
+            {
+              "label": "Reuters / StreetInsider",
+              "url": "https://new.streetinsider.com/Reuters/Samsung%2BElectronics%2Bto%2Bbuy%2BModexus%2BSolutions%2Bfor%2B%2414.5%2Bbillion%2Bin%2Bits%2Bbiggest%2Bacquisition/27452692.html"
+            }
+          ],
+          "anchor": "samsung拟以-145亿收购modexus"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-09.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>欧盟正式指定两大云平台为守门人</strong>：AWS与Azure进入DMA监管范围，有<strong>6个月</strong>落实相关合规义务。</li><li>🔥 <strong>美司法部追加GPU转运案被告</strong>：解封涉及<strong>3名个人</strong>的追加起诉书，新列Shao为被告，并指其为Megaspeed采购融资及转运；尚未经定罪。</li><li>🔥 <strong>Anthropic禁止研发密码破解方法</strong>：政策覆盖全部客户，公司预计新护栏影响不足<strong>0.006%</strong>的Opus会话。</li><li>🔥 <strong>Meta更新轻量模型并降价</strong>：Ember 1.1输入、输出token单价降<strong>30%</strong>，官方免费期持续至<strong>12/15</strong>。</li><li>🔥 <strong>Samsung签约收购散热设备商</strong>：交易对应约<strong>$145亿股权价值</strong>，预计<strong>2027年中</strong>交割，尚待股东及监管批准。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"欧盟将aws与azure列为守门人\">🔥 欧盟将AWS与Azure列为守门人</h4>\n<p>两家云商有<strong>6个月</strong>落实相关义务，现阶段是正式纳入监管，而非已经因不合规被罚。欧盟委员会12/8将Amazon的<strong>AWS</strong>与Microsoft的<strong>Azure</strong>指定为<strong>DMA</strong>云计算守门人，确认此前初步判断；委员会认为，专有技术、服务广度及AI投资强化了客户对两套生态的依赖。路透援引欧盟官员称，义务涉及数据访问、可携带性和数据隔离，避免云商利用托管服务中的信息与第三方竞争；客户终止合同时，不得设置不成比例的罚金或数据保留限制。对部署模型和Agent的企业，变化集中在迁移选择、退出条件及业务数据边界，并不意味着所有云平台已经互通。Amazon表示将向欧盟法院上诉，Microsoft则质疑未覆盖Google Cloud；这些反对意见没有改变当天已作出的指定决定。未来是否另加互操作义务，仍与本次要求分开处理。 <span class=\"inline-source\">（来源：<a href=\"https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en\" target=\"_blank\" rel=\"noreferrer\">欧盟委员会正式公告</a> / <a href=\"https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750\" target=\"_blank\" rel=\"noreferrer\">路透（经Investing.com）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"美国追加起诉shao涉gpu转运\">🔥 📌 美国追加起诉Shao涉GPU转运</h4>\n<p>检方首次在这份追加起诉书中明确指称Shao为Megaspeed采购融资并安排转运，但案件仍处指控阶段。美国司法部12/8解封文件，将<strong>Shuwei “Sam” Shao</strong>加入Liaw与Chang此前被控的服务器转运案，指其以自有企业掩盖实际下游买家为<strong>Megaspeed</strong>及中国客户。检方称，相关人员在合规审核受阻后借日本及东南亚公司下单，并以假服务器应对检查；此前案件涉及约<strong>$25亿</strong>服务器，这不是Shao个人新增采购额。路透报道，三人被控共谋违反出口管制、走私及欺诈美国，Liaw已否认指控，另两人仍在逃。相较前刊公开国会问答，本次增量是新增被告及刑事起诉中的具体交易链，详见 12-08 归档 §1。它为审查供应链合规提供正式案卷线索，不能外推为NVIDIA、Supermicro或Megaspeed已经被定罪；司法部明确，被告在被证明有罪前均推定无罪。 <span class=\"inline-source\">（来源：<a href=\"https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\" target=\"_blank\" rel=\"noreferrer\">美国司法部追加起诉公告</a> / <a href=\"https://www.aol.com/articles/three-people-charged-conspiring-divert-163143000.html\" target=\"_blank\" rel=\"noreferrer\">路透（经AOL）</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"claude-禁止研发新密码破解法\">🔥 Claude 禁止研发新密码破解法</h4>\n<p>新限制覆盖所有客户，加入网络安全验证计划也不能豁免；为应用加入加密、修复密码代码漏洞仍属允许用途。Anthropic 12/8 更新 <strong>Usage Policy</strong>，禁止用 Claude 开发破解广泛使用密码体系的新方法、改进现有攻击，或求解其安全性依赖的数学问题。扩展护栏已部署到 <strong>Opus 5.5</strong>、Fable 5.2 和 Mythos 5.2，公司估计会影响不足 <strong>0.006%</strong> 的 Opus 会话；请求分类中还将加入 cryptanalysis 标签。禁令同时涉及现行标准和后量子替代方案，但不等于禁止全部密码学研究或非密码用途的量子算法。公司承认，新密码设计、数论和计算复杂性等合规研究也可能误触拦截，可通过 Claude Code 反馈。对科研用户，实际边界取决于研究是否推进破解方法，以及护栏能否区分允许的数学工作。 <span class=\"inline-source\">（来源：<a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/\" target=\"_blank\" rel=\"noreferrer\">Engadget</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"meta发布ember-1-1-单价降30\">🔥 Meta发布Ember 1.1，单价降30%</h4>\n<p>开发者复用长上下文不再支付长度溢价，短期还可免费测试，但这次是托管模型更新，并非开放权重。Meta 12/8 推出 <strong>Muse Ember 1.1</strong>，面向 Agent、编码和多模态任务；新输入及输出 token 标价较前代降低 <strong>30%</strong>，缓存输入读取降 <strong>50%</strong>。免费期结束后的标准价格为每百万输入 token <strong>$0.07</strong>、输出 token <strong>$0.35</strong>，各提示词长度采用相同单价。模型已进入 Muse Code 和 Meta Model API，也可经合作平台调用。Meta 所称每任务成本约减半，属于结合模型耗用量与标价的评测口径，不能直接当成所有线上业务的账单降幅。对把较大模型用于规划、把轻量模型用于批量执行的团队，取消长提示词加价更利于重复调用已有上下文。官方免费安排持续至 <strong>12/15</strong>。 <span class=\"inline-source\">（来源：<a href=\"https://research.meta.ai/blog/muse-ember-1-1\" target=\"_blank\" rel=\"noreferrer\">Meta</a> / <a href=\"https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half\" target=\"_blank\" rel=\"noreferrer\">VentureBeat</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"canva推出cora-整合设计流程\">Canva推出Cora，整合设计流程</h4>\n<p>交付物可以直接改文字、图片和版式，用户不必为局部调整重新生成整张设计。Canva 12/8 推出 <strong>Cora</strong>，将此前分散处理任务的多个 Agent 合并为能执行完整项目的单一助手：从简报生成演示、网页、社交内容等，并可在后台继续工作。其核心是原生理解 <strong>Canva Design Format</strong>，结合前沿推理模型与自研 Craft、Brush，使输出保持可编辑、可协作，并接入品牌素材及关联应用的上下文。官网自报重建架构后 AI 交付成本最高下降 <strong>95%</strong>；这是平台成本口径，不是向客户承诺同等幅度降价，也未经独立复现。产品提供 Standard、Premium、Ultra 分档以权衡成本和能力，当日开始全球分阶段推出，Free、Pro 用户可用。对需要多人反复修改的营销团队，增量是把生成、编辑与协作放进同一项目；执行范围仍由 Canva 的格式、关联应用和内置工具决定。 <span class=\"inline-source\">（来源：<a href=\"https://www.canva.com/newsroom/news/cora-ai-creative-partner/\" target=\"_blank\" rel=\"noreferrer\">Canva</a> / <a href=\"https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/\" target=\"_blank\" rel=\"noreferrer\">9to5Mac</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"nano-banana-3新增分层编辑\">Nano Banana 3新增分层编辑</h4>\n<p>输出开始从不可拆分的图片转向可继续编辑的素材：API 和 Flow 能生成分层 SVG，让文字保留可编辑状态，阴影与反射随场景调整。Google 12/8 发布 <strong>Nano Banana 3</strong>，可用点选、涂画或文字定位对象，拆出背景、物体和文字层，并补齐被遮挡部分；透明背景、指定色号和字体也进入同一流程。原生生成支持 <strong>1K、2K</strong>，更高的 <strong>4K、8K</strong> 属于上采样输出，不能等同原生高分辨率生成。模型当日开始向 Gemini app、Search 等入口全球滚动推出，开发者可经付费 <strong>Gemini API</strong> 调用；具体编辑能力随产品入口不同。Google 还宣布接入 Adobe、Figma 等工作流，并为生成或编辑的图片加入水印及内容凭证。对广告与电商制作，增量是修改局部、复用图层和保持多轮主体一致；这些是厂商声明的能力，公告没有给出独立生产成功率。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\" target=\"_blank\" rel=\"noreferrer\">Google</a> / <a href=\"https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\" target=\"_blank\" rel=\"noreferrer\">TechCrunch</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"synopsys季收-26-12亿-订单攀升\">Synopsys季收$26.12亿，订单攀升</h4>\n<p>财年末积压订单升至<strong>约$140亿</strong>，较上一季增加逾$30亿，需求可见性提高，但订单尚未全部确认为收入。Synopsys于12/8公布截至10/31的第四财季业绩，收入<strong>$26.12亿</strong>，上年同期为$22.55亿；公司将增长与AI驱动的芯片设计、IP及仿真需求联系起来。同期GAAP净利润为<strong>$1.62亿</strong>，低于上年同期的$4.487亿，而调整后盈利上升。公司调整后口径剔除了收购摊销、股权激励及重组等项目，收入与订单增长不能直接等同于会计利润同步增长。公司维持投资者日给出的FY2027收入目标，前提包括出口管制与实体清单限制不再变化，这不是无条件上调指引。公司计划12/30前提交含最终财务报表的10-K，当前业绩附件仍标未经审计。 <span class=\"inline-source\">（来源：<a href=\"https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx\" target=\"_blank\" rel=\"noreferrer\">Synopsys财报原件</a> / <a href=\"https://www.benzinga.com/markets/earnings/26/12/63979884/snps-q4-26-earnings\" target=\"_blank\" rel=\"noreferrer\">Benzinga</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"overland筹-3-6亿扩产自主地面车\">Overland筹$3.6亿扩产自主地面车</h4>\n<p>新增融资安排含扩大的<strong>$6,000万</strong>风险债务额度，公布金额不能全部算作股权融资。12/8，Overland AI公布<strong>$3.6亿</strong>融资安排，由Benchmark领投，估值达<strong>$15亿</strong>；CEO向CNBC确认，这笔融资结束了B轮募集，连同2月首批资金，该轮股权与债务安排累计$4.6亿。公司将建设面向批量制造的专用机器人厂，并拓展海外业务及新产品；产量提高逾一倍是公司目标，厂址和投产日尚未公布。公司介绍，IBEX与ULTRA搭载OverDrive自主导航软件，面向补给、侦察等越野任务，单个操作员可为车队分配任务，而非逐车遥控驾驶。既有陆军、海军陆战队使用及演习记录提供了部署背景，但不等于本次新增采购；资金能否转成批量交付，仍受新厂建设和实际生产能力约束。 <span class=\"inline-source\">（来源：<a href=\"https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems\" target=\"_blank\" rel=\"noreferrer\">Overland AI</a> / <a href=\"https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/\" target=\"_blank\" rel=\"noreferrer\">GeekWire</a>）</span></p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"waymo在五地扩区逾230平方英里\">Waymo在五地扩区逾230平方英里</h4>\n<p>达拉斯新增服务区覆盖Medical City Dallas医院、Preston Hollow及Topgolf一带，方便居民就医及出行。12/8，<strong>Waymo</strong>宣布扩大得州与佛州五个大都会区的运营范围，新增总面积<strong>超过230平方英里</strong>，涉及Dallas、Houston、Miami、Orlando和Tampa；这是既有市场扩区，并非首次进入五座城市。《Dallas Morning News》采访发言人确认，达拉斯新增35平方英里，总覆盖升至<strong>85平方英里</strong>。Houston扩至市中心以东及The Heights更多街区，Miami向西及Doral延伸，Orlando向西和南扩大，Tampa南北两侧覆盖接近翻倍。官方同篇提及的Las Vegas北部增区发生在上月，不计入本次新面积。乘客仍需通过应用或服务地图核对起终点，新增区域不代表城市全域均可叫车，也没有披露对应新增车队规模。 <span class=\"inline-source\">（来源：<a href=\"https://waymo.com/blog/shorts/holidays-expansion-26/\" target=\"_blank\" rel=\"noreferrer\">Waymo</a> / <a href=\"https://autos.yahoo.com/ev-and-future-tech/articles/waymo-dallas-area-grows-85-170000888.html\" target=\"_blank\" rel=\"noreferrer\">Dallas Morning News / Yahoo</a>）</span></p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"samsung拟以-145亿收购modexus\">🔥 Samsung拟以$145亿收购Modexus</h4>\n<p>交易预计于<strong>2027年中</strong>交割，仍需至少三分之二Modexus在外普通股同意，并通过美国反垄断与外资安全审查。12/8 UTC，Samsung与Modexus公布确定协议：Samsung拟以每股<strong>$267.35</strong>现金收购标的全部股权，对应约<strong>$145亿股权价值</strong>，由现有现金支付；这比此前匿名消息所述洽谈推进至正式签约，尚非完成收购。Modexus原名Modine，业务同时覆盖数据中心散热与商用暖通空调，拥有空气及液体冷却、冷水机等技术。Samsung计划让其成为独立运营的全资子公司，与欧洲FläktGroup形成互补，扩大面向北美大型云厂商及数据中心运营商的产品与客户覆盖。收购规模反映控制权交易，不是当天新增数据中心建设投入；标的既有业务也不能全部算作AI收入。双方董事会虽已一致批准，股东、监管及其他交割条件仍未完成。 <span class=\"inline-source\">（来源：<a href=\"https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth\" target=\"_blank\" rel=\"noreferrer\">Samsung Newsroom</a> / <a href=\"https://new.streetinsider.com/Reuters/Samsung%2BElectronics%2Bto%2Bbuy%2BModexus%2BSolutions%2Bfor%2B%2414.5%2Bbillion%2Bin%2Bits%2Bbiggest%2Bacquisition/27452692.html\" target=\"_blank\" rel=\"noreferrer\">Reuters / StreetInsider</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>12/9（公司公告日期，未给具体时段）</strong> — CoreWeave预计完成前刊所述股权与权证融资交割；本次新闻窗口尚未覆盖该日结果（详见12-08归档§5）。</li><li><strong>12/15</strong> — Meta公布的Ember 1.1免费期持续至该日，未给UTC截止小时；之后按标准token价格计费（详见§2）。</li><li><strong>12/30前</strong> — Synopsys计划提交包含最终财务报表的10-K；当前业绩附件仍标未经审计（详见§5）。</li><li><strong>正式指定后6个月内</strong> — AWS与Azure落实本次DMA相关义务；不据公告日推定送达时点或虚构精确截止日（详见§1）。</li><li><strong>2027年中</strong> — Samsung与Modexus预计完成收购，须取得股东、反垄断及外资安全等批准（详见§8）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-09 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-08 00:00 至 2026-12-09 00:00，仅收首次发生或首次披露落在窗口内的增量</td></tr><tr><td>对应北京时间</td><td>12/8 8:00 至 12/9 8:00；报告日为12/9</td></tr><tr><td>归档比对</td><td>已完整读取原入口12/8正式稿，核对其9条事件与跟踪清单；12/7在原入口及仓库对应路径均缺失，无法完成该期逐条去重，不把研究底稿当正式归档</td></tr><tr><td>前刊节点回查</td><td>Suno数周计划仍在观察窗口，已查原公告、发行说明、产品与帮助页，未核得Liner Notes或human-authored标识实际开放确认，未推断其尚未上线；CoreWeave12/9、Cohere12/14及Wing2027节点尚未在本UTC窗口到期</td></tr><tr><td>收录与排序</td><td>收10条、覆盖8个正文板块。正式监管决定与刑事追加起诉居首，其后为Labs安全与定价、Agent、产品、算力、物理AI、自动驾驶及并购；DOJ事项为同一调查线的新法律动作，标跟进并回指12/8归档§1</td></tr><tr><td>时区边界</td><td>Samsung官网日期为韩国12/9，原HTML时间08:10+09换算为UTC12/8 23:10；路透首次可读报道23:03 UTC亦在窗口内，不按韩国页首日期或聚合收录时间排入排出</td></tr><tr><td>后续节点</td><td>只列来源明确给出的日期或时间窗口，部分跨周；预计交割、合规期限、免费期及计划提交文件分别保留原条件，未写成已完成</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>下表均为本次逐站实际打开列表后的记录。“无窗口内可见新条目”仅限所读列表覆盖；失败、空壳、陈旧或缺日期不等于无新闻。另行打开的单篇原件与新闻列表访问状态分别记录。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>无窗口内可见新条目</td><td>最新可读逐篇日期12/5；另取Claude政策更新原文收§2，不把Newsroom缺条目当全公司无新</td></tr><tr><td>OpenAI News</td><td>有窗口内按日候选</td><td>12/8关键漏洞协调响应与Millennium合作标题，未入选，不重报前刊互操作联盟</td></tr><tr><td>Google DeepMind Blog</td><td>新标题、日期不足</td><td>Nano Banana 3卡片仅标12月；另核Google正式公告与时间，收§4</td></tr><tr><td>Google Blog</td><td>日期不足</td><td>顶卡可读但列表缺逐篇日期；正式Nano Banana 3文章已直取，收§4</td></tr><tr><td>Meta AI Blog</td><td>未能直取</td><td>不沿用前日陈旧列表结论；另核Meta Research新模型全文，收§2</td></tr><tr><td>xAI新闻</td><td>无窗口内可见新条目</td><td>跳转后最新可读10/22伙伴网络，限所读范围</td></tr><tr><td>Microsoft Blog</td><td>未能直取</td><td>不能据此否认当日政策建议；广搜召回Brad Smith白皮书，未选入正文</td></tr><tr><td>NVIDIA Newsroom</td><td>有窗口内新条目</td><td>12/8 Perplexity Computer加速平台与内部采用博客，产品本身此前已发布，未当作本日首发</td></tr><tr><td>Claude Code Releases</td><td>有按日候选、UTC待单版核</td><td>v2.1.340列08 Dec 22:05；未完成独立二源核验，不为凑数收录</td></tr><tr><td>Cursor Changelog</td><td>无窗口内可见新条目</td><td>最新12/7 Multiplayer，不因前刊未选便换日期重报</td></tr><tr><td>GitHub Blog</td><td>日期不足</td><td>导航及分类可读，缺完整按日列表</td></tr><tr><td>GitHub Changelog</td><td>有窗口内按日候选</td><td>12/8密钥扫描GA等安全更新，未把所有通用安全功能强归AI新闻</td></tr><tr><td>DeepSeek API日志</td><td>无窗口内可见新条目</td><td>最新可读11/13，限所读API日志</td></tr><tr><td>Qwen Blog</td><td>未能直取</td><td>动态空壳无可读行，不判断无新</td></tr><tr><td>智谱</td><td>日期不足</td><td>产品卡及较早新闻可读，不能认定本日模型首发</td></tr><tr><td>Moonshot</td><td>无窗口内可见新条目</td><td>最新可读研究10/24，限该列表；AISI相关评估是另一个待核事件</td></tr><tr><td>MiniMax News</td><td>日期不足</td><td>NEW产品卡缺有效逐篇日期，不把旧权重计划当本日新增</td></tr><tr><td>字节Seed</td><td>无窗口内可见新条目</td><td>最新可读11/30；内部管理变化报道未取得本期所需完整交叉核验，未收</td></tr><tr><td>Suno Blog与跟踪页</td><td>列表无本窗新条目；交付未能确认</td><td>已另查发行说明、Credentials、帮助页及两个帮助分类，未把C2PA检测产品当Liner Notes或创作标识兑现</td></tr><tr><td>White House Briefings &amp; Statements</td><td>有窗口日期条目</td><td>12/8医院访问等标题，所见非AI产业硬新闻，未收</td></tr><tr><td>Federal Register 12/8目录</td><td>未能直取</td><td>不判断无新</td></tr><tr><td>Federal Register公检目录</td><td>有窗口文件</td><td>叙利亚EAR组别规则等；未仅凭出口规则标题推断AI直接增量，未收</td></tr><tr><td>欧盟Press Corner</td><td>未能直取</td><td>无可读行；另取DMA专站完整正式公告与路透，收§1</td></tr><tr><td>NHTSA新闻列表</td><td>无窗口内可见新条目</td><td>最新12/4，限新闻列表，不代表所有监管数据库无更新</td></tr><tr><td>FTC新闻列表</td><td>无窗口内可见新条目</td><td>最新12/3，限所读范围</td></tr><tr><td>SEC新闻列表</td><td>有窗口内新条目</td><td>12/8加密资产经纪商提案、跨境执法两项，未选入AI正文；另查Synopsys 8-K原件</td></tr><tr><td>中国网信办网信发布</td><td>无窗口内可见新条目</td><td>最新可读12/4，页面重建日不替代文章首披日</td></tr><tr><td>工信部主页</td><td>未能直取</td><td>本次失败，不沿用前日成功列表结论</td></tr><tr><td>NVIDIA投资者关系新闻</td><td>未能直取</td><td>未将前周季报或延期数据当本窗新披露</td></tr><tr><td>Broadcom投资者关系新闻</td><td>未能直取</td><td>12/9财报预期尚非本窗已公布结果</td></tr><tr><td>Marvell投资者关系新闻</td><td>有窗口内新条目</td><td>12/8 AEC产品公告已核原件与独立报道；本期算力板块优先收实际财报，未再加一条产品稿</td></tr><tr><td>C3 AI公司新闻</td><td>无窗口内可见新条目</td><td>最新12/2财报，未重报</td></tr><tr><td>C3 AI投资者关系入口</td><td>未能直取</td><td>与可读公司新闻页分别记录</td></tr><tr><td>CoreWeave Newsroom</td><td>日期不足</td><td>动态模板与摘要混合；前刊$30亿定价及总包不重报，预计12/9交割留作跟踪</td></tr><tr><td>CoreWeave投资者关系新闻</td><td>未能直取</td><td>不判断无新</td></tr><tr><td>Adobe News</td><td>未能直取</td><td>未把后续财报预期当实际结果</td></tr><tr><td>Oracle投资者关系新闻</td><td>日期不足</td><td>动态空壳，仅年份与导航，无有效逐篇日期</td></tr><tr><td>Synopsys新闻与IR列表</td><td>日期不足、部分未能直取</td><td>首个Newsroom路径失败，IR列表为动态壳；另开准确IR财报全文及SEC索引成功，收§5</td></tr><tr><td>AeroVironment投资者关系新闻</td><td>未能直取</td><td>搜索召回12/8财报，PDF直接打开失败；未完成独立双源与AI硬增量核实，未收</td></tr><tr><td>Navan投资者关系新闻</td><td>未能直取</td><td>搜索召回12/8财报，PDF直接打开失败；未完成深核，未收，不据失败断言无公告</td></tr><tr><td>Waymo Blog</td><td>有窗口内新条目</td><td>From the road区显示12/8扩区；单篇及独立采访已核，收§7</td></tr><tr><td>Tesla Blog</td><td>陈旧列表</td><td>可读首条2024年，不能确认近期完整更新</td></tr><tr><td>Baidu投资者关系新闻</td><td>无窗口内可见新条目</td><td>最新11/30，不能概括萝卜快跑其他渠道</td></tr><tr><td>Pony投资者关系新闻</td><td>未能直取</td><td>不判断无新</td></tr><tr><td>WeRide投资者关系新闻</td><td>未能直取</td><td>不判断无新</td></tr><tr><td>Figure News</td><td>陈旧列表</td><td>最新可读9月，不能确认近期覆盖</td></tr><tr><td>1X Discover</td><td>陈旧列表</td><td>最新可读7月，保留View More未展开限制</td></tr><tr><td>Unitree News</td><td>陈旧、日期不足</td><td>新闻列表未覆盖近期，H2-X仅导航名，无首发日期证据</td></tr><tr><td>NEURA News</td><td>无窗口内可见新条目</td><td>最新可读11/27，保留分页范围限制</td></tr><tr><td>LimX News</td><td>日期不足</td><td>置顶Pre-IPO融资缺日期，不按置顶认定当日新闻</td></tr><tr><td>Baseten Blog</td><td>日期不足</td><td>有真实标题无逐篇日期，不能判窗口完整无新</td></tr><tr><td>Cognition Blog</td><td>无窗口内可见新条目</td><td>最新融资条目12/3，未重报</td></tr><tr><td>Gestala News</td><td>无窗口内可见新条目</td><td>最新12/4融资，已有更早正式归档，不重报</td></tr><tr><td>DatologyAI Insights</td><td>无窗口内可见新条目</td><td>最新12/7融资已见12/8日报，未因转载收录时间再次刊发</td></tr></tbody></table></div>\n<p>另逐篇核对欧盟DMA决定、司法部追加起诉及案卷、Claude政策、Meta研究、Google、Canva、Synopsys财报、Overland、Waymo和Samsung原件；正文各保留两条实际来源。媒体栏目失败不妨碍另行读取可访问的通讯社单篇及授权载体。</p>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>检索板块</th><th>已搜与命中记录</th><th>正文处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>2轮，每轮英文、中文各1次；逐查询与候选见A台账</td><td>收欧盟正式指定；微软立法建议等未挤占本期已落地监管动作</td></tr><tr><td>司法与诉讼</td><td>2轮，每轮英文、中文各1次；A组三域合计15个初筛组，含旧闻及跨域重复线索</td><td>收DOJ新增被告与追加起诉，合并在§1；旧证词与后续分析不再单列</td></tr><tr><td>主要Labs与AI安全</td><td>2轮，每轮英文、中文各1次；C组逐查询计数与16个候选/跟踪组单独保存</td><td>收Claude用途政策与Ember 1.1；未将模型新评估日当原模型首发日</td></tr><tr><td>AI Agent与网络安全</td><td>2轮，每轮英文、中文各1次</td><td>收Cora；补丁总数口径冲突与AI发现子集未完成核验，不预选数字</td></tr><tr><td>AI产品更新</td><td>2轮，每轮英文、中文各1次</td><td>收Nano Banana 3；前刊Suno承诺单独回查，未当新产品已兑现</td></tr><tr><td>芯片与算力</td><td>2轮，每轮英文、中文各1次；另补当日财报日历及原件</td><td>收Synopsys；Marvell AEC具合格来源但为控制篇幅未另收，当前仍仅送样</td></tr><tr><td>机器人与物理AI</td><td>2轮，每轮英文、中文各1次；返回82个源文档块，含重复及旧文</td><td>收Overland；同一融资未拆成另一条资本新闻</td></tr><tr><td>自动驾驶</td><td>2轮，每轮英文、中文各1次；返回79个源文档块，含重复及旧文</td><td>收Waymo既有市场扩区，不写成新开五座城市</td></tr><tr><td>创业融资与并购</td><td>2轮，每轮英文、中文各1次；返回78个源文档块，含重复及旧文；B组三域合计16个去重候选</td><td>收Samsung确定协议；洽谈、签约与交割分别表述</td></tr></tbody></table></div>\n<ul><li>九域共完成36次带窗口日期的定向查询；官方巡检、媒体归档和广搜完成后，保守合并35组独立候选再开始深核。候选含待排旧和缺源线索，不等于35条已核实新闻；返回文档块不当作独立事件数。</li><li>TechCrunch 12/8与12/7按日页未能直取，补读12月归档并逐标题检查窗口附近条目；The Verge AI与VentureBeat AI栏目已直取，VB新增12/8两篇模型报道。路透科技、AP科技列表未能直取，另读取通讯社单篇与授权载体。欧盟Press Corner没有有效可读列表，DMA专站原文另取成功。Techmeme仅召回线索，不作独立新闻来源或首披时钟。</li><li>部分原稿普通HTTP请求返回403，但网页工具可提供全文索引；据实际可读原文及结构化日期核对。公司原件与独立采编分别计源，同一通讯社的多个转载不重复计数。TC、VB、Engadget等部分页面有使用限制，相关条目的技术与政策细节依可读官方原件，独立报道仅作有限的日期及事件交叉核验。未用不可读付费墙片段补数字。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>前刊9条事件</td><td>Cohere、互操作公开信、Muse欧盟上线、Suno计划、CoreWeave定价、Wing扩张及Datology融资均不重报；新DOJ刑事动作与已刊Teter证词分开，标跟进</td></tr><tr><td>DOJ约$25亿</td><td>是此前整体共谋案的服务器金额，不是Shao个人当日新增采购额；个人被控与公司定罪分开，被告仍享无罪推定</td></tr><tr><td>EC合规与互操作</td><td>6个月落实本次相关义务；可能未来另加的互操作要求不写成当前已经强制互通，不捏造送达后的精确日历截止日</td></tr><tr><td>NYT诉SpaceXSI</td><td>线索显示原立案12/7，未核明精确UTC是否落窗，未按12/8报道日期直接收录；不因公司命名分歧猜测被告实体</td></tr><tr><td>Anthropic密码禁令</td><td>与12/5联合声明是不同事件；当前标准、后量子密码及相关数学问题的边界按新政策原文写，不扩大成所有密码学或量子算法研究禁令；0.006%为公司预估Opus会话影响</td></tr><tr><td>Ember 1.1</td><td>token单价降30%、缓存读取降50%与厂商评测每任务成本约减半分口径；未写成开放权重，免费日期未补未经核实的具体小时</td></tr><tr><td>Nano Banana 3</td><td>原生1K/2K与上采样4K/8K分开，未写原生8K；不同入口提供的功能有差异，不把演示当独立成功率</td></tr><tr><td>Canva Cora</td><td>官网最高95%与公司通稿超过90%为兼容但不同表述，采用官方最高值并标平台自报成本；非用户降价。官网套餐表述不一致，正文仅用Free/Pro交集及分阶段推出，不宣称所有企业套餐已开放</td></tr><tr><td>Synopsys财报</td><td>季度与全年、订单与确认收入、GAAP与non-GAAP分开；FY2027目标维持投资者日口径，未写成新增上调；当前报表未经审计，计划12/30前提交10-K</td></tr><tr><td>Overland融资</td><td>新增$3.6亿含扩大风险债务额度$6,000万；连同2月首批的本B轮股权与债务安排累计$4.6亿，非本日全额股权或已经全部提款；旧军方使用记录不当新增采购</td></tr><tr><td>Waymo覆盖</td><td>官方超过230平方英里与第三方地图测算不混用；Dallas新增35、总85平方英里来自独立采访；Las Vegas上月扩区不计本日，Tampa接近翻倍不误写成Orlando</td></tr><tr><td>Samsung交易</td><td>韩国日期与UTC已换算；$145亿是股权价值，旧谈判金额与不同溢价基准不采用。董事会批准不等于股东及监管批准，交割仍为2027年中计划</td></tr><tr><td>Amazon/Rivr、Mecka等</td><td>保留为未进一步深核的候选，不虚称就绪；Rivr仅有美国12/7本地日期不能机械判为UTC窗外，未作排旧结论</td></tr><tr><td>OpenAI update-aware研究</td><td>已找到本窗官方披露，但未取得所需独立第二源，未收；同理不凭单个内部备忘录报道补中国AI板块</td></tr><tr><td>Marvell与Perplexity</td><td>AEC完整产品线已核原件与独立技术报道，当前送样、预计2027年一季度正式供货，未当已规模部署；Perplexity本地产品此前已发布，12/8新博客不自动等于产品首发</td></tr><tr><td>Suno兑现情况</td><td>原公告仍写未来数周；Credentials是C2PA凭证检测，不是Liner Notes或可选人类创作标识。未核得那两项实际开放确认，未据此断言尚未上线</td></tr><tr><td>篇幅与格式</td><td>10条正文逐条计数在280–390可见字符内，标题不超过26字符，每条两来源；5条摘要与5个火焰标记对应，采编说明仅在文末</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成，依据公开原件与外部报道；未取得所涉公司的内部信息，未独立复现模型性能、平台成本或安全护栏效果。</li><li>模型定价与能力、受影响会话估计、Canva成本改善、Overland扩产目标等按厂商归属保留；财报数据依公司原件，指引与计划不当既成事实。DOJ案情保留检方指控与辩方状态。</li><li>12/7正式档缺失、列表不可读、日期不足及未取得合格交叉来源均已如实列出；不据此断言相关公司或中国行业无新闻。研究台账、未入选候选及证据保存在research子目录，不作为正式日报发布。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
