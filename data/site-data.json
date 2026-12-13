@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:11:43.931Z",
+  "generatedAt": "2026-12-13T01:19:12.178Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,162 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "label": "12月13日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月13日",
+      "summary": "- 🔥 版权局任命改革完成签署：新负责人由总统任命、须参院同意，任期10年；临时拨款延至2027年3月19日。\n- 🔥 OpenAI新增数学研究材料：公开12份手稿及部分形式化代码，解题主张尚未经数学家独立验证。\n- 🔥 华为提出开源社区算力投入计划：拟提供数十万张开发板及数万卡，尚无统一开放时间表。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶",
+        "中国 AI"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 📌 Trump签署版权局任命改革法案",
+          "detail": "版权局负责人的新任命仍须参院同意，签署并不意味着现任负责人已经被替换。Trump于12/12签署 H.R.1520，将版权局改组安排纳入法律，并把多数联邦机构的临时拨款延至 2027年3月19日；立法机关、军事建设及退伍军人事务则获全财年拨款。被纳入的条款将 美国版权局 负责人…",
+          "links": [
+            {
+              "label": "白宫签署公告",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+            },
+            {
+              "label": "路透 / CNA",
+              "url": "https://www.channelnewsasia.com/business/us-senate-bill-trump-copyright-office-6711391"
+            }
+          ],
+          "anchor": "trump签署版权局任命改革法案"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 OpenAI新增12份数学解题手稿",
+          "detail": "新增材料包含论文、LaTeX 源文件及部分结论的形式化代码，生成这些结果的内部模型尚未公开。OpenAI 12/12 更新数学仓库，加入 12份手稿，分别涉及超越数、丢番图问题和 Dedekind zeta 函数的扩展黎曼假设；其中包括 abc猜想 与 Schanuel猜想 的…",
+          "links": [
+            {
+              "label": "OpenAI数学发布记录",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+            },
+            {
+              "label": "Business Insider",
+              "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12"
+            }
+          ],
+          "anchor": "openai新增12份数学解题手稿"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "GitHub向全套餐公测决策模型",
+          "detail": "同一上下文可提交最多 32项结构化问题，结果直接给出选项概率，省去生成答案再抽取分类的步骤。GitHub 12/12 宣布向全部 Copilot 套餐开放决策模型公测，面向工单升级、工具路由和输出评分等自动化任务。开发者可经 Copilot SDK 的 decisions.as…",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+            },
+            {
+              "label": "Developers Codex",
+              "url": "https://developerscodex.com/github-copilot-decision-models/"
+            }
+          ],
+          "anchor": "github向全套餐公测决策模型"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "GitHub修正Copilot用量高估",
+          "detail": "云端 Agent 活跃人数或代码审查会话数下降，不一定意味着团队减少使用；本次修复不改变请求量、token 总量或账单。GitHub 在 UTC 12/12 首次披露 Copilot 统计错误：代码审查此前被重复算作云端 Agent 活动，一次审查中的多段后台会话也分别累加。修…",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+            },
+            {
+              "label": "Developers Codex",
+              "url": "https://developerscodex.com/github-copilot-usage-metrics-fix/"
+            }
+          ],
+          "anchor": "github修正copilot用量高估"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 华为拟供数万卡开源社区算力",
+          "detail": "支撑下一代 10T级模型预训练是这次软件路线的目标，资源何时分批开放、如何申请尚未给出统一时间表。华为计算产品线总裁张熙伟12/12在昇腾开源软件大会致辞中提出，将投入 数十万张开发板 和 数万卡社区算力，配合开发者成长体系；这些是资源建设承诺，不能当作当天已全部上线的供给。软…",
+          "links": [
+            {
+              "label": "张熙伟发言全文 / IT之家",
+              "url": "https://www.ithome.com/1/041/040.htm"
+            },
+            {
+              "label": "科创板日报 / 东方财富",
+              "url": "https://finance.eastmoney.com/a/202612123954243767.html"
+            }
+          ],
+          "anchor": "华为拟供数万卡开源社区算力"
+        },
+        {
+          "tag": "机器人",
+          "impact": "关注",
+          "title": "宇树技能库新增叠衣和加热面包",
+          "detail": "库内仍有 6 项家务技能等待完整硬件验证，新增目录不能直接等同稳定可用的家务能力。宇树于 12/12 为 RobotSkills 合入 R1-D 微波炉加热面包及叠衣技能的代码、操作说明和演示资产；这是12/11整体开源后的具体扩展，未重新发布一套模型。更新后的说明列出 18…",
+          "links": [
+            {
+              "label": "Unitree官方新增提交",
+              "url": "https://github.com/unitreerobotics/unitree_robotskills/commit/aed83478e"
+            },
+            {
+              "label": "Deyron Labs",
+              "url": "https://deyronlabs.com/en/news/unitree-robotskills-open-source/"
+            }
+          ],
+          "anchor": "宇树技能库新增叠衣和加热面包"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Tesla德州无人驾驶授权车辆达2,295",
+          "detail": "名单只说明车辆获准在德州无人驾驶，不能证明这些车都已载客或创造收入。12/12 首次公开的新快照显示，Tesla Robotaxi 名下登记车辆增至 2,295 辆；州机动车管理部门的公开数据与 EVXL 当日逐 VIN 核对相符，其中 1,561 辆为 Cybercab、73…",
+          "links": [
+            {
+              "label": "Texas DMV授权车辆名单",
+              "url": "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
+            },
+            {
+              "label": "EVXL",
+              "url": "https://evxl.co/2026/12/12/tesla-texas-robotaxi-fleet-2295-record-337-cybercabs-one-day/"
+            }
+          ],
+          "anchor": "tesla德州无人驾驶授权车辆达2-295"
+        },
+        {
+          "tag": "中国 AI",
+          "impact": "关注",
+          "title": "魔搭日下载请求超2.5亿次",
+          "detail": "海外开发者占比达 21.7%，平台披露的用户规模是累计服务口径，而非当日活跃或付费人数。魔搭社区在12/12上海开发者大会上披露，已服务 3,500多万用户，汇集 30多万个开源模型，覆盖239个国家和地区；模型与数据集等每日下载请求超过 2.5亿次。这里统计的是模型与数据集的…",
+          "links": [
+            {
+              "label": "ModelScope官方舞台照片 / X",
+              "url": "https://x.com/ModelScope2022/status/2131771749650079826/photo/2"
+            },
+            {
+              "label": "澎湃新闻",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34677965"
+            }
+          ],
+          "anchor": "魔搭日下载请求超2-5亿次"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-13.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>版权局任命改革完成签署</strong>：新负责人由总统任命、须参院同意，任期<strong>10年</strong>；临时拨款延至<strong>2027年3月19日</strong>。</li><li>🔥 <strong>OpenAI新增数学研究材料</strong>：公开<strong>12份</strong>手稿及部分形式化代码，解题主张尚未经数学家独立验证。</li><li>🔥 <strong>华为提出开源社区算力投入计划</strong>：拟提供<strong>数十万张开发板</strong>及<strong>数万卡</strong>，尚无统一开放时间表。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"trump签署版权局任命改革法案\">🔥 📌 Trump签署版权局任命改革法案</h4>\n<p>版权局负责人的新任命仍须参院同意，签署并不意味着现任负责人已经被替换。Trump于12/12签署 <strong>H.R.1520</strong>，将版权局改组安排纳入法律，并把多数联邦机构的临时拨款延至 <strong>2027年3月19日</strong>；立法机关、军事建设及退伍军人事务则获全财年拨款。被纳入的条款将 <strong>美国版权局</strong> 负责人的任命权交给总统，保留参院同意程序，并要求相关国会委员会先联合推荐人选；新任期为 <strong>10年</strong>，提前出现空缺时补足余任。相较前刊终结辩论的程序票，本次新增是法案完成签署，详见12-12归档§1。路透认为，这会改变AI训练合理使用争议中的政策交涉渠道；但版权局报告不约束法院，新任命制度没有替特定数据复制、模型训练或输出行为作出合法性判决，内容方与开发商的诉讼仍须分别裁判。 <span class=\"inline-source\">（来源：<a href=\"https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/\" target=\"_blank\" rel=\"noreferrer\">白宫签署公告</a> / <a href=\"https://www.channelnewsasia.com/business/us-senate-bill-trump-copyright-office-6711391\" target=\"_blank\" rel=\"noreferrer\">路透 / CNA</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"openai新增12份数学解题手稿\">🔥 OpenAI新增12份数学解题手稿</h4>\n<p>新增材料包含论文、LaTeX 源文件及部分结论的形式化代码，生成这些结果的内部模型尚未公开。OpenAI 12/12 更新数学仓库，加入 <strong>12份</strong>手稿，分别涉及超越数、丢番图问题和 Dedekind zeta 函数的扩展黎曼假设；其中包括 <strong>abc猜想</strong> 与 <strong>Schanuel猜想</strong> 的解题主张。公司把部分新方法与此前张量几何研究相联系，并注明 Anthropic 研究者此前已披露部分重叠问题的结果，本次公开不能自动解释为所有问题的首次解决。合并说明明确，准备该次提交时没有运行 <strong>Lean</strong> 或 Comparator；配套说明也区分形式化覆盖与未覆盖的结论。Business Insider 同日指出，结果尚未经数学家独立验证。公开代码增加了可检查的材料，但不等于整批论文已获同行认可，也不能把这次研究发布当作12/11发布的 GPT-6.3 Astra 的能力证明。 <span class=\"inline-source\">（来源：<a href=\"https://github.com/openai/math/blob/main/history.md#december-12-2026\" target=\"_blank\" rel=\"noreferrer\">OpenAI数学发布记录</a> / <a href=\"https://www.businessinsider.com/openai-math-solutions-list-2026-12\" target=\"_blank\" rel=\"noreferrer\">Business Insider</a>）</span></p>\n<p>利益披露：本报告由 OpenAI Codex 生成；本条依据公司公开原件及 Business Insider 外部报道，未独立验证数学证明。</p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"github向全套餐公测决策模型\">GitHub向全套餐公测决策模型</h4>\n<p>同一上下文可提交最多 <strong>32项</strong>结构化问题，结果直接给出选项概率，省去生成答案再抽取分类的步骤。GitHub 12/12 宣布向全部 Copilot 套餐开放决策模型公测，面向工单升级、工具路由和输出评分等自动化任务。开发者可经 <strong>Copilot SDK</strong> 的 <strong>decisions.ask</strong> 调用，或在命令行以无交互方式读取标准输入并输出文本或 JSONL；可发现的模型包括 GPT-6 Luna 与 Microsoft Decision-1.1 的决策版本。此次扩大的是程序化入口，它们不会出现在聊天界面的模型选择器里。独立技术媒体 Developers Codex 对 SDK 代码与文档的检查发现，该接口仍标为实验性，且不支持把上游服务全部输入能力原样搬进 Copilot。结构化概率便于工作流设阈值，但不是正确率承诺；团队仍需处理拒答、并列结果及版本兼容，公测不能当成稳定生产契约。 <span class=\"inline-source\">（来源：<a href=\"https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/\" target=\"_blank\" rel=\"noreferrer\">GitHub</a> / <a href=\"https://developerscodex.com/github-copilot-decision-models/\" target=\"_blank\" rel=\"noreferrer\">Developers Codex</a>）</span></p>\n<p>利益披露：本报告由 OpenAI Codex 生成；所述 Copilot 接口包含 OpenAI 模型，信息依据 GitHub 与独立技术媒体，未作实盘调用验证。</p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"github修正copilot用量高估\">GitHub修正Copilot用量高估</h4>\n<p>云端 Agent 活跃人数或代码审查会话数下降，不一定意味着团队减少使用；本次修复不改变请求量、token 总量或账单。GitHub 在 UTC 12/12 首次披露 <strong>Copilot</strong> 统计错误：代码审查此前被重复算作云端 Agent 活动，一次审查中的多段后台会话也分别累加。修正从 <strong>12/10</strong> 的报告起生效，每次审查只计一次，历史日期不回填，因此滚动周报、月报仍会暂时混合新旧口径，完整可比趋势需等 <strong>28天</strong>。缺少有效 session ID 的请求也不再计入会话数，但仍进入请求和 token 统计。团队据此测算使用率、单次成本或 ROI 时，需要标注统计断点，避免把归因修正当成产品需求萎缩。公司还明确 <strong>2027年1月</strong> 将调整 Agent 采用阶段定义，新旧版本保留标识且不重算过去数据，比较阶段占比时需一并核对版本。 <span class=\"inline-source\">（来源：<a href=\"https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/\" target=\"_blank\" rel=\"noreferrer\">GitHub</a> / <a href=\"https://developerscodex.com/github-copilot-usage-metrics-fix/\" target=\"_blank\" rel=\"noreferrer\">Developers Codex</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"华为拟供数万卡开源社区算力\">🔥 华为拟供数万卡开源社区算力</h4>\n<p>支撑下一代 <strong>10T级</strong>模型预训练是这次软件路线的目标，资源何时分批开放、如何申请尚未给出统一时间表。华为计算产品线总裁张熙伟12/12在昇腾开源软件大会致辞中提出，将投入 <strong>数十万张开发板</strong> 和 <strong>数万卡</strong>社区算力，配合开发者成长体系；这些是资源建设承诺，不能当作当天已全部上线的供给。软件工作集中于融合算子、并行加速与系统稳定性，并与 <strong>Triton</strong>、PyTorch、vLLM、SGLang和verl等社区原生共建。这一路线希望让上游新版本直接支持昇腾，减少模型团队逐项迁移和适配的投入；资源建设与底层优化需配合，单靠硬件数量无法保证训练稳定性。面向Agent、物理AI与科学计算的能力将按成熟度逐步开源。模型参数继续增长属于管理层对产业的判断，本次没有发布已训练完成的10T模型或新增量产芯片。 <span class=\"inline-source\">（来源：<a href=\"https://www.ithome.com/1/041/040.htm\" target=\"_blank\" rel=\"noreferrer\">张熙伟发言全文 / IT之家</a> / <a href=\"https://finance.eastmoney.com/a/202612123954243767.html\" target=\"_blank\" rel=\"noreferrer\">科创板日报 / 东方财富</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"宇树技能库新增叠衣和加热面包\">宇树技能库新增叠衣和加热面包</h4>\n<p>库内仍有 <strong>6 项</strong>家务技能等待完整硬件验证，新增目录不能直接等同稳定可用的家务能力。宇树于 12/12 为 <strong>RobotSkills</strong> 合入 R1-D 微波炉加热面包及叠衣技能的代码、操作说明和演示资产；这是12/11整体开源后的具体扩展，未重新发布一套模型。更新后的说明列出 <strong>18 项</strong>按机型区分的技能，覆盖 <strong>15 类</strong>任务，同名任务在不同本体上的实现分别计数。新技能仍通过指令文件组织观察、调用运动工具及检查执行结果，把任务编排交给通用 Agent，而非证明机器人具备任意环境下的自主家务能力。开发者可以检查代码与参考标定，但换硬件或场地仍需重新校准，并遵守现场监督和硬件急停要求。官方未公布跨家庭成功率，演示还经过加速及等待时间剪辑；这次增量是可下载的任务实现与演示，可靠性和真实耗时不能由技能数量推得。 <span class=\"inline-source\">（来源：<a href=\"https://github.com/unitreerobotics/unitree_robotskills/commit/aed83478e\" target=\"_blank\" rel=\"noreferrer\">Unitree官方新增提交</a> / <a href=\"https://deyronlabs.com/en/news/unitree-robotskills-open-source/\" target=\"_blank\" rel=\"noreferrer\">Deyron Labs</a>）</span></p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"tesla德州无人驾驶授权车辆达2-295\">Tesla德州无人驾驶授权车辆达2,295</h4>\n<p>名单只说明车辆获准在德州无人驾驶，不能证明这些车都已载客或创造收入。12/12 首次公开的新快照显示，Tesla Robotaxi 名下登记车辆增至 <strong>2,295 辆</strong>；州机动车管理部门的公开数据与 EVXL 当日逐 VIN 核对相符，其中 <strong>1,561 辆</strong>为 Cybercab、<strong>734 辆</strong>为 Model Y。EVXL 援引连续快照称，本次增加 <strong>337 辆</strong> Cybercab；政府当前页面只列车辆，不提供逐辆加入日期，因此单日增量须与可重复读取的总量分开判断。这一扩张提高的是可部署车辆上限，不能替代各城市的实际出车量、付费订单或安全表现。Tesla 尚未披露这批登记车辆中有多少正在服务乘客；也不能把德州清单外推到其他州的运营规模。公开 VIN 名单能让外界核对车型结构，但仍无法据此计算车队利用率或单位经济性。 <span class=\"inline-source\">（来源：<a href=\"https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles\" target=\"_blank\" rel=\"noreferrer\">Texas DMV授权车辆名单</a> / <a href=\"https://evxl.co/2026/12/12/tesla-texas-robotaxi-fleet-2295-record-337-cybercabs-one-day/\" target=\"_blank\" rel=\"noreferrer\">EVXL</a>）</span></p>\n<h3 id=\"8-中国-ai-产业\">8. 中国 AI 产业</h3>\n<h4 class=\"entry-heading\" id=\"魔搭日下载请求超2-5亿次\">魔搭日下载请求超2.5亿次</h4>\n<p>海外开发者占比达 <strong>21.7%</strong>，平台披露的用户规模是累计服务口径，而非当日活跃或付费人数。魔搭社区在12/12上海开发者大会上披露，已服务 <strong>3,500多万</strong>用户，汇集 <strong>30多万</strong>个开源模型，覆盖239个国家和地区；模型与数据集等每日下载请求超过 <strong>2.5亿次</strong>。这里统计的是模型与数据集的获取请求，不能与单个模型的下载量混为一谈。社区同时表示，未来全球开发者均可无限制下载开源模型，并获得每日免费算力；这些数字及承诺均属平台自报。对模型和工具团队，全球分发与共享开发环境扩大了触达用户的入口，但请求次数不能换算成独立下载者、推理用量或营业收入。平台并未同时披露免费资源的成本和使用分布，也没有给出扩大服务范围的统一生效日，累计覆盖规模与实际使用深度仍是不同指标。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/ModelScope2022/status/2131771749650079826/photo/2\" target=\"_blank\" rel=\"noreferrer\">ModelScope官方舞台照片 / X</a> / <a href=\"https://m.thepaper.cn/newsDetail_forward_34677965\" target=\"_blank\" rel=\"noreferrer\">澎湃新闻</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li><strong>12/11签署后72小时内</strong> — 加州技术部门应下达弱加密替换指令；这是发令时限，尚非全州完成迁移的期限（详见12-12归档§1）。</li><li><strong>2027年1月</strong> — GitHub拟更新Agent采用阶段定义，新旧版本分开标识且不重算历史；未给具体上线日（详见§4）。</li><li><strong>2027年3月19日</strong> — 本次多数联邦机构临时拨款到期；立法机关、军事建设及退伍军人事务采用全财年拨款口径（详见§1）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-13 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-12 00:00 至 2026-12-13 00:00</td></tr><tr><td>对应北京时间</td><td>12/12 8:00 至12/13 8:00；报告日期为北京时间12/13</td></tr><tr><td>归档比对</td><td>已全文比对正式入口12/12、12/11两期18条新闻及跟踪事项，两期均存在；未把此前未入选的旧闻改为当日首发。</td></tr><tr><td>跟踪与排序</td><td>本期8条、8个板块，无财报。版权局法案从参院程序推进到总统签署，标跟进并回指12-12归档§1；其后按研究、Agent、产品、算力、物理任务实现、自动驾驶授权及中国开源平台排序。</td></tr><tr><td>到期与兑现</td><td>前两期明确的相对时限和12/14、12/15及2027年事项均未在本窗到期。Suno原公告、产品、发行说明与帮助页已再次检查，未取得新交付确认，不推断产品尚未上线。</td></tr><tr><td>跨日边界</td><td>Copilot计量公告URL及本地日期为12/11，精确首披00:11 UTC已进入12/12；统计从12/10生效不等于当日公开。Tesla登记快照首披00:31 UTC进入本窗，政府当前名单不提供历史逐辆加入日。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>以下每个列表均在本次实际直接打开。无窗口内“可见”新条目只限成功读取的范围；陈旧、动态空壳、缺日期和抓取失败均不等于机构所有渠道无新闻。列表状态与后续单篇原件的获取分别记录。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>White House briefings/statements</td><td>可读，有12/12条目</td><td>H.R.1520签署已另取原文与法条，收§1；节日声明不作为AI新闻。</td></tr><tr><td>White House Presidential Actions</td><td>可读，最新12/11</td><td>NSPM-19、口岸许可、12/24行政部门关闭；前刊备忘录不重报。</td></tr><tr><td>Federal Register 12/12</td><td>未能直取</td><td>本次工具返回not accessible；不写无新。</td></tr><tr><td>Federal Register public inspection</td><td>可读但无当日有效文件列表</td><td>明确显示午夜东部后不可用，12/14 08:45ET恢复；不得沿用前日列表判当日无。</td></tr><tr><td>EC Press Corner</td><td>未能直取有效列表</td><td>零可读行，不作无新判断。</td></tr><tr><td>NHTSA</td><td>可读，无窗口内可见新条目</td><td>最新12/4交通执法安全投资，限所读列表。</td></tr><tr><td>FTC</td><td>可读，无窗口内可见新条目</td><td>最新12/10 Rocket Money，限所读列表。</td></tr><tr><td>SEC</td><td>可读，无窗口内可见新条目</td><td>最新12/11四条证券借贷/咨询委员/PCAOB/募资报告，未因今日抓取重算。</td></tr><tr><td>CAC</td><td>未能直取</td><td>本次工具not accessible，不沿用前次成功。</td></tr><tr><td>MIIT</td><td>可读，无窗口内可见新条目</td><td>时政/动态/政策栏目最新12/11；旧工业平台培育已刊。</td></tr><tr><td>NVIDIA Newsroom</td><td>可读，无窗口内可见新条目</td><td>顶部12/8、12/7等；不覆盖所有博客/SEC渠道。</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>工具not accessible。</td></tr><tr><td>Broadcom IR</td><td>未能直取</td><td>工具not accessible；前刊12/9财报不重报。</td></tr><tr><td>Adobe IR</td><td>未能直取</td><td>工具not accessible；前刊12/9财报不重报。</td></tr><tr><td>Ciena IR</td><td>未能直取</td><td>工具not accessible；前刊12/10财报不重报。</td></tr><tr><td>Oracle IR</td><td>日期不足</td><td>仅23行动态导航，不能判当日无新。</td></tr><tr><td>CoreWeave IR</td><td>未能直取</td><td>工具not accessible；前刊交割未作为本日新闻。</td></tr><tr><td>白宫H.R.1520签署公告</td><td>web/HTTP均成功；原文12/12签署，HTML published17:51:38UTC</td><td>签署事件入窗，非前日cloture重复；只确认公告所载签署及拨款范围</td></tr><tr><td>GovInfo H.R.1520 House amendment</td><td>web/HTTP成功；DivisionB§211纳入H.R.10204的9/14House-engrossed</td><td>这是经签署确认的载体条文，不假称该旧条文12/12首次公开</td></tr><tr><td>GovInfo H.R.10204 House-engrossed</td><td>web/HTTP成功；§6任命与10年任期读全</td><td>总统任命须参院advice/consent，推荐3人供考虑并非必须三选一</td></tr><tr><td>GovInfo H.R.1520 enrolled尝试</td><td>未能直取</td><td>没有把未读enrolled当已核全文</td></tr><tr><td>Delaware court NewsomvFox docket</td><td>本次web成功读案号与条目，followup find失败</td><td>12/10file行与12/12docketed需区分，未核成独立双源AI行业硬新闻</td></tr><tr><td>PayAuthors ZiffDavis/OpenAI docket</td><td>本次web成功，当前asof12/12 10:59CST</td><td>Dkt939/940 filed12/11，原件UTC与独立文章证据不足，不写无新文件</td></tr><tr><td>Anthropic Newsroom</td><td>无窗口内可见新条目</td><td>最新逐篇日期12/10风险报告；头部December13为页面当天标题，非当日新闻。</td></tr><tr><td>OpenAI News</td><td>无窗口内可见新条目</td><td>最新12/11 Astra与系统卡已前刊；资源水电原文12/9，不因12/12报道重收。</td></tr><tr><td>Google DeepMind Blog</td><td>日期不足</td><td>Easing power grid congestion只标December2026；无法据目录顺序认首次日。</td></tr><tr><td>Google Blog</td><td>日期覆盖不足</td><td>可读SynthID/Notebook漫画等卡，部分无逐篇日期；不能全面判断无新。</td></tr><tr><td>Meta AI Blog</td><td>陈旧列表覆盖不足</td><td>最新可见July2026，不判断近期完整无新。</td></tr><tr><td>xAI</td><td>无窗口内可见新条目</td><td>转SpaceXSI news最新可见10/22；限该列表。</td></tr><tr><td>Microsoft Blog</td><td>未能直取</td><td>本次InternalError，不沿用任何过往状态作无新。</td></tr><tr><td>Claude Code Releases</td><td>无窗口内可见新条目</td><td>当前最新仍v2.1.346；前刊已记录12/11，无12/12新版本可见。</td></tr><tr><td>Cursor</td><td>无窗口内可见新条目</td><td>当前最新12/7Multiplayer。</td></tr><tr><td>GitHub Blog</td><td>无窗口内可见新条目</td><td>实际读取Latest栏可见12/9及12/8内容；限所读首页，非全平台无新。</td></tr><tr><td>GitHub Changelog</td><td>有窗口按日候选</td><td>决策公测20:14 UTC收§3，计量修复00:11 UTC收§4；Astra接入为已刊整包，不拆条。</td></tr><tr><td>DeepSeek API日志</td><td>无窗口内可见新条目</td><td>最新11/13，限API日志。</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>零可读行动态壳。</td></tr><tr><td>智谱</td><td>日期不足</td><td>本次可读产品卡和旧年度业绩日期，非上次失败；缺当前新闻逐篇日期。</td></tr><tr><td>Moonshot</td><td>无窗口内可见新条目</td><td>研究最新10/24，限所读列表，不覆盖Kimi各公众号。</td></tr><tr><td>MiniMax</td><td>日期不足</td><td>NEW模型卡缺逐篇日期。</td></tr><tr><td>字节Seed</td><td>无窗口内可见新条目</td><td>最新11/30 Seed Audio1.5。</td></tr><tr><td>Claude产品</td><td>无窗口内可见新条目</td><td>最新仍12/11 Dispatch退役和uptime改成功请求口径。</td></tr><tr><td>Suno发行说明</td><td>无窗口内可见新条目</td><td>最新12/7 EditLyrics；未核到LinerNotes/human-authored badge新交付确认。</td></tr><tr><td>Suno原公告</td><td>原计划复核</td><td>本次直接再开，仍coming weeks，非新交付证明。</td></tr><tr><td>Suno产品</td><td>产品可读、兑现未确认</td><td>/credentials最初失败，经实际站内链接找正确/suno-credentials后成功。C2PA检测工具≠LinerNotes或人类创作徽章。</td></tr><tr><td>Suno帮助</td><td>成功但未核到兑现</td><td>首页最新帮助12/2假日Remix；无新功能兑现确认，不推断未上线。</td></tr><tr><td>Waymo</td><td>可读最新12/10研究，已刊；无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Tesla</td><td>可读最新2024/10/27，陈旧，不作无新判断</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>BaiduIR</td><td>可读最新12/10股息，非新运营；无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>PonyIR</td><td>Internal Error，未能直取</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>WeRideIR</td><td>Internal Error，未能直取</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Figure</td><td>陈旧列表最新9/30</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>1X</td><td>陈旧列表，7月条目；ViewMore未扩展</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Unitree</td><td>最新12/9GD01奖项，混非时序旧稿；无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>NEURA</td><td>最新11/27，LoadMore未穷尽；无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>LimX</td><td>跳中文页，置顶融资无日期，其他5/25、7/15等，日期不足</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>BFL</td><td>最新12/10mimic已刊，未见本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Runlayer</td><td>最新12/10B已刊，无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Exa</td><td>新卡只月级Dec2026，日期不足，不认当日</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>Rivian</td><td>最新12/9AIday已刊，LoadMore未扩展，无本窗可见条目</td><td>按当次读取范围判断；完整访问记录保留在研究台账。</td></tr><tr><td>OpenAI数学发布记录</td><td>有窗口内新条目</td><td>News首页没有12/12不代表研究仓库无更新；history及公开PR另直接核实，收§2</td></tr><tr><td>Texas DMV授权车辆名单</td><td>单页为JS壳，公开原始API成功</td><td>23页全量核得2,295条唯一VIN，收§7；337辆增量另归第三方快照</td></tr><tr><td>Unitree新增技能提交</td><td>有窗口内新增代码</td><td>两项任务实现与演示在本窗合入，收§6；不重报前日整体开源</td></tr><tr><td>昇腾社区新闻列表</td><td>动态壳、有效列表不足</td><td>已直开官网与新闻入口，不作无新判断；另取得现场高管完整致辞及记者稿，收§5</td></tr><tr><td>ModelScope大会官网</td><td>动态壳、无有效正文</td><td>不声称已读官网全部统计；官方X原平台JSON及附图、独立现场报道另核，收§8</td></tr><tr><td>ModelScope会后原帖及附件</td><td>有窗口内一手图像资料</td><td>原平台JSON确认15:22 UTC发布及四张附件归属；本次通过浏览器实读附件2的日下载请求指标</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>已搜</th><th>召回口径及最终处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>2轮，英文与中文各2次，共4查询</td><td>初筛4组；收法案签署增量，旧行政令不重报</td></tr><tr><td>司法与诉讼</td><td>2轮，共4查询</td><td>初筛4组；部分案卷有新候选但首次UTC与独立二源不足，未认定本窗无任何司法活动</td></tr><tr><td>主要Labs与AI安全</td><td>2轮，共4查询</td><td>返回78个来源文档块，含旧闻和重复；收新数学研究材料，不把研究结果当公开模型已验证能力</td></tr><tr><td>AI Agent与网络安全</td><td>2轮，共4查询</td><td>返回74个来源文档块；收决策模型正式公测，Tracebit原实验已有12/10原创报道</td></tr><tr><td>AI产品更新</td><td>2轮，共4查询</td><td>返回76个来源文档块；收跨UTC日期的计量修复，和决策接口是不同公告与功能</td></tr><tr><td>芯片与算力</td><td>2轮，共4查询</td><td>初筛6组；DCD建设与Intel圆桌候选排旧；补查中国当日原件后，收华为资源投入与软件路线承诺</td></tr><tr><td>机器人与物理AI</td><td>2轮，共4查询</td><td>返回74个来源文档块、初筛9组；收本窗两项新任务实现，不重复整体库开源和已刊GENE视频</td></tr><tr><td>自动驾驶</td><td>2轮，共4查询</td><td>返回83个来源文档块、初筛3组；收德州授权登记快照，Madrid旧许可排除</td></tr><tr><td>创业融资与并购</td><td>2轮，共4查询</td><td>返回86个来源文档块、初筛5组；Noma、Crimson Ray、GenLabs、Ganzin等原日期均更早，本窗未核得合格新增交易，不设板块</td></tr></tbody></table></div>\n<ul><li>九域36次带窗口日期查询全部完成后，才开始逐条深核。初始事件池与媒体补扫保守去重至少32组，包含旧闻、待排日期及未核线索，不是32条合格新闻；来源文档块也不当事件数相加。</li><li>TechCrunch 12/12及12/11按日页未能直取，补读12月归档第一页与第二页，逐标题覆盖窗口附近及较早尾部。The Verge AI与VentureBeat AI栏目实际可读，后者最新非赞助采编仍为12/11；Reuters Technology及AP Technology列表失败、欧盟Press Corner零有效行，未将失败写成无新。</li><li>中文补查包括昇腾大会、魔搭大会及相关预沟通与先前公告。小米AI眼镜Pro实际12/10发布、广州条例12/9公布；预告、旧福利和本日现场新披露分开。没有为满足板块或条数把更早事件改日。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>版权局任命改革</td><td>新增量为12/12总统签署，非本日首次提出条款。细法条按H.R.1520 Division B §211纳入的H.R.10204 §6核实；最终签署由白宫确认。总统任命仍须参院同意，委员会推荐不等于总统只能从三人中选；未写已更换现任或已许可全部AI训练。</td></tr><tr><td>OpenAI数学手稿</td><td>发布记录与当日独立报道确认新公开材料；PR8明确准备本次提交时未运行Lean与Comparator，形式化代码只覆盖部分结论。未说所有猜想已公认解决，也未说从未在任何地方运行过Lean。</td></tr><tr><td>GitHub决策模型</td><td>新增为面向全部套餐的正式公测公告，不是模型或SDK原理本日首次发明；实验SDK部分实现此前已存在，概率结果不当正确率承诺。</td></tr><tr><td>Copilot计量修复</td><td>官方00:11 UTC及独立报道01:32 UTC均入窗。生效日、首次公开日与历史是否回填分别处理；计数修正不改账单或token总量，January不补造1/1上线日。</td></tr><tr><td>昇腾大会</td><td>一手为现场高管发言的完整原文，载体是IT之家而非华为官网；科创板日报记者另行采编。10T是路线目标，开发板及算力是资源承诺，不是已交付量。CANN旧统计、CANNBot预沟通和此前开源不重发。</td></tr><tr><td>Unitree技能更新</td><td>只收12/12加热面包及叠衣的完整代码、说明与演示资产；18项按本体计数，非18种独立任务。演示剪辑、校准及6项待完整硬件验证等边界保留；没有声称跨家庭成功率已验证。</td></tr><tr><td>Tesla授权清单</td><td>本次读取政府公开API全23页，2,295个唯一VIN与媒体车型分布吻合。337辆日增量来自历史快照的第三方统计，未伪称当前政府接口提供逐辆历史加入日；授权登记不当在运数量或载客收入。</td></tr><tr><td>魔搭规模披露</td><td>初审仅有官方泛大会文字时未通过一手门槛。随后核原平台附件归属并实际查看官方舞台照片，核心日下载请求为2.56亿/天，与独立现场报道超2.5亿一致后才收录；照片其他小字标签未读清不采用。其他规模和免费服务承诺归平台现场披露，不称所有数字都出现在X文字。</td></tr><tr><td>魔搭既有功能及公开赛</td><td>250魔粒、Agent Hub及部分竞赛规则在较早资料已出现，未当本日新产品或全部首次报名；仅收本日规模披露和面向全球的服务方向，不把用户总量换算成新增收入。</td></tr><tr><td>Tracebit游戏诱饵</td><td>DarkReading12/10已原创采访并报道同一实验；12/12Verge与BleepingComputer后报道不重新入窗。</td></tr><tr><td>Google与Mercor合作暂停</td><td>Forbes原文12/11 17:53 EST即22:53 UTC已披露，12/12TC援引不构成新事件，剔除。</td></tr><tr><td>OpenAI收入放缓</td><td>12/12有新报道线索，但可读原件与独立第二采编链不足；多站都援引同一WSJ链，未以转载数充当独立源。</td></tr><tr><td>OpenAI水电数字、Cairn与Power BI</td><td>公司数字原12/9、漏洞原报告12/9，后续分析及未见补丁的观察不能代替新的企业披露或事件，未收。</td></tr><tr><td>Salesforce/Noma、Cisco/Crimson Ray、Chainalysis/GenLabs、Qualcomm/Ganzin</td><td>原披露或批准分别在更早日期，12/12汇总不作新交易；金额与状态未经新增确认不重报。</td></tr><tr><td>Madrid许可、Chieftek、酷哇WAM</td><td>Madrid原许可9/10、清洁室计划早已法说披露、WAM为更早产品及12/10演讲回顾，排旧。</td></tr><tr><td>Amazon Aurora、Digital Realty KUL12、Google气电项目、Intel EMIB-T、IDCC</td><td>原始建设稿12/11、圆桌为12月早些时候、活动12/10–11，缺当日独立新增；不把开会或媒体次日报导当首次发生。</td></tr><tr><td>新诉讼候选</td><td>MDL反对书、Delaware发现材料与其他追踪条目存在日期或首次公开UTC不明、原件及独立二源不足；没有以跟踪页更新日认定新裁判，也不宣称法院本日无动作。</td></tr><tr><td>前两期18条已刊新闻</td><td>Astra整包、Sakana与Hitachi、IR2、GENE视频、Karman、转录、Duet、Chrome、Ciena、Waymo研究、BFL/mimic、Runlayer及工业平台通知等，无本窗实质增量不重复。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成；数学研究及涉及OpenAI模型的Copilot接口条目另作就地披露。厂商数据、资源规划、概率与演示均按原归属，未独立复现数学证明、模型性能或机器人硬件表现。</li><li>GitHub两条的独立技术源Developers Codex提供SDK、schema及指标文件的原创审计，未声称有付费席位产品实测。Unitree的第二源Deyron为小型AI辅助编辑站，明示编辑团队发布前查一手资料；该采编说明不等于本报告独立审计其流程，未把自动摘要站数量当独立核验数。</li><li>一些网页web工具失败后，普通HTTP可取得原件全文，已按实际载体记录。ModelScope官方X文字与附件归属经原平台公开JSON核验，图像经浏览器实际读取；澎湃原文HTTP全文可读。上证报原站HTTP抽取仅页面壳，全文交叉使用其可读网页索引，不冒称HTTP正文已核全部数字。</li><li>相对时限沿用原文，未造统一UTC截止小时；2027年春夏等前刊承诺未到期不重报。资料不足者留在研究台账，不进入正式新闻。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-12",
       "date": "2026-12-12",
