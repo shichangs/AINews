@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:45:17.805Z",
+  "generatedAt": "2026-12-15T01:19:09.793Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,213 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "label": "12月15日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月15日",
+      "summary": "- 🔥 英国要求Meta恢复竞争Agent接入：商业条款须在 5个工作日 内修改，暂停封禁义务立即生效。\n- 🔥 DeepSeek更新Flash长程能力：API价格不变；公司自报OSWorld得分 83.3，仅覆盖 82项 离线子集。\n- 🔥 Skydive在Mac开始推出：OpenAI自报同模型任务耗时由 约11分钟降至2分钟，使用与ChatGPT、Codex共享的额度。\n- 🔥 美国机构回应AI辅助攻击：路透首次点名约 80个 政府目标，已知回应尚不足以证明全部机构深度失陷。\n- 🔥 Oracle云收入增长，现金流仍承压：OCI收入 $100亿，当季自由现金流 负$244亿。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶",
+        "中国 AI"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 英国临时令Meta恢复对手接入",
+          "detail": "修订商业条款虽有5个工作日，暂停封禁义务已在命令签发时生效。CMA于12/14下达临时措施，要求Meta允许第三方通用AI助手和Agent向英国+44电话号码用户发送消息，接入条款及费用不得劣于12/8其他商家的条件。此前被迫通知用户停服的Agent，也必须获准补发恢复服务通知…",
+          "links": [
+            {
+              "label": "CMA：临时接入命令原文",
+              "url": "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf"
+            },
+            {
+              "label": "Reuters：英国要求WhatsApp保留竞争Agent",
+              "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768"
+            }
+          ],
+          "anchor": "英国临时令meta恢复对手接入"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "韩国公开3款免费AI服务，15日开放",
+          "detail": "电话、短信和电视也将成为入口，不要求所有用户先安装新的聊天应用。韩国科学技术信息通信部12/14联合 SK Telecom、KT、Kakao 展示“AI for All”三款服务，安排12/15韩国时间10时开放；项目及上线计划此前已预告，此次公开三家具体产品和执行方式。SK…",
+          "links": [
+            {
+              "label": "韩国科技部 / 政策简报",
+              "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977912"
+            },
+            {
+              "label": "韩联社",
+              "url": "https://en.yna.co.kr/view/AEN20261214006751320"
+            }
+          ],
+          "anchor": "韩国公开3款免费ai服务-15日开放"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 DeepSeek更新Flash长程能力",
+          "detail": "现有API用户可继续使用原模型名，价格不变，增量主要落在长程任务和工具等待时间。DeepSeek于12/14上线V4.1-Flash-1214，网页、App与API同步替换前版，并称训练同时采用NVIDIA与Ascend 950DT。相较前版，模型在输出长度相近时通过并行工具调…",
+          "links": [
+            {
+              "label": "DeepSeek发布公告",
+              "url": "https://api-docs.deepseek.com/news/news261214/"
+            },
+            {
+              "label": "IT之家",
+              "url": "https://www.ithome.com/1/041/764.htm"
+            }
+          ],
+          "anchor": "deepseek更新flash长程能力"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "高热",
+          "title": "🔥 Skydive上线Mac实时操控",
+          "detail": "用户可一边说话一边改变任务，操作也不必再按截图、分析、点击的回合等待。OpenAI 12/14在Mac版ChatGPT开始推出 Skydive，先面向欧洲经济区、英国及瑞士以外的Pro用户，以及全球Business Premium用户。公司用同一模型比较称，默认档感知并点击的响…",
+          "links": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/meet-skydive/"
+            },
+            {
+              "label": "财联社",
+              "url": "https://api3.cls.cn/share/article/2562034?app=&os=ios&sv=838"
+            }
+          ],
+          "anchor": "skydive上线mac实时操控"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "高热",
+          "title": "🔥 路透披露美国机构遭AI辅助入侵",
+          "detail": "美国专利商标局称未发现敏感数据被窃，肯塔基州则隔离了被针对的服务器；受攻击、成功执行代码与深度失陷并非同一状态。路透12/14审阅攻击者暴露的日志后，首次点名 NASA、能源部和专利商标局等受害机构，称政府目标约 80个，但尚无法确定入侵严重程度。厂商此前已披露利用 Nemes…",
+          "links": [
+            {
+              "label": "路透（经Geo）",
+              "url": "https://www.geo.tv/latest/695077-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-shows-data"
+            },
+            {
+              "label": "The Register",
+              "url": "https://assets.theregister.com/2026/12/14/202620/?td=keepreading"
+            }
+          ],
+          "anchor": "路透披露美国机构遭ai辅助入侵"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Apple推27.3，手表两项AI仍测试",
+          "detail": "正式系统更新已经发布，持续聆听相关功能却没有随之全面开放，软件版本上线与单项能力推出需要分开判断。Apple 12/14推出免费的 27.3 系列更新，增强 Siri AI 在邮件、相片、日历等自家应用中的多步骤操作，并新增繁体中文、挪威语、土耳其语及越南语支持；设备、地区和语…",
+          "links": [
+            {
+              "label": "Apple",
+              "url": "https://images.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+            }
+          ],
+          "anchor": "apple推27-3-手表两项ai仍测试"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 Oracle云增长146%，积压订单回落",
+          "detail": "积压订单环比回落，与新增云合同并存，不能把全部差额都算作撤单。Oracle12/14公布截至11月底的财季结果：云基础设施收入$100亿、同比增146%，但剩余履约义务由上季$6,640亿降至$6,380亿。据Reuters引述CFO Hilary Maxson，变化同时包含新…",
+          "links": [
+            {
+              "label": "Oracle / SEC：财季业绩原件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+            },
+            {
+              "label": "Reuters：订单移除及云收入财报",
+              "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878"
+            }
+          ],
+          "anchor": "oracle云增长146-积压订单回落"
+        },
+        {
+          "tag": "机器人",
+          "impact": "关注",
+          "title": "WIRobotics公布52自由度平台",
+          "detail": "新平台把原来的上半身操作平台扩展为可移动的全身结构，公开演示和商业供货仍在后续计划中。WIRobotics于12/14公布轮式人形平台ALLEX-02，将重做的上身、可调高度下身与全向轮底盘整合，总计52个自由度，单手15个自由度。公司称，力反馈和低摩擦驱动可让手臂面对外力顺应…",
+          "links": [
+            {
+              "label": "WIRobotics公告（PRNewswire）",
+              "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html"
+            },
+            {
+              "label": "首尔经济日报",
+              "url": "https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot"
+            }
+          ],
+          "anchor": "wirobotics公布52自由度平台"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Kodiak披露IKEA日常无人货运",
+          "detail": "从有安全员的长期验证转为驾驶室内无人值守的日常商业运输，是这次披露的实质增量。Kodiak AI于12/14宣布，已在达拉斯与休斯敦之间为IKEA开展每日无人重卡服务，首趟实际在12/5完成。FreightWaves采访公司负责人确认，运输安排在夜间，车辆归Kodiak所有，路…",
+          "links": [
+            {
+              "label": "Kodiak公告（GlobeNewswire）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html"
+            },
+            {
+              "label": "FreightWaves",
+              "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch"
+            }
+          ],
+          "anchor": "kodiak披露ikea日常无人货运"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Perplexity披露350亿美元估值",
+          "detail": "本轮融资金额与NVIDIA持股比例均未披露，不能把估值当作新增现金。Perplexity CEO Aravind Srinivas于12/14公布年终进展，称最近一轮已按$350亿估值完成，并获得NVIDIA支持；这比此前洽谈融资多了公司确认的交割信息，但没有确认先前传闻中的技…",
+          "links": [
+            {
+              "label": "Srinivas年终披露",
+              "url": "https://x.com/AravSrinivas/status/2132504862579716497"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas"
+            }
+          ],
+          "anchor": "perplexity披露350亿美元估值"
+        },
+        {
+          "tag": "中国 AI",
+          "impact": "更新",
+          "title": "字节发布Seed3D 3.0，支持部件精修",
+          "detail": "即梦网页端已经开放体验，火山引擎 API 仍属后续安排，尚未公布上线日期和官方价格。字节 Seed 12/14 发布 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理，以及 1–6张多视角参考图；相比前代只能依赖单图推断遮挡部分，用户可补侧面和背面图约束结构。几何提…",
+          "links": [
+            {
+              "label": "字节Seed",
+              "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control"
+            },
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+            }
+          ],
+          "anchor": "字节发布seed3d-3-0-支持部件精修"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-15.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>英国要求Meta恢复竞争Agent接入</strong>：商业条款须在 <strong>5个工作日</strong> 内修改，暂停封禁义务立即生效。</li><li>🔥 <strong>DeepSeek更新Flash长程能力</strong>：API价格不变；公司自报OSWorld得分 <strong>83.3</strong>，仅覆盖 <strong>82项</strong> 离线子集。</li><li>🔥 <strong>Skydive在Mac开始推出</strong>：OpenAI自报同模型任务耗时由 <strong>约11分钟降至2分钟</strong>，使用与ChatGPT、Codex共享的额度。</li><li>🔥 <strong>美国机构回应AI辅助攻击</strong>：路透首次点名约 <strong>80个</strong> 政府目标，已知回应尚不足以证明全部机构深度失陷。</li><li>🔥 <strong>Oracle云收入增长，现金流仍承压</strong>：OCI收入 <strong>$100亿</strong>，当季自由现金流 <strong>负$244亿</strong>。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"英国临时令meta恢复对手接入\">🔥 英国临时令Meta恢复对手接入</h4>\n<p>修订商业条款虽有<strong>5个工作日</strong>，暂停封禁义务已在命令签发时生效。<strong>CMA</strong>于12/14下达临时措施，要求Meta允许第三方通用AI助手和Agent向英国<strong>+44</strong>电话号码用户发送消息，接入条款及费用不得劣于<strong>12/8</strong>其他商家的条件。此前被迫通知用户停服的Agent，也必须获准补发恢复服务通知；Meta不得以惩罚或报复性措施变相规避。监管机构此前启动的是支配地位调查，本次新增具有约束力的接入命令，目标是防止调查期间竞争入口被关闭，并非已经认定Meta违法，也不是要求向全球用户开放所有接口。对依赖WhatsApp触达用户的开发商，规则保住的是英国号码范围内的分发渠道，未取消普通商业接入费用。Meta还须在<strong>15个工作日</strong>内书面报告已采取的合规措施。 <span class=\"inline-source\">（来源：<a href=\"https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf\" target=\"_blank\" rel=\"noreferrer\">CMA：临时接入命令原文</a> / <a href=\"https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768\" target=\"_blank\" rel=\"noreferrer\">Reuters：英国要求WhatsApp保留竞争Agent</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"韩国公开3款免费ai服务-15日开放\">韩国公开3款免费AI服务，15日开放</h4>\n<p>电话、短信和电视也将成为入口，不要求所有用户先安装新的聊天应用。韩国科学技术信息通信部12/14联合 <strong>SK Telecom</strong>、<strong>KT</strong>、<strong>Kakao</strong> 展示“AI for All”三款服务，安排12/15韩国时间10时开放；项目及上线计划此前已预告，此次公开三家具体产品和执行方式。SK Telecom可代拨电话和办理预约，KT连接生活领域的专用Agent，Kakao通过聊天软件协助订票、领证明和预约公共设施，涉及代办时仍需用户批准及身份核验。政府计划让通用与公共服务保持免费，部分专业服务未来可能收费，不能理解为所有合作方能力永久免费。2027年预算列支 <strong>2,500亿韩元</strong>，其中1,700亿用于计算资源，属于预算安排而非当天新增收入。12/15至30日的公众体验将收集准确性、偏见与安全反馈。 <span class=\"inline-source\">（来源：<a href=\"https://www.korea.kr/news/policyNewsView.do?newsId=148977912\" target=\"_blank\" rel=\"noreferrer\">韩国科技部 / 政策简报</a> / <a href=\"https://en.yna.co.kr/view/AEN20261214006751320\" target=\"_blank\" rel=\"noreferrer\">韩联社</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"deepseek更新flash长程能力\">🔥 DeepSeek更新Flash长程能力</h4>\n<p>现有API用户可继续使用原模型名，价格不变，增量主要落在长程任务和工具等待时间。DeepSeek于12/14上线<strong>V4.1-Flash-1214</strong>，网页、App与API同步替换前版，并称训练同时采用NVIDIA与<strong>Ascend 950DT</strong>。相较前版，模型在输出长度相近时通过并行工具调用减少往返等待；电脑操作仍需外部Agent框架、明确权限与指令，不能视为聊天接口天然获得系统控制权。官方自报OSWorld V2.1得分<strong>83.3</strong>，但使用的是<strong>82项离线子集</strong>，不能直接与联网完整评测排名相比。模型权重已开放下载；算子编写和训练基础设施能力也有内部评测，但这些分数与端到端提速尚非独立复现结果，真实工作流收益仍取决于工具延迟、任务及所用框架。 <span class=\"inline-source\">（来源：<a href=\"https://api-docs.deepseek.com/news/news261214/\" target=\"_blank\" rel=\"noreferrer\">DeepSeek发布公告</a> / <a href=\"https://www.ithome.com/1/041/764.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家</a>）</span></p>\n<p>训练、评测及提速数据均为DeepSeek自报，媒体确认发布事实，未做独立性能复现。</p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"skydive上线mac实时操控\">🔥 Skydive上线Mac实时操控</h4>\n<p>用户可一边说话一边改变任务，操作也不必再按截图、分析、点击的回合等待。OpenAI 12/14在Mac版ChatGPT开始推出 <strong>Skydive</strong>，先面向欧洲经济区、英国及瑞士以外的Pro用户，以及全球Business Premium用户。公司用同一模型比较称，默认档感知并点击的响应速度为原来的 <strong>17倍</strong>；在 <strong>OSWorld 2.1</strong> 中，准确率近似时单项耗时从 <strong>约11分钟降至2分钟</strong>，两种指标不能混为所有任务均提速相同比例。功能与ChatGPT及Codex共用额度，Business Premium若全额用于它约可运行 <strong>每周5小时</strong>。用户移动鼠标即可接管，发送消息或永久删除文件前会暂停供检查。公司不保存原始屏幕音视频，但安全检查触发时可能保留文字转录、屏幕摘要和操作记录，不能理解为完全不留数据。 <span class=\"inline-source\">（来源：<a href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noreferrer\">OpenAI</a> / <a href=\"https://api3.cls.cn/share/article/2562034?app=&amp;os=ios&amp;sv=838\" target=\"_blank\" rel=\"noreferrer\">财联社</a>）</span></p>\n<p>本报告由OpenAI Codex生成；本条依据OpenAI公告与财联社外部报道，速度和准确率为公司自报，未独立复现。</p>\n<h4 class=\"entry-heading\" id=\"路透披露美国机构遭ai辅助入侵\">🔥 路透披露美国机构遭AI辅助入侵</h4>\n<p>美国专利商标局称未发现敏感数据被窃，肯塔基州则隔离了被针对的服务器；受攻击、成功执行代码与深度失陷并非同一状态。路透12/14审阅攻击者暴露的日志后，首次点名 <strong>NASA</strong>、能源部和专利商标局等受害机构，称政府目标约 <strong>80个</strong>，但尚无法确定入侵严重程度。厂商此前已披露利用 <strong>NemesIIS</strong> 漏洞的攻击潮，此次报道补充了机构身份及回应，漏洞本身此前已公开。能源部称正评估并采取防护，NASA未确认具体失陷范围。<strong>Hudson Rock</strong> 向The Register表示，攻击日志有 <strong>ARTEX</strong> 智能体框架痕迹，但每次行动中AI自主操作、人类干预与传统自动化各占多少仍难判断，不能据厂商估算写成全程自主入侵。专利商标局表示申请服务正常，日志中的访问证据也不能直接证明全部内部网络或全部账户均已失守。 <span class=\"inline-source\">（来源：<a href=\"https://www.geo.tv/latest/695077-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-shows-data\" target=\"_blank\" rel=\"noreferrer\">路透（经Geo）</a> / <a href=\"https://assets.theregister.com/2026/12/14/202620/?td=keepreading\" target=\"_blank\" rel=\"noreferrer\">The Register</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"apple推27-3-手表两项ai仍测试\">Apple推27.3，手表两项AI仍测试</h4>\n<p>正式系统更新已经发布，持续聆听相关功能却没有随之全面开放，软件版本上线与单项能力推出需要分开判断。Apple 12/14推出免费的 <strong>27.3</strong> 系列更新，增强 <strong>Siri AI</strong> 在邮件、相片、日历等自家应用中的多步骤操作，并新增繁体中文、挪威语、土耳其语及越南语支持；设备、地区和语言仍决定具体可用范围。与此同时，公司向The Verge确认，<strong>Siri Recap</strong> 与 <strong>Live Rewind</strong> 的公开发布延后，继续留在开发者及公开测试中，尚未给出新日期。前者生成对话摘要，后者显示刚才交谈的短段转录，不能由测试入口存在推断正式版用户均可使用。官方还说明部分依赖服务端模型的Apple Intelligence功能有每日用量限制，复杂度与系统需求可能影响额度。更新带来实际任务入口，但并不代表所有AI功能同时走出测试或可以无限调用。 <span class=\"inline-source\">（来源：<a href=\"https://images.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/\" target=\"_blank\" rel=\"noreferrer\">Apple</a> / <a href=\"https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"oracle云增长146-积压订单回落\">🔥 Oracle云增长146%，积压订单回落</h4>\n<p>积压订单环比回落，与新增云合同并存，不能把全部差额都算作撤单。<strong>Oracle</strong>12/14公布截至11月底的财季结果：云基础设施收入<strong>$100亿</strong>、同比增<strong>146%</strong>，但剩余履约义务由上季$6,640亿降至<strong>$6,380亿</strong>。据Reuters引述CFO Hilary Maxson，变化同时包含新增合同、收入确认及美国远程算力新规导致部分合同被移除；公司未披露被移除合同的单独金额。提前交付数据中心容量推动了收入，也令资本支出前移，当季自由现金流为<strong>负$244亿</strong>。这显示已签积压、当期收入与现金回收并非同步，增长加速不能直接证明建设支出已经由客户现金覆盖。公司维持全年资本支出指引，并称客户预付款、自带硬件和供应商融资可减轻前期现金负担；相关资金安排仍不等同于本季现金流转正。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm\" target=\"_blank\" rel=\"noreferrer\">Oracle / SEC：财季业绩原件</a> / <a href=\"https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878\" target=\"_blank\" rel=\"noreferrer\">Reuters：订单移除及云收入财报</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"wirobotics公布52自由度平台\">WIRobotics公布52自由度平台</h4>\n<p>新平台把原来的上半身操作平台扩展为可移动的全身结构，公开演示和商业供货仍在后续计划中。<strong>WIRobotics</strong>于12/14公布轮式人形平台<strong>ALLEX-02</strong>，将重做的上身、可调高度下身与全向轮底盘整合，总计<strong>52个自由度</strong>，单手<strong>15个自由度</strong>。公司称，力反馈和低摩擦驱动可让手臂面对外力顺应动作，颈、腰及下身的机械重力补偿则帮助断电后保持姿态；单臂负载上限为<strong>3公斤</strong>，不能与手部特定钩握姿态的承载指标混用。轮式移动与调高作业范围面向平整场所的操作任务，并不代表双足行走能力。公司计划在2027年1/6至1/9的CES展示实机，随后先供应韩国订单和美国研究平台；量产版仍属更远期规划，公告没有价格、续航或客户部署验收结果。 <span class=\"inline-source\">（来源：<a href=\"https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html\" target=\"_blank\" rel=\"noreferrer\">WIRobotics公告（PRNewswire）</a> / <a href=\"https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot\" target=\"_blank\" rel=\"noreferrer\">首尔经济日报</a>）</span></p>\n<p>自由度、负载与安全机制均为厂商规格，非独立安全认证或量产验收。</p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"kodiak披露ikea日常无人货运\">Kodiak披露IKEA日常无人货运</h4>\n<p>从有安全员的长期验证转为驾驶室内无人值守的日常商业运输，是这次披露的实质增量。<strong>Kodiak AI</strong>于12/14宣布，已在达拉斯与休斯敦之间为<strong>IKEA</strong>开展每日无人重卡服务，首趟实际在12/5完成。FreightWaves采访公司负责人确认，运输安排在夜间，车辆归Kodiak所有，路线约<strong>219英里</strong>。双方合作以来累计近<strong>1,400单</strong>、超过<strong>80万英里</strong>，其中包含此前有安全员的运营，不能全部算作无人驾驶成绩。此次也不同于公司既有的油田工业场景，扩大到公共高速公路。公司计划在2027年下半年把按里程收费的驾驶服务部署到客户自有卡车；扩大线路和车辆平台仍需对应验证，本次公告未给出盈利水平。 <span class=\"inline-source\">（来源：<a href=\"https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html\" target=\"_blank\" rel=\"noreferrer\">Kodiak公告（GlobeNewswire）</a> / <a href=\"https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch\" target=\"_blank\" rel=\"noreferrer\">FreightWaves</a>）</span></p>\n<p>累计载荷与里程为公司数据，包含此前有安全员的运营。</p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"perplexity披露350亿美元估值\">Perplexity披露350亿美元估值</h4>\n<p>本轮融资金额与NVIDIA持股比例均未披露，不能把估值当作新增现金。Perplexity CEO <strong>Aravind Srinivas</strong>于12/14公布年终进展，称最近一轮已按<strong>$350亿</strong>估值完成，并获得<strong>NVIDIA</strong>支持；这比此前洽谈融资多了公司确认的交割信息，但没有确认先前传闻中的技术授权安排。他同时自报收入同比达到<strong>4.5倍</strong>、现金消耗减少<strong>47%</strong>，并称企业客户已成为重要收入来源。收入增长和减少烧钱可以同时改善融资叙事，却不足以推算绝对收入、现金余额或盈利时间，原帖未提供这些基数，也未附审计报表。公司还表示将推进企业工作Agent和Nemotron开源模型研究，说明融资与产品合作继续靠近；但新资金用途、双方采购义务及具体出资规模仍不能由合作关系反推。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/AravSrinivas/status/2132504862579716497\" target=\"_blank\" rel=\"noreferrer\">Srinivas年终披露</a> / <a href=\"https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas\" target=\"_blank\" rel=\"noreferrer\">The Next Web</a>）</span></p>\n<p>估值、收入与现金消耗为CEO自报，未独立验证财务；原帖读取限制见采编说明。</p>\n<h3 id=\"9-中国-ai-产业\">9. 中国 AI 产业</h3>\n<h4 class=\"entry-heading\" id=\"字节发布seed3d-3-0-支持部件精修\">字节发布Seed3D 3.0，支持部件精修</h4>\n<p>即梦网页端已经开放体验，火山引擎 API 仍属后续安排，尚未公布上线日期和官方价格。字节 Seed 12/14 发布 <strong>Seed3D 3.0</strong>，支持最高 <strong>4K</strong> 几何分辨率、<strong>8K</strong> 纹理，以及 <strong>1–6张</strong>多视角参考图；相比前代只能依赖单图推断遮挡部分，用户可补侧面和背面图约束结构。几何提供从快速白模到精细制作的五档选择，Medium达到前代常规制作水平，较高档面向近景、工业设计和打印。新增部件级精修保留未选部分与原始相对坐标，减少每次调整都重新生成整个物体的需要。官方演示还由Agent补尺寸、质量与关节等属性，转成机器人仿真资产；这仍是厂商展示，不能直接当作真实机器人可靠性验证。公司承认低面数网格、人脸、手指、小字及部件接缝仍需优化。 <span class=\"inline-source\">（来源：<a href=\"https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control\" target=\"_blank\" rel=\"noreferrer\">字节Seed</a> / <a href=\"https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/\" target=\"_blank\" rel=\"noreferrer\">The Decoder</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/14命令起5个及15个工作日 — Meta分别修订WhatsApp条款、向CMA提交合规报告；暂停封禁义务已立即生效，保留原工作日口径，未推算假日截止日期（详见 §1）。</li><li>12/15–12/30 — 韩国“AI for All”公众体验与意见收集；12/15韩国时间10时为计划开放时点，开放时间不在本期新闻窗口内（详见 §1）。</li><li>2027年1/6–1/9 — WIRobotics计划在CES展示ALLEX-02实机；这是预定展示窗口，尚非量产交付或客户验收（详见 §6）。</li><li>2027年下半年 — Kodiak计划把按里程收费的驾驶服务部署至客户自有卡车；目前披露的是公司自有车辆运营（详见 §7）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-15 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-14 00:00 至 2026-12-15 00:00</td></tr><tr><td>对应北京时间</td><td>12/14 8:00 至 12/15 8:00</td></tr><tr><td>归档比对</td><td>已读12/13全部8条及跟踪事项；12/14在正式入口和仓库均缺失，无法完成该期去重。研究目录草稿不视为已刊。</td></tr><tr><td>已刊事件</td><td>12/13：H.R.1520签署、12份数学手稿、Copilot决策模型公测与计量修复、昇腾开源资源、宇树家务技能、Tesla德州授权车辆、魔搭请求规模。本文未重复收录。</td></tr><tr><td>前刊到期事项</td><td>加州12/11行政令要求72小时内下达弱加密替换指令；已查州长及CDT公开列表、定向检索，未取得执行确认，不能据此推断未内部发令或迁移已完成。Suno承诺无硬截止，亦未取得新兑现确认。</td></tr><tr><td>收录与排序</td><td>11条、9个板块；竞争接入临时令先列，随后依次为Labs、Agent、产品、算力、机器人、自动驾驶、资本与中国AI。5条重点与今日摘要一一对应。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>“无窗口内可见新条目”仅指本次直接打开的可读列表，不代表全站不存在更新。文章发布时间、事件首次披露及兑现阶段另行核查。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>日期覆盖不足</td><td>可见最新12/10；补查Claude产品更新有12/14小组件，未将Newsroom列表外推为全站无更新。</td></tr><tr><td>OpenAI News</td><td>有窗口内新条目</td><td>Skydive收 §3；其余文章未列入本期11条。</td></tr><tr><td>Google DeepMind Blog</td><td>日期不足</td><td>列表只给2026年12月，不能据此确认14日条目完整性。</td></tr><tr><td>Google Blog</td><td>列表日期不足；文章已核</td><td>另取Gemini个人Agent公告及独立报道，确认14日17:00 UTC；因条数上限未收。</td></tr><tr><td>Meta AI Blog</td><td>日期覆盖不足</td><td>可见列表停留7/27，不作全站无新条目判断。</td></tr><tr><td>xAI</td><td>日期覆盖不足</td><td>跳转后的可见列表最新10/22，不能确认窗口更新完整性。</td></tr><tr><td>Microsoft Blog</td><td>无窗口内可见新条目</td><td>实际可读根列表最新12/8；仅限所读列表。</td></tr><tr><td>NVIDIA Newsroom</td><td>有窗口日期条目</td><td>12/14 Nemotron Labs投资分析文章；未据分析文章独立列作硬新闻。</td></tr><tr><td>Claude Code Releases</td><td>有窗口内新条目</td><td>v2.1.347列表发布日期14日19:55 UTC；未补齐独立二源，不列正文。</td></tr><tr><td>Cursor Changelog</td><td>无窗口内可见新条目</td><td>可见最新12/7；不把旧Multiplayer功能移入窗口。</td></tr><tr><td>GitHub Blog / Changelog</td><td>有窗口日期条目</td><td>14日Python包防火墙、npm发布令牌调整；未满足独立AI硬新闻选题标准。</td></tr><tr><td>DeepSeek</td><td>有窗口内新条目</td><td>Flash-1214收 §2；训练硬件、83.3分及82项子集口径以此日志为准。</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>旧站仅有旧条目并导向新站，不作无新条目判断。</td></tr><tr><td>智谱</td><td>日期不足</td><td>跳转主页的产品与旧动态不足以确认窗口更新。</td></tr><tr><td>Moonshot / Kimi</td><td>无窗口内可见新条目</td><td>可读研究列表最新10/24；仅限所读研究列表。</td></tr><tr><td>MiniMax</td><td>无窗口内可见新条目</td><td>已从新闻壳补读All Blog，最新12/7。</td></tr><tr><td>字节Seed</td><td>有窗口内新条目</td><td>英文列表未能直取，中文入口与Seed3D 3.0原文已读，收 §9。</td></tr><tr><td>Oracle IR / SEC</td><td>列表日期不足；财报原件已核</td><td>IR列表为动态导航；另读14日SEC 8-K、Ex99及公司原件，收 §5。</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>未作无新财报判断。</td></tr><tr><td>Broadcom IR</td><td>未能直取</td><td>12/9结果在窗口外，不依据搜索更新时间重收。</td></tr><tr><td>White House声明</td><td>有窗口日期条目</td><td>14日美越贸易等声明；未核得独立新增AI监管硬新闻。</td></tr><tr><td>White House行政行动</td><td>无窗口内可见新条目</td><td>可读列表最新12/11；不重复前刊法案签署。</td></tr><tr><td>Federal Register</td><td>当日目录已直取</td><td>14日目录及Public Inspection均可读；匹配检索未得到合格独立AI新条目。普通HTTP另有访问限制。</td></tr><tr><td>欧盟委员会Press Corner</td><td>未能直取有效列表</td><td>返回无可读条目，不记为无新条目。</td></tr><tr><td>NHTSA</td><td>有窗口日期条目</td><td>14日交通死亡率报告，未据此列作自动驾驶新许可。</td></tr><tr><td>FTC</td><td>无窗口内可见新条目</td><td>可读列表最新12/10。</td></tr><tr><td>SEC新闻列表</td><td>有窗口日期条目</td><td>14日PCAOB预算及会计支持费，AI关联不足；Oracle另据EDGAR原件核查。</td></tr><tr><td>中国网信办</td><td>日期不足</td><td>主页已读，部分标题缺单条日期；信息公开子页未能直取。</td></tr><tr><td>工信部</td><td>有窗口日期条目</td><td>主页时政有14日条目，工信动态可见最新11日；未核到独立AI新规。</td></tr><tr><td>加州州长</td><td>无窗口内可见新条目</td><td>最新可见12/11；未取得N-16-26后续发令的公开确认。</td></tr><tr><td>加州CDT技术函</td><td>无窗口内可见新条目</td><td>最新26-04为12/4；Newsroom另读至12/10，不推断内部未发令。</td></tr><tr><td>Suno发行说明</td><td>无窗口内可见新条目</td><td>最新12/7；未取得Liner Notes或创作者徽章新交付确认，Credentials产品不等同该承诺。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>实际检索</th><th>候选处理与正文位置</th></tr></thead><tbody><tr><td>政策与监管</td><td>英文2组、中文2组</td><td>英国WhatsApp临时令与韩国服务展示收 §1；普通贸易、会计及交通统计未强行归为AI政策。</td></tr><tr><td>司法与诉讼</td><td>英文2组、中文2组</td><td>未核到同时满足窗口内首次披露和双源条件的独立硬新闻；Meta Vellum等日期疑点见下表。</td></tr><tr><td>主要Labs与安全</td><td>英文2组、中文2组</td><td>DeepSeek收 §2；模型性能自报及评测子集明确限定。</td></tr><tr><td>Agent与网络安全</td><td>英文2组、中文2组</td><td>Skydive与政府机构入侵身份及回应收 §3；旧漏洞研究不当作本日新漏洞。</td></tr><tr><td>产品更新</td><td>英文2组、中文2组</td><td>Apple正式更新及两项延后收 §4；Gemini与Claude小组件作为合格备用，受11条上限舍弃。</td></tr><tr><td>芯片与算力</td><td>英文2组、中文2组</td><td>Oracle收 §5；其他旧财报、观点文及缺原件线索未收。</td></tr><tr><td>机器人与物理AI</td><td>英文2组、中文2组</td><td>WIRobotics收 §6；另查Figure、1X、Unitree、NEURA、LimX列表，未把旧产品重报。</td></tr><tr><td>自动驾驶</td><td>英文2组、中文2组</td><td>Kodiak首次披露的日常商业运营收 §7；另查Waymo、Tesla、Pony、WeRide、Baidu，后四者有列表陈旧或直取限制。</td></tr><tr><td>融资与并购</td><td>英文2组、中文2组</td><td>Perplexity收 §8；估值与融资额区分；其他线索因额度、独立性或日期限制未入选。</td></tr></tbody></table></div>\n<ul><li>三组研究共完成36组带窗口日期的板块查询，主编另做英文、中文及定向补检；搜索工具合并返回同批结果，未伪造逐查询命中数。去重后的初始候选池按33个事件线索组记录，达到20个后才逐条深核；随后补入韩国服务展示等线索。候选数包含待核与最终剔除项目，不等于合格新闻数；逐项明细与原始返回保存在同日research目录。</li><li>TechCrunch按日页面12/14、12/13均未能直取，已补读12月归档首页及第2页，逐标题覆盖14日至9日；The Verge AI、VentureBeat AI栏目已直接打开。Reuters Technology、AP Technology与欧盟Press Corner列表未能直取有效内容，另用可读通讯社文章核实，未宣称这些列表“无新条目”。</li><li>TechCrunch、VentureBeat等部分页面可引用内容额度有限，只用于发现线索；正文依据另取的官方全文及独立媒体全文。未用付费墙内不可读内容补全数字。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Meta Vellum诉讼材料</td><td>14日报道称新解封，但可追溯11/25文件及12/11已有引用；未证实14日首次公开，不收。</td></tr><tr><td>AI密码学公开信</td><td>原信日期12/11，14日再报道不算新信；不收。</td></tr><tr><td>NemesIIS攻击</td><td>11日厂商研究与早先漏洞披露是背景；只收14日路透首次公开机构身份及机构回应。不同厂商服务器、组织、执行成功口径不混加，NASA未确认具体失陷。</td></tr><tr><td>Kodiak无人货运</td><td>首趟12/5、首次公开披露12/14；累计1,400单与80万英里含早期有安全员运营，未全部算无人驾驶成绩；车队数量报道冲突，删去。</td></tr><tr><td>韩国AI for All</td><td>7月项目及12/9上线计划属旧信息；只写14日展示的具体服务、执行及收费边界，未提前把15日开放写成已兑现。</td></tr><tr><td>Oracle订单及现金流</td><td>RPO下降不全等于撤单；CFO列新增、确认收入与移除合同三项。未披露移除金额，不反推。路透可读稿后更时间跨窗，所用事实均已见14日22:03 UTC版本。</td></tr><tr><td>DeepSeek与Skydive评测</td><td>分别限定离线子集与厂商同模型比较；不把不同任务耗时、点击响应、不同评测集硬凑同一排名。</td></tr><tr><td>WIRobotics</td><td>14日规格公开与后续CES展示分开；52自由度和3公斤为厂商指标，不写成独立安全认证或已量产验收。</td></tr><tr><td>Seed3D 3.0</td><td>中文官网标14日、独立报道14日18:11 UTC，另有14日晚中文报道；官网日期字段只按日解释，不从文章ID反推精确发布时间。仿真资产演示不当真实机器人验证。</td></tr><tr><td>融资与其余产品线索</td><td>Perplexity估值不是融资金额；ClickHouse等资本新闻及已核Gemini、Claude小组件未在11条上限中优先于本期行业增量。不把ByteDance元数据更新、旧财报或旧型号当新模型发布。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成；涉及OpenAI的条目附外部独立报道并就地披露。各厂商自报性能、财务、里程与规格已标归属，未声称独立复现或审计。</li><li>每条附2条真实文章或公告链接，转载链只计1个来源。DeepSeek完整数值口径还可在上表官方更新日志核对；入选来源行链接至本次独立发布公告。</li><li>Perplexity原X链接未能原生直取；已读取完整Fx镜像的原帖文字、时间戳，并与The Next Web嵌入及引用交叉核对。镜像不另算独立来源，融资财务未独立审计。</li><li>WIRobotics二源为署名《首尔经济日报》报道的公开英文AI翻译版，韩文原页未能直取；未把公司通稿的两次转载当作双源。Reuters采用可读转载时均标明通讯社及承载站。</li><li>已逐条检查标题、正文字符数、数字与来源、首次披露日期、前刊去重及摘要对应；12/14缺刊、陈旧列表与无法抓取部分仍构成召回限制。未为填满板块引入旧闻或未确认事实。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-13",
       "date": "2026-12-13",
