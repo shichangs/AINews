@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:19:09.793Z",
+  "generatedAt": "2026-12-16T01:20:42.038Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,211 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "label": "12月16日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月16日",
+      "summary": "- 🔥 三家公司披露AI辅助征兵骗局：调查公司记录显示至少 15人 抵俄、其中 1人 被记为入伍；被指企业否认参与招聘。\n- 🔥 Gemini Decision 2维持低价结构化判断：每百万输入token $0.10、输出 $0，输入费用与生产调用限制仍需分别核对。\n- 🔥 NVIDIA被曝暂停对华合规产品交付：Reuters称涉及 4款；两家媒体对型号分组存在差异，公司尚未公开确认。\n- 🔥 Tesla欧盟辅助驾驶程序推进：成员国支持后仍待正式决定；可调车速偏差上限由 50%降至10%，驾驶员须持续监督。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "《多拉尔宣言》保留AI监管自主权",
+          "detail": "文件主张把新增监管聚焦于现有框架无法解决的技术问题，同时由各国自行制定政策、保留治理主权。白宫12/15公布《多拉尔宣言》，将AI称为SI，并在脚注说明这是对美国主席国用语的尊重；创新章节支持分行业、按风险部署，强调知识产权保护、技能培训及自愿国际合作，鼓励沿用部长会议已认可的…",
+          "links": [
+            {
+              "label": "White House",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            },
+            {
+              "label": "SCMP",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight?module=top_story&pgtype=subsection"
+            }
+          ],
+          "anchor": "多拉尔宣言-保留ai监管自主权"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "美国背面供电技术许可规则生效",
+          "detail": "受美国规则管辖的相关物项，许可边界从特定目的地扩展到全球出口、再出口及境内转移，但保留限定政府用途和部分伙伴国家的例外。美国BIS的新规于12/15正式刊载并生效，覆盖大型氦制冷系统、低温电路设计软件、超稳谐振腔及背面供电软件和技术，新增4个出口管制分类、修改另4个分类。对先进…",
+          "links": [
+            {
+              "label": "BIS / Federal Register",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf"
+            },
+            {
+              "label": "Tom’s Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+            }
+          ],
+          "anchor": "美国背面供电技术许可规则生效"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 三家公司披露AI辅助征兵骗局",
+          "detail": "调查记录只显示至少 15人 抵达俄罗斯、其中 1人 被记为入伍，不能把进入招聘流程的人数当成已参战人数。Anthropic、OpenAI与Meta于12/15联合披露一宗欺骗外国求职者的行动：Anthropic称，至少 12个账户 为莫斯科软件公司背后的网络服务，用Claude…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+            },
+            {
+              "label": "路透（经StreetInsider）",
+              "url": "https://new.streetinsider.com/Reuters/Russian%2Bfirm%2Bused%2BAI%2Bto%2Blure%2Bforeign%2Bmen%2Bto%2Bfight%2Bin%2BUkraine%2C%2BAI%2Bcompanies%2Bsay/27477981.html"
+            }
+          ],
+          "anchor": "三家公司披露ai辅助征兵骗局"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Gemini Decision 2指数升13分",
+          "detail": "同次请求中，多题共享输入只计一次输入费，适合对合同、录音和视频并行检查。Google 12/15发布 Gemini Decision 2，不逐字生成长回答，而直接返回选项概率与评分，用于内容分级、检索排序、工具选择和模型路由。公司援引Artificial Analysis榜单称…",
+          "links": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "label": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/google-launches-gemini-decision-2/"
+            }
+          ],
+          "anchor": "gemini-decision-2指数升13分"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "Lyria 4支持局部改曲，最长5分钟",
+          "detail": "Google称，新模型修改一句歌词或一段鼓点时可保留其他部分，减少整首曲子重新生成。Google 12/15推出 Lyria 4，先把结构、速度、乐器和歌词组织成带时间戳的计划，再生成最长 5分钟 的音乐；在 Google Flow Music 中，可上传自己的录音、用哼唱引导…",
+          "links": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "label": "Music Business Worldwide",
+              "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            }
+          ],
+          "anchor": "lyria-4支持局部改曲-最长5分钟"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Gemini Mac电脑操控向免费用户开放",
+          "detail": "免费电脑操控与Apple应用连接器并非同一覆盖范围，前者进入多个国家，后者首批仅美国。Google 12/15将 Gemini for Mac 的电脑操作从付费套餐扩展给美国、印度、日本及韩国的 年满18岁 个人账户，语言限 英语，逐步推送。用户可让它跨本地文件、桌面应用和网页…",
+          "links": [
+            {
+              "label": "Google发布记录",
+              "url": "https://gemini.google/gp/release-notes/?hl=en"
+            },
+            {
+              "label": "9to5Google",
+              "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/?extended-comments=1"
+            }
+          ],
+          "anchor": "gemini-mac电脑操控向免费用户开放"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "NYT扩展Google AI内容授权",
+          "detail": "金额没有公布，具体训练权利也未在公司简短原公告中展开，不能据此推成所有历史内容均获无限授权。The New York Times 12/15宣布扩大与 Google 的既有商业合作，让其新闻内容进入Google的AI产品和服务。TheWrap援引知情人士称，多年协议涉及实时摘要…",
+          "links": [
+            {
+              "label": "纽约时报公司",
+              "url": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/"
+            },
+            {
+              "label": "TheWrap",
+              "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+            }
+          ],
+          "anchor": "nyt扩展google-ai内容授权"
+        },
+        {
+          "tag": "产品",
+          "impact": "更新",
+          "title": "📌 韩国3款公共AI上线，首日故障恢复",
+          "detail": "首日故障在韩国时间下午恢复，前刊预告的开放时间已经兑现。SK Telecom、KT、Kakao的“AI for All”服务于12/15 10时正式开放，随即出现不同程度的容量问题：KT能连接但生成回答失败，Kakao部分搜索被临时限制，SK Telecom则在开放约1小时后出…",
+          "links": [
+            {
+              "label": "韩国政府：15日服务开放",
+              "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977972"
+            },
+            {
+              "label": "韩联社：首日故障及三家恢复",
+              "url": "https://www.yna.co.kr/view/AKR20261215072252017"
+            }
+          ],
+          "anchor": "韩国3款公共ai上线-首日故障恢复"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 NVIDIA被曝暂停4款合规产品交付",
+          "detail": "此次暂停延伸到美国现行规则允许销售的较低性能产品，而原因和恢复时间均未披露。据Reuters12/15援引两名知情人士，NVIDIA已通知中国客户暂停供应4款产品，点名L20、RTX Pro 5000和RTX Pro 6000D；另取消RTX Pro 5500原定当月的小规模出…",
+          "links": [
+            {
+              "label": "Reuters（经 Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
+            },
+            {
+              "label": "SCMP",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources?module=top_story&pgtype=subsection"
+            }
+          ],
+          "anchor": "nvidia被曝暂停4款合规产品交付"
+        },
+        {
+          "tag": "芯片",
+          "impact": "关注",
+          "title": "Neuralwatt按耗电量计价推理",
+          "detail": "按实际耗电量给推理定价，把优化目标从吞吐速度延伸到单位电力产出，收费仍设有按 token 价格计算的上限。12/15，Neuralwatt 宣布完成 $700万 种子轮，Blue Bear Capital 领投，资金用于扩充工程与部署团队，推动试点转向企业应用。其 Optimi…",
+          "links": [
+            {
+              "label": "Neuralwatt 公告",
+              "url": "https://www.prnewswire.com/news-releases/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers-302967098.html"
+            },
+            {
+              "label": "GeekWire",
+              "url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/"
+            }
+          ],
+          "anchor": "neuralwatt按耗电量计价推理"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Tesla辅助驾驶获欧盟成员国支持",
+          "detail": "全面推广仍需欧盟委员会公布正式决定，成员国表决通过并不等于软件已经向所有车主开放。12/15，德国交通部确认，欧盟机动车技术委员会支持在全欧承认荷兰对 Tesla Assisted Driving 的豁免许可，德国投赞成票。获支持的是受监督的辅助驾驶：可控制方向与车速，驾驶员仍…",
+          "links": [
+            {
+              "label": "德国交通部",
+              "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+            },
+            {
+              "label": "路透（经 StreetInsider）",
+              "url": "https://www.streetinsider.com/General+News/Tesla+wins+key+EU+nod+for+assisted+driving+tech,+a+boost+in+EV+battle/27474920.html"
+            }
+          ],
+          "anchor": "tesla辅助驾驶获欧盟成员国支持"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-16.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>三家公司披露AI辅助征兵骗局</strong>：调查公司记录显示至少 <strong>15人</strong> 抵俄、其中 <strong>1人</strong> 被记为入伍；被指企业否认参与招聘。</li><li>🔥 <strong>Gemini Decision 2维持低价结构化判断</strong>：每百万输入token <strong>$0.10</strong>、输出 <strong>$0</strong>，输入费用与生产调用限制仍需分别核对。</li><li>🔥 <strong>NVIDIA被曝暂停对华合规产品交付</strong>：Reuters称涉及 <strong>4款</strong>；两家媒体对型号分组存在差异，公司尚未公开确认。</li><li>🔥 <strong>Tesla欧盟辅助驾驶程序推进</strong>：成员国支持后仍待正式决定；可调车速偏差上限由 <strong>50%降至10%</strong>，驾驶员须持续监督。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"多拉尔宣言-保留ai监管自主权\">《多拉尔宣言》保留AI监管自主权</h4>\n<p>文件主张把新增监管聚焦于现有框架无法解决的技术问题，同时由各国自行制定政策、保留治理主权。白宫12/15公布<strong>《多拉尔宣言》</strong>，将AI称为<strong>SI</strong>，并在脚注说明这是对美国主席国用语的尊重；创新章节支持分行业、按风险部署，强调知识产权保护、技能培训及自愿国际合作，鼓励沿用部长会议已认可的<strong>Carolina Principles</strong>。这些是峰会政策立场，并未建立统一的跨国AI审查机构、模型准入制度或共同执法期限。宣言也不是全体成员一致背书的文本：巴西未加入，SCMP现场报道指出，这打破了G20通常以共识发布成果文件的做法。对跨境部署模型的企业，文件支持国际交流，却没有替代各司法辖区已有的合规义务。 <span class=\"inline-source\">（来源：<a href=\"https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/\" target=\"_blank\" rel=\"noreferrer\">White House</a> / <a href=\"https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight?module=top_story&amp;pgtype=subsection\" target=\"_blank\" rel=\"noreferrer\">SCMP</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"美国背面供电技术许可规则生效\">美国背面供电技术许可规则生效</h4>\n<p>受美国规则管辖的相关物项，许可边界从特定目的地扩展到全球出口、再出口及境内转移，但保留限定政府用途和部分伙伴国家的例外。美国<strong>BIS</strong>的新规于12/15正式刊载并生效，覆盖大型氦制冷系统、低温电路设计软件、超稳谐振腔及背面供电软件和技术，新增<strong>4个</strong>出口管制分类、修改另4个分类。对先进制造链，重点是背面供电相关EDA软件和工艺技术，需要按物项、目的地及例外条件逐项判断，不能把全球许可理解为对所有设备一律禁售；Tom’s Hardware指出，相关限制也可能影响美国企业的海外研发和制造。对12/15已按真实订单在途、因新规失去免许可资格的货物，过渡待遇要求在<strong>2027/1/14</strong>前完成转移；公众意见截止<strong>2027/2/16</strong>。 <span class=\"inline-source\">（来源：<a href=\"https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf\" target=\"_blank\" rel=\"noreferrer\">BIS / Federal Register</a> / <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\" target=\"_blank\" rel=\"noreferrer\">Tom’s Hardware</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"三家公司披露ai辅助征兵骗局\">🔥 三家公司披露AI辅助征兵骗局</h4>\n<p>调查记录只显示至少 <strong>15人</strong> 抵达俄罗斯、其中 <strong>1人</strong> 被记为入伍，不能把进入招聘流程的人数当成已参战人数。Anthropic、OpenAI与Meta于12/15联合披露一宗欺骗外国求职者的行动：Anthropic称，至少 <strong>12个账户</strong> 为莫斯科软件公司背后的网络服务，用Claude维护招募管理系统、写话术、规划中转路线，并开发可收集位置、短信和通话记录的 <strong>OneClickVisa</strong> 应用。相关账户此前已封禁，本次报告进一步还原跨平台链路和调查细节。公司称普通编程与行政请求分散在多个账户，单看提示词难辨目的，因此新增专门的检测、审查和处置流程。路透独立采访中，被指负责该网络的 <strong>Skala Technologies</strong> 否认参与招聘或欺骗活动，并称不控制客户如何使用通用软件；责任归属仍是调查公司的指控。 <span class=\"inline-source\">（来源：<a href=\"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://new.streetinsider.com/Reuters/Russian%2Bfirm%2Bused%2BAI%2Bto%2Blure%2Bforeign%2Bmen%2Bto%2Bfight%2Bin%2BUkraine%2C%2BAI%2Bcompanies%2Bsay/27477981.html\" target=\"_blank\" rel=\"noreferrer\">路透（经StreetInsider）</a>）</span></p>\n<p>本报告由OpenAI Codex生成；本条依据Anthropic公开报告与路透采访，跨平台规模、身份及招募结果为调查公司披露，未独立验证。</p>\n<h4 class=\"entry-heading\" id=\"gemini-decision-2指数升13分\">🔥 Gemini Decision 2指数升13分</h4>\n<p>同次请求中，多题共享输入只计一次输入费，适合对合同、录音和视频并行检查。Google 12/15发布 <strong>Gemini Decision 2</strong>，不逐字生成长回答，而直接返回选项概率与评分，用于内容分级、检索排序、工具选择和模型路由。公司援引Artificial Analysis榜单称，Decision Index较前代提高 <strong>13分</strong>；其自测端到端API延迟为 <strong>120至170毫秒</strong>，不代表所有输入长度、网络或并发条件都能达到同一速度。定价维持每百万输入token <strong>$0.10</strong>、输出费用 <strong>$0</strong>，AI Studio另有免费原型额度；零输出费并不等于输入或全部生产调用免费。模型当前可在Google AI Studio经Decisions API使用，<strong>Gemini for business</strong> 仍属公开预览。它降低的是大量结构化判断的调用成本，评分可靠性和业务阈值仍需在自身数据上验证。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\" target=\"_blank\" rel=\"noreferrer\">Google</a> / <a href=\"https://cryptobriefing.com/google-launches-gemini-decision-2/\" target=\"_blank\" rel=\"noreferrer\">Crypto Briefing</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"lyria-4支持局部改曲-最长5分钟\">Lyria 4支持局部改曲，最长5分钟</h4>\n<p>Google称，新模型修改一句歌词或一段鼓点时可保留其他部分，减少整首曲子重新生成。Google 12/15推出 <strong>Lyria 4</strong>，先把结构、速度、乐器和歌词组织成带时间戳的计划，再生成最长 <strong>5分钟</strong> 的音乐；在 <strong>Google Flow Music</strong> 中，可上传自己的录音、用哼唱引导旋律，替换分轨或跨曲风改编。入口分档也未同时完成：Gemini app仅向 <strong>Google AI Ultra</strong> 用户提供早期预览，更多编辑能力与更广覆盖仍待后续；API当前支持乐器参考上传，人声上传列为将来提供，不能把Flow Music的全部上传能力外推到API。生成和编辑音轨均带 <strong>SynthID</strong> 水印，密集混音中的微小局部修改、细致混音和部分语言发音仍是公司承认的改进方向。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\" target=\"_blank\" rel=\"noreferrer\">Google DeepMind</a> / <a href=\"https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/\" target=\"_blank\" rel=\"noreferrer\">Music Business Worldwide</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"gemini-mac电脑操控向免费用户开放\">Gemini Mac电脑操控向免费用户开放</h4>\n<p>免费电脑操控与Apple应用连接器并非同一覆盖范围，前者进入多个国家，后者首批仅美国。Google 12/15将 <strong>Gemini for Mac</strong> 的电脑操作从付费套餐扩展给美国、印度、日本及韩国的 <strong>年满18岁</strong> 个人账户，语言限 <strong>英语</strong>，逐步推送。用户可让它跨本地文件、桌面应用和网页填写表单或整理资料，任务在独立虚拟显示器执行，原有屏幕及鼠标可继续使用；应用访问由用户选择，敏感动作仍须确认。同期加入的 <strong>Apple Mail、Notes、Reminders、Calendar及Messages</strong> 连接先向美国个人账户开放，可把邮件和短信中的待办转入提醒或日历。该增量不同于12/14的消费级持续对话Agent，也不是Mac电脑操控首次推出；原功能已于11月面向付费用户发布。公告未提供免费版统一额度或性能保证，不能将免订阅解释为无限使用。 <span class=\"inline-source\">（来源：<a href=\"https://gemini.google/gp/release-notes/?hl=en\" target=\"_blank\" rel=\"noreferrer\">Google发布记录</a> / <a href=\"https://9to5google.com/2026/12/15/gemini-mac-messages-mail/?extended-comments=1\" target=\"_blank\" rel=\"noreferrer\">9to5Google</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"nyt扩展google-ai内容授权\">NYT扩展Google AI内容授权</h4>\n<p>金额没有公布，具体训练权利也未在公司简短原公告中展开，不能据此推成所有历史内容均获无限授权。<strong>The New York Times</strong> 12/15宣布扩大与 <strong>Google</strong> 的既有商业合作，让其新闻内容进入Google的AI产品和服务。TheWrap援引知情人士称，多年协议涉及实时摘要、短摘录及文本内容的基础模型训练；这些细项属于媒体披露，原公告只确认AI内容许可的方向。Google发言人向该媒体表示，其新闻AI项目已有 <strong>400多家</strong> 全球出版物参与，付费取得内容交付与许可，用于探索新的新闻体验；这个数字是整个项目规模，并非本次新增伙伴数。对于 <strong>Search</strong> 或 <strong>Gemini</strong>，公告尚未逐项确认启用日期、展示规则与完整训练条款，不能把签约当成指定产品已上线NYT内容。NYT与其他AI公司的版权争议也不能由这项商业协议推断为已经撤诉或和解。 <span class=\"inline-source\">（来源：<a href=\"https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/\" target=\"_blank\" rel=\"noreferrer\">纽约时报公司</a> / <a href=\"https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/\" target=\"_blank\" rel=\"noreferrer\">TheWrap</a>）</span></p>\n<p>本报告由OpenAI Codex生成；版权争议与授权范围依据纽约时报公司公告及外部报道，未取得完整许可合同。</p>\n<h4 class=\"entry-heading\" id=\"韩国3款公共ai上线-首日故障恢复\">📌 韩国3款公共AI上线，首日故障恢复</h4>\n<p>首日故障在韩国时间下午恢复，前刊预告的开放时间已经兑现。<strong>SK Telecom</strong>、<strong>KT</strong>、<strong>Kakao</strong>的“AI for All”服务于<strong>12/15 10时</strong>正式开放，随即出现不同程度的容量问题：KT能连接但生成回答失败，Kakao部分搜索被临时限制，SK Telecom则在开放<strong>约1小时</strong>后出现连接错误及回答延迟。韩联社下午的更新确认三家均已恢复，企业将原因归于上线初期访问集中；这属于当日观察及公司解释，尚无独立的全天可用率。较14日展示，本次新增是公众实际使用、故障和恢复结果，原有功能承诺不再逐项重报，详见 12-15 归档 §1。政府称将持续检查并改进，后续基础设施支持会考虑用户规模、满意度和公共服务连接成效，隐私、安全问题及故障也纳入扣分因素。 <span class=\"inline-source\">（来源：<a href=\"https://www.korea.kr/multi/visualNewsView.do?newsId=148977972\" target=\"_blank\" rel=\"noreferrer\">韩国政府：15日服务开放</a> / <a href=\"https://www.yna.co.kr/view/AKR20261215072252017\" target=\"_blank\" rel=\"noreferrer\">韩联社：首日故障及三家恢复</a>）</span></p>\n<p>故障现象与恢复依据韩联社当日观察和公司回应，未进行独立可用率测试。</p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"nvidia被曝暂停4款合规产品交付\">🔥 NVIDIA被曝暂停4款合规产品交付</h4>\n<p>此次暂停延伸到美国现行规则允许销售的较低性能产品，而原因和恢复时间均未披露。据Reuters12/15援引两名知情人士，<strong>NVIDIA</strong>已通知中国客户暂停供应<strong>4款</strong>产品，点名<strong>L20</strong>、RTX Pro 5000和RTX Pro 6000D；另取消RTX Pro 5500原定当月的小规模出货。SCMP北京记者分别援引两名知情人士交叉报道，但把5500列入停供清单，两家对型号分组的表述并不完全一致。Reuters还称，原拟将<strong>256张卡</strong>互联的5500整机系统已取消，一名信源称其合计算力将超过美国出口限制；相关产品主要服务推理，也被部分客户用于训练较小模型。公司尚未公开回应，两篇报道均不能据此确认美国新增了法律禁令，或确认所有中国买家都会受影响。 <span class=\"inline-source\">（来源：<a href=\"https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400\" target=\"_blank\" rel=\"noreferrer\">Reuters（经 Investing.com）</a> / <a href=\"https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources?module=top_story&amp;pgtype=subsection\" target=\"_blank\" rel=\"noreferrer\">SCMP</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"neuralwatt按耗电量计价推理\">Neuralwatt按耗电量计价推理</h4>\n<p>按实际耗电量给推理定价，把优化目标从吞吐速度延伸到单位电力产出，收费仍设有按 token 价格计算的上限。12/15，<strong>Neuralwatt</strong> 宣布完成 <strong>$700万</strong> 种子轮，Blue Bear Capital 领投，资金用于扩充工程与部署团队，推动试点转向企业应用。其 Optimize 软件逐任务计量能耗，每 <strong>0.1秒</strong> 调整 GPU 功率；Deploy 面向现有数据中心，Cloud 则让开发者运行开放模型，并返回估算碳足迹。公司披露，与一家美国大型公用事业公司及 Mercury Computing 的试点中，服务器组用电下降 <strong>23.3%</strong>，全部请求仍在约定速度内完成。GeekWire 采访了创始人及投资人，但这一节电比例仍属公司试点口径，不能外推为所有数据中心的收益，也不代表已在相同电力下实现产能翻倍。 <span class=\"inline-source\">（来源：<a href=\"https://www.prnewswire.com/news-releases/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers-302967098.html\" target=\"_blank\" rel=\"noreferrer\">Neuralwatt 公告</a> / <a href=\"https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/\" target=\"_blank\" rel=\"noreferrer\">GeekWire</a>）</span></p>\n<p>节电比例为公司披露的特定服务器组试点，未独立复现。</p>\n<h3 id=\"6-自动驾驶\">6. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"tesla辅助驾驶获欧盟成员国支持\">🔥 Tesla辅助驾驶获欧盟成员国支持</h4>\n<p>全面推广仍需欧盟委员会公布正式决定，成员国表决通过并不等于软件已经向所有车主开放。12/15，德国交通部确认，欧盟机动车技术委员会支持在全欧承认荷兰对 <strong>Tesla Assisted Driving</strong> 的豁免许可，德国投赞成票。获支持的是受监督的辅助驾驶：可控制方向与车速，驾驶员仍须持续监控并随时接管。此前称 FSD Supervised 的系统已改名，以明确责任边界；可调车速偏差上限从 <strong>50%</strong> 收紧至 <strong>10%</strong>，每次行程启用前需驾驶员确认，并强化注意力监测。路透称订阅价格为 <strong>€99/月</strong>，欧盟委员会预计最迟在2027年1月底完成正式批准，Tesla 表示届时才开始推广。对欧洲用户，变化是跨成员国采用同一审批路径，现行限速与驾驶责任仍完整保留。 <span class=\"inline-source\">（来源：<a href=\"https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html\" target=\"_blank\" rel=\"noreferrer\">德国交通部</a> / <a href=\"https://www.streetinsider.com/General+News/Tesla+wins+key+EU+nod+for+assisted+driving+tech,+a+boost+in+EV+battle/27474920.html\" target=\"_blank\" rel=\"noreferrer\">路透（经 StreetInsider）</a>）</span></p>\n<p>成员国批准支持与欧委会最终正式程序分开，辅助驾驶不是无人驾驶。</p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/17 14:30美国山地时间（16:30美东） — Micron财报电话会；核对内存业务实际收入及指引，尚非本期已公布结果（算力链观察；<a href=\"https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/\" target=\"_blank\" rel=\"noreferrer\">公司已排定日程</a>）。</li><li>12/30 — 韩国“AI for All”公众体验及反馈收集窗口结束；观察实际可用性与问题反馈，不能将首日下午恢复当作全期稳定性证明（详见 §4；<a href=\"https://www.korea.kr/news/policyNewsView.do?newsId=148977912\" target=\"_blank\" rel=\"noreferrer\">官方体验安排</a>）。</li><li>2027年1/14 — BIS新规下符合条件的在途货物过渡截止；仅适用于原件规定的真实订单及运输状态，非普遍延期（详见 §1）。</li><li>2027年1月底前（预计） — 欧盟委员会预计完成Tesla辅助驾驶正式批准；这是路透引述的预期窗口，尚非已完成或保证的上线日（详见 §6）。</li><li>2027年2/16 — BIS新规公众意见截止；意见征集与规则已于12/15生效是两个程序（详见 §1）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-16 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-15 00:00 至 2026-12-16 00:00</td></tr><tr><td>对应北京时间</td><td>12/15 8:00 至 12/16 8:00</td></tr><tr><td>归档比对</td><td>12/15已阅读全文及11条新闻；12/14在正式入口与仓库均缺失，无法完成该期去重。研究草稿不视为已刊。</td></tr><tr><td>前刊事件</td><td>CMA接入令、韩国服务展示、DeepSeek Flash1214、Skydive、NemesIIS机构身份、Apple27.3及延期、Oracle财报、WIRobotics、Kodiak、Perplexity融资估值、Seed3D3.0。除韩国实际上线与故障恢复有新增并标📌外，不重复收录。</td></tr><tr><td>到期事项</td><td>韩国15日10时（韩国时间）开放已兑现；上午故障在下午恢复，采用韩联社16:35更新，不沿用较早“仍异常”状态。CMA工作日期限及CES、Kodiak远期计划尚未到期。</td></tr><tr><td>收录与排序</td><td>11条、6个板块；元首级《多拉尔宣言》及实际生效规则置首，其后按模型、安全、Agent、产品、算力及自动驾驶排序。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>“无窗口内可见新条目”只描述本次实际打开的列表，不表示全站没有任何更新。列表日期不足时，文章首发时间及事件发生日另核。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>White House声明</td><td>有窗口日期条目</td><td>15日权利法案纪念日与G20相关活动；未据活动名单另列独立AI硬新闻。</td></tr><tr><td>White House行政行动</td><td>有窗口内新条目</td><td>《多拉尔宣言》原件收 §1；实际首次发布时刻已另核。</td></tr><tr><td>Federal Register15日</td><td>未能直取列表；终刊原件已核</td><td>日期目录及Govinfo集合失败；另取BIS最终PDF，15日实际生效收 §1，11日公检已公开。</td></tr><tr><td>Federal Register公检</td><td>当日目录已直取</td><td>15日目录可读；公检日期与首次披露日期分开判断。</td></tr><tr><td>EC Press Corner</td><td>未能直取有效条目</td><td>页面没有可读行，不记录为无更新。</td></tr><tr><td>NHTSA</td><td>有窗口日期条目</td><td>15日节日道路执法活动，未核到本期合格的新自动驾驶许可。Tesla另核委员会投票与待完成程序。</td></tr><tr><td>FTC</td><td>有窗口日期条目</td><td>15日Klarna和FleetCor消费者保护案件；未据普通金融执法强行归为AI监管。</td></tr><tr><td>SEC</td><td>有窗口日期条目</td><td>15日跨机构检查峰会；未据活动本身列AI行业硬新闻。</td></tr><tr><td>网信办</td><td>未能直取</td><td>https首页工具失败；http重试跳https仍失败，本次不能沿用昨日成功状态。</td></tr><tr><td>工信部</td><td>有窗口日期条目</td><td>主页15日产业、G20及安全宣贯等条目；无已核合格独立AI新规。中国16日本地日期仍另对UTC边界。</td></tr><tr><td>Microsoft</td><td>无窗口内可见新条目</td><td>本次根博客列表最新12/8；不覆盖全部产品发行渠道。</td></tr><tr><td>NVIDIA Newsroom</td><td>无窗口内可见新条目</td><td>可见最新12/14；暂停对华交付据Reuters及SCMP独立报道收 §5，未写成公司正式确认。</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>工具报不可访问。</td></tr><tr><td>Oracle IR</td><td>日期不足</td><td>动态导航没有可读日期列表；14日财报及同日电话会不按15日市场报道重收。</td></tr><tr><td>Micron IR</td><td>列表未能直取；日程原文已核</td><td>补读公司11/19公告，确认12/17财报电话会；只列跟踪事项，不预写业绩。</td></tr><tr><td>Jabil IR</td><td>日期不足</td><td>73行含导航与年份选择壳，实际无列表事件日期。</td></tr><tr><td>HPE IR</td><td>未能直取</td><td>工具报不可访问。</td></tr><tr><td>韩国政策简报</td><td>有窗口内新条目</td><td>15日政府服务入口说明与韩联社故障、恢复原报交叉核对，跟进收 §4。</td></tr><tr><td>韩国MSIT</td><td>未能直取</td><td>直接官方列表URL不可访问，后续用可读官方政策简报+Yonhap核结果。</td></tr><tr><td>DeepSeek</td><td>无可见窗口内新条目</td><td>直接可读476行；最新12/14 Flash1214已刊前期，本窗12/15无可见新条目</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>返回0行，不能判断无新</td></tr><tr><td>智谱</td><td>日期不足</td><td>返回主页/产品/旧新闻，GLM5.4无本窗发布时间；不判断无新</td></tr><tr><td>Moonshot</td><td>无可见窗口内新条目</td><td>研究列表最新2026-10-24 K3.1Pro，限定此可读研究列表，不覆盖社交全部</td></tr><tr><td>MiniMax</td><td>无可见窗口内新条目</td><td>可读列表最新12/7MFlashKV，12/5Finance/12/4M4，未见15日</td></tr><tr><td>字节Seed</td><td>无窗口内可见新条目</td><td>英文列表未能直取；已补读中文入口，最新12/14 Seed3D 3.0已刊。</td></tr><tr><td>Waymo</td><td>无可见窗口内新条目</td><td>最新12/10研究/12/8扩区旧，不把前期再转载视为新</td></tr><tr><td>Figure</td><td>无可见窗口内新条目</td><td>可读列表最新9/30F02退役，限可见清单未下钻旧尾</td></tr><tr><td>Anthropic Newsroom</td><td>有窗口内新条目</td><td>15日滥用招聘处置报告收 §2；独立评估者原则另列候选，未将同一机构所有公告全收。</td></tr><tr><td>OpenAI News</td><td>有窗口日期条目</td><td>15日研究与企业使用报告均记入候选；本期未列，旧数学稿及14日Skydive不移窗。</td></tr><tr><td>DeepMind Blog</td><td>列表日期不足；文章已核</td><td>月度列表不能直接判断首日；Lyria 4、Gemini Decision 2逐篇日期与二源另核，收 §2。</td></tr><tr><td>Google Blog</td><td>列表日期不足；产品公告已核</td><td>另核15日Gemini Mac免费电脑操控及内容授权，分别见 §3、§4；14日个人Agent非新消息。</td></tr><tr><td>Meta AI Blog</td><td>日期覆盖不足</td><td>可见条目停留7月，不据此判定全站无15日更新。</td></tr><tr><td>xAI News</td><td>日期覆盖不足</td><td>实际入口跳转SpaceXSI，可见列表为9–10月；不外推全站无新。</td></tr><tr><td>ClaudeCode Releases</td><td>有窗口内新条目</td><td>v2.1.348于15日20:07 UTC公开；版本修复不等于14日模型重新发布，未另列正文。</td></tr><tr><td>Cursor Changelog</td><td>无窗口内可见新条目</td><td>可见最新12/7；仅限所读列表，不重报Multiplayer。</td></tr><tr><td>GitHub Blog</td><td>有窗口日期条目</td><td>15日Copilot Fusion节能研究记入候选，未在本期优先收录。</td></tr><tr><td>GitHub Changelog</td><td>有窗口日期条目</td><td>15日Computer Use、Kimi接入、Noodles与AgentMerge等已记录；未把相关功能包拆成多条凑数。</td></tr><tr><td>Claude 产品Changelog</td><td>有窗口日期条目</td><td>15日语音代码、SSH、MCP events等已记候选；14日小组件不以15日报道日期重收。</td></tr><tr><td>商汤新闻中心</td><td>无窗口内可见新条目</td><td>最新14日；SenseNova6.9 Flash为14日，Kairos3.2列11日，均非15日首次发布。</td></tr><tr><td>SK Telecom Newsroom</td><td>有窗口日期条目</td><td>15日A.ll介绍视频已读；14日发布预告不当作15日故障、恢复的证据。</td></tr><tr><td>韩国MSIT英文列表</td><td>日期不足</td><td>只返回导航与分页壳，未读到逐条新闻，不判无更新。</td></tr><tr><td>KT / Kakao英文新闻入口</td><td>未能直取</td><td>KT英文新闻页与Kakao press入口均失败；改用政府公告及韩联社实际访问、公司回应。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>实际检索</th><th>筛选结果</th></tr></thead><tbody><tr><td>政策与监管</td><td>英文2组、中文2组</td><td>《多拉尔宣言》与BIS实际生效收 §1；保留峰会立场与有约束力规则的区别。</td></tr><tr><td>司法与诉讼</td><td>英文2组、中文2组</td><td>Grok合并案原令及Reuters首报均在14日；未核到符合本窗日期及双源门槛的独立司法新事项。</td></tr><tr><td>主要Labs与安全</td><td>英文2组、中文2组</td><td>Anthropic招聘滥用处置及两项Google模型收 §2；同板块不超过3条。</td></tr><tr><td>Agent与网络安全</td><td>英文2组、中文2组</td><td>Gemini Mac免费扩围收 §3；非14日个人Agent重报，旧安全漏洞不移窗。</td></tr><tr><td>产品更新</td><td>英文2组、中文2组</td><td>NYT授权与韩国服务实际开放、故障恢复收 §4。</td></tr><tr><td>芯片与算力</td><td>英文2组、中文2组</td><td>NVIDIA暂停交付与Neuralwatt电力控制收 §5；Oracle14日电话会排旧。</td></tr><tr><td>机器人与物理AI</td><td>英文2组、中文2组</td><td>多轮补检仍未核到满足本窗首披及独立二源条件的新模型或交付硬新闻；已公开平台的CES参展预告未强收。</td></tr><tr><td>自动驾驶</td><td>英文2组、中文2组</td><td>Tesla欧盟程序进展收 §6；委员会支持与后续正式决定分开写。</td></tr><tr><td>融资与并购</td><td>英文2组、中文2组</td><td>已核Freebuff小额融资并记候选，规模低于$5亿门槛；Shine Fusion等未核出足够直接的AI行业增量，本期未选，不能理解为当天没有融资。</td></tr></tbody></table></div>\n<ul><li>三组共36次带窗口日期查询，根组另做中文、英文及专项补检。各组原始候选为14、14、20组，含重叠、旧闻与待核；不相加充当合格新闻数。主编以33个保守事件组建立门槛记录，达到20后于01:09 UTC开始深核，明细和原始检索保存在同日research目录。</li><li>候选命中按事件组去重记录；搜索返回块可能含同文多页、转载及旧闻。合并查询批次不能逐条拆算独立命中，未把返回块数包装成召回率。</li><li>TechCrunch15日及补尾14日日期页均未能直取；已直接补读12月归档第1、2页，逐标题覆盖15日至10日。The Verge AI、VentureBeat AI均直接打开；Reuters Technology、AP Technology列表未能直取，EC Press Corner没有可读行，未记为“无新闻”。</li><li>部分TechCrunch与VentureBeat页面可用引文额度较小，仅作发现线索；正式稿核心事实另取官方、通讯社及可读独立报道。SCMP两篇仅能读导语或首几段，未以付费墙内未读内容补全数字；其可读部分用于核对巴西未加入及独立停供信源。</li><li>Music Business Worldwide、Crypto Briefing及招聘调查的路透承载页未能原站直取，已读取公开搜索索引中的正文、署名及日期，并保存证据；未声称原站成功抓取。两款Google模型的数字、价格及开放范围均另从官方HTTP可读全文核对。NYT公司、TheWrap和9to5Google虽网页工具部分失败，普通HTTP原文及元数据可读。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Grok二十案合并</td><td>Reuters首报为14日17:25美东，即22:25 UTC，法院原令亦14日；15日转载不算新决定，排除。</td></tr><tr><td>Oracle融资及Microsoft退卡</td><td>相关表态源自14日电话会，未由15日再报道制造新增；14日财报已经前刊收录。</td></tr><tr><td>BIS技术许可</td><td>11日公检已经披露，本期收的是15日法律状态首次生效；正文明确此前已公开，不称15日首次宣布。过渡与意见期限据最终法条，不自行推算。</td></tr><tr><td>NVIDIA型号及归属</td><td>Reuters称4款但只点3个名称，5500另属取消计划；SCMP分组不同，正文说明冲突。停供及系统越限来自匿名信源，不写成公司确认或新法律禁令。</td></tr><tr><td>多拉尔宣言</td><td>巴西未加入，不能称全体一致；主权、风险及部门政策是峰会立场，不等于统一跨国准入或强制审查制度。</td></tr><tr><td>韩国服务恢复</td><td>14日展示、15日开放、早间故障、下午恢复分开核对；只写新增并回指12-15归档，不重复预算和旧产品清单。</td></tr><tr><td>机器人排旧</td><td>Digit5早在9月已公开、Kairos3.2官方列表为11日且有更早首发、Kyon为14日、AMC平台更早、Anchor代码14日、Neso1日、iX11月；参展或转载不能替代新产品首次披露。</td></tr><tr><td>中国模型排旧</td><td>SenseNova6.9 Flash与Kling4.5 Preview均有14日官方或原始开放记录；15日报道不作新发布。Apple中国可用性须按14日系统发布的UTC时刻判断，不凭中文15日日期重收。</td></tr><tr><td>融资取舍</td><td>Freebuff当轮$1,330万与累计$1,500万区分，未作本期优先项；不把小额融资放大为行业级资本交易，也不把AI关联不足的能源融资强收。</td></tr><tr><td>公司自报与阶段</td><td>评测、能耗、产品计划保留归属；许可投票、测试、区域开放、正式决定及实际交付分别描述，不用一种状态替代另一种。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。对涉及OpenAI模型或合作的内容按实际相关性就地披露，并引用外部来源；未取得机构内部资料。</li><li>每条采用2条真实文章或公告链接，至少1条一手来源或一线通讯社；同通稿转载链不计为两个独立来源。关键金额、型号、比例及日期逐项对原件，不用新闻列表摘要代替数字核验。</li><li>厂商性能、节电试点和模型能力不等于独立复现；匿名消息不是官方确认。财报日程仅列未来观察，未预写尚未发布的业绩。</li><li>12/14缺刊、部分列表陈旧或不可抓取、SCMP部分付费墙仍限制召回。已逐条核查280–390字符、标题、加粗与摘要对应；未为凑板块引入旧闻或未经确认的数字。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-15",
       "date": "2026-12-15",
