@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:20:42.038Z",
+  "generatedAt": "2026-12-17T01:20:22.691Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,178 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "label": "12月17日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月17日",
+      "summary": "- 🔥 Google拟付儿童隐私和解金：金额 $10亿；学校可选择关闭AI回答，法院批准及产品上线仍待完成。\n- 🔥 美国四州寻求前沿AI安全禁令：起诉 9家 开发商集团，要求独立核准高风险开发和部署；尚非已生效裁决。\n- 🔥 Titanium面向审查通过的安全伙伴开放：每百万输入/输出token分别 $6 / $30，付费不自动取得资格。\n- 🔥 Physical Intelligence发布π1：公司任务跨度评测接近 7分钟，按人类遥操作及任务进度折算；融资报道仍为匿名口径。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 Google拟付10亿美元，学校可关AI搜索",
+          "detail": "学校和家长将能保留普通网页搜索，同时关闭AI回答，而不必停用整套搜索服务。FTC12/16公布与Google达成的拟议和解：公司同意支付$10亿，并提供不含AI聊天功能的搜索选项。监管方指控公司默认向13岁以下儿童开启Gemini及搜索中的AI功能，未充分通知或取得家长同意，与…",
+          "links": [
+            {
+              "label": "FTC",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+            },
+            {
+              "label": "AP（经 ABC News）",
+              "url": "https://abcnews.com/amp/Technology/wireStory/google-schools-search-tool-opt-ai-ftc-settlement-138979461"
+            }
+          ],
+          "anchor": "google拟付10亿美元-学校可关ai搜索"
+        },
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 美国4州起诉9家AI开发商求安全禁令",
+          "detail": "州方诉求把独立安全验证推进到模型训练和开发阶段，要求企业接受持续外部监督。Rhode Island、Kentucky、New Mexico和New Hampshire的4州总检察长12/16在罗得岛联邦法院起诉，涉及OpenAI、Anthropic、Google、Meta、Sp…",
+          "links": [
+            {
+              "label": "Rhode Island AG / 原始诉状",
+              "url": "https://riag.ri.gov/media/9586/download"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/c04a27399f3094ae1889776549b9e252"
+            }
+          ],
+          "anchor": "美国4州起诉9家ai开发商求安全禁令"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Google推出Titanium网络安全模型",
+          "detail": "输入与输出分别按每百万token $6、$30 计费，但付费本身不等于获得访问权。Google 12/16推出 Gemini Titanium，仅向通过额外审查的 Fairwind Beacon 伙伴开放，覆盖漏洞发现、利用验证、渗透测试、修补、逆向分析及AI红队等工作。公司称…",
+          "links": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+            }
+          ],
+          "anchor": "google推出titanium网络安全模型"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Anthropic与Arm扩展硬件Agent标准",
+          "detail": "新增能力是跨网络协调设备及适配低功耗芯片，标准仍处研究预览，尚未完成对所有硬件厂商的开源开放。Anthropic 12/16披露与 Arm、HHMI Janelia 的合作，扩展 Model Hardware Standard，让获授权的Agent从统一接口发现并操作不同厂商的…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+            },
+            {
+              "label": "R&D World",
+              "url": "https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/"
+            }
+          ],
+          "anchor": "anthropic与arm扩展硬件agent标准"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Adobe为两款应用增加生成AI开关",
+          "detail": "关闭开关不会清除文件已有的AI元数据，也不会关闭第三方插件中的生成能力，新闻摄影与交付审核仍需检查素材来源。Adobe 12/16为 Photoshop 28.1、Lightroom Classic 16.1 与 Lightroom 10.1 增加统一设置，涵盖其桌面及相应网页…",
+          "links": [
+            {
+              "label": "Adobe",
+              "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+            },
+            {
+              "label": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+            }
+          ],
+          "anchor": "adobe为两款应用增加生成ai开关"
+        },
+        {
+          "tag": "芯片",
+          "impact": "关注",
+          "title": "Fervo获最高48亿美元条件贷款承诺",
+          "detail": "额度包含$43亿合资格项目成本及最高$5亿建设期资本化利息，政府公告与公司披露的金额差异来自口径。Fervo12/16宣布获美国能源部融资办公室最高$48亿的有条件贷款承诺，用于扩建Utah的Cape Station增强型地热项目，最终新增容量拟达1GW。该技术沿用油气行业的钻…",
+          "links": [
+            {
+              "label": "Fervo / SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm"
+            },
+            {
+              "label": "Reuters（经 London South East）",
+              "url": "https://www.lse.co.uk/news/fervo-secures-us-loan-commitment-of-up-to-48-billion-for-utah-geothermal-project-ofmimi0nzoue4yt.html"
+            }
+          ],
+          "anchor": "fervo获最高48亿美元条件贷款承诺"
+        },
+        {
+          "tag": "机器人",
+          "impact": "高热",
+          "title": "🔥 Physical Intelligence发布π1",
+          "detail": "公司评测中，机器人可处理的任务跨度由 39秒 升至接近 7分钟；这是按专家遥操作耗时折算、拟合任务进度到 50% 的指标，不代表每次都能连续自主成功这么久。12/16，Physical Intelligence 发布 π1，把动作与图像、视频、语言共同预训练，使高层任务规划、运…",
+          "links": [
+            {
+              "label": "Physical Intelligence",
+              "url": "https://www.pi.website/blog/pi1"
+            },
+            {
+              "label": "路透（经 CNA）",
+              "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376"
+            }
+          ],
+          "anchor": "physical-intelligence发布π1"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "Tesla申请加州无人驾驶测试许可",
+          "detail": "申请获受理仍不允许撤掉安全员，更不等于获准收取无人出租车车费。12/16，加州机动车管理局 DMV 向媒体确认，正在审查 Tesla 的无人驾驶测试申请；Bloomberg 披露文件实际在11月提交，此前未公开的申请由此首次获得确认。公司目前在加州只持有带安全驾驶员的测试许可，…",
+          "links": [
+            {
+              "label": "路透（经 AOL）",
+              "url": "https://www.aol.com/articles/tesla-seeks-driverless-vehicle-testing-153931000.html"
+            },
+            {
+              "label": "Bloomberg",
+              "url": "https://news.bloomberglaw.com/california-brief/tesla-seeks-californias-blessing-to-test-driverless-cars-1"
+            }
+          ],
+          "anchor": "tesla申请加州无人驾驶测试许可"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "资本",
+          "title": "Cyera融$10亿，估值升至$200亿",
+          "detail": "本轮资本将投向研发、国际扩张及并购，把敏感数据保护进一步延伸到Agent实际执行权限。12/16，Cyera 宣布完成 $10亿 H轮融资，Cyberstarts 领投，Accel、Blackstone、Coatue、Goldman Sachs Alternatives、Mor…",
+          "links": [
+            {
+              "label": "Cyera",
+              "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+            },
+            {
+              "label": "路透（经 WSAU）",
+              "url": "https://wsau.com/2026/12/16/cybersecurity-company-cyera-valued-at-20-billion-in-latest-funding-round/"
+            }
+          ],
+          "anchor": "cyera融-10亿-估值升至-200亿"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-17.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>Google拟付儿童隐私和解金</strong>：金额 <strong>$10亿</strong>；学校可选择关闭AI回答，法院批准及产品上线仍待完成。</li><li>🔥 <strong>美国四州寻求前沿AI安全禁令</strong>：起诉 <strong>9家</strong> 开发商集团，要求独立核准高风险开发和部署；尚非已生效裁决。</li><li>🔥 <strong>Titanium面向审查通过的安全伙伴开放</strong>：每百万输入/输出token分别 <strong>$6 / $30</strong>，付费不自动取得资格。</li><li>🔥 <strong>Physical Intelligence发布π1</strong>：公司任务跨度评测接近 <strong>7分钟</strong>，按人类遥操作及任务进度折算；融资报道仍为匿名口径。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"google拟付10亿美元-学校可关ai搜索\">🔥 Google拟付10亿美元，学校可关AI搜索</h4>\n<p>学校和家长将能保留普通网页搜索，同时关闭AI回答，而不必停用整套搜索服务。FTC12/16公布与<strong>Google</strong>达成的拟议和解：公司同意支付<strong>$10亿</strong>，并提供不含AI聊天功能的搜索选项。监管方指控公司默认向<strong>13岁以下</strong>儿童开启Gemini及搜索中的AI功能，未充分通知或取得家长同意，与其承诺的控制权不符。拟议命令要求提供家长和学校可选的Web模式，不得因选择该模式加价或报复，并原则上删除未经有效同意收集的儿童信息，保留法定及学校管理等例外。Google另表示，未来数月将向全球K–12学校提供不含AI Overviews和AI Mode的搜索版本，家庭儿童账户也可作同类选择。和解命令仍须经联邦法官批准签署，才具有法律效力。 <span class=\"inline-source\">（来源：<a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law\" target=\"_blank\" rel=\"noreferrer\">FTC</a> / <a href=\"https://abcnews.com/amp/Technology/wireStory/google-schools-search-tool-opt-ai-ftc-settlement-138979461\" target=\"_blank\" rel=\"noreferrer\">AP（经 ABC News）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"美国4州起诉9家ai开发商求安全禁令\">🔥 美国4州起诉9家AI开发商求安全禁令</h4>\n<p>州方诉求把独立安全验证推进到模型训练和开发阶段，要求企业接受持续外部监督。Rhode Island、Kentucky、New Mexico和New Hampshire的<strong>4州</strong>总检察长12/16在罗得岛联邦法院起诉，涉及<strong>OpenAI</strong>、Anthropic、Google、Meta、SpaceX及DeepSeek等<strong>9家</strong>中美开发商集团。原告援引公共妨害、过失、异常危险活动责任及儿童隐私保护等现有法律，要求暂停未经独立第三方核准的高风险模型开发和部署，并让获法院认可、由被告出资的外部监督者接触必要系统、人员和资料。诉状还要求公开安全事故及险情，保护举报者，并明确不寻求罚款或限制非高风险AI。这些均是州方请求的救济，法院尚未批准停止训练；AP报道Anthropic回应称已测试危险能力、发布结果并邀请外部评估。 <span class=\"inline-source\">（来源：<a href=\"https://riag.ri.gov/media/9586/download\" target=\"_blank\" rel=\"noreferrer\">Rhode Island AG / 原始诉状</a> / <a href=\"https://apnews.com/article/c04a27399f3094ae1889776549b9e252\" target=\"_blank\" rel=\"noreferrer\">AP</a>）</span></p>\n<p>本报告由OpenAI Codex生成；涉及OpenAI的诉讼事实依据所列外部来源，州方指控与被告回应均未当作司法认定。</p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"google推出titanium网络安全模型\">🔥 Google推出Titanium网络安全模型</h4>\n<p>输入与输出分别按每百万token <strong>$6</strong>、<strong>$30</strong> 计费，但付费本身不等于获得访问权。Google 12/16推出 <strong>Gemini Titanium</strong>，仅向通过额外审查的 <strong>Fairwind Beacon</strong> 伙伴开放，覆盖漏洞发现、利用验证、渗透测试、修补、逆向分析及AI红队等工作。公司称，提前获得模型的研究者在 <strong>48小时</strong> 内发现并报告 <strong>100多个</strong> 零日漏洞，均进入负责任披露流程；这是厂商汇总的早期测试结果，并非漏洞已全部公开或完成修复。Google已向部分内部团队部署，部分安全伙伴及关键基础设施客户可经API使用，政府与其他客户仍将逐步扩围。访问还要求组织资格、安全控制与授权测试边界，不能把研究环境中的攻防效果外推为任意企业网络的保证；CodeMender接入计划在未来数周提供。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\" target=\"_blank\" rel=\"noreferrer\">Google DeepMind</a> / <a href=\"https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/\" target=\"_blank\" rel=\"noreferrer\">TechCrunch</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"anthropic与arm扩展硬件agent标准\">Anthropic与Arm扩展硬件Agent标准</h4>\n<p>新增能力是跨网络协调设备及适配低功耗芯片，标准仍处研究预览，尚未完成对所有硬件厂商的开源开放。Anthropic 12/16披露与 <strong>Arm</strong>、<strong>HHMI Janelia</strong> 的合作，扩展 <strong>Model Hardware Standard</strong>，让获授权的Agent从统一接口发现并操作不同厂商的传感器、相机和机器人；设备所有者决定可请求的动作，每台设备继续执行自身安全限制。Arm贡献的网络能力把单台仪器连接扩展到设备群，温度传感器可直接在芯片上运行接口，不必另设电脑转接。落地阶段并不相同：Infineon正在适配芯片，<strong>NXP</strong> 仍探索软件集成，<strong>AWS</strong> 正为Strands Agents添加支持，Oracle处研究预览；Universal Robots已演示Agent编写机器人程序，面向客户软件的接入仍在推进。它减少的是逐设备定制连接的工作，不能替代权限配置、设备安全边界和现场验证。 <span class=\"inline-source\">（来源：<a href=\"https://www.anthropic.com/news/model-hardware-standard-arm\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/\" target=\"_blank\" rel=\"noreferrer\">R&amp;D World</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"adobe为两款应用增加生成ai开关\">Adobe为两款应用增加生成AI开关</h4>\n<p>关闭开关不会清除文件已有的AI元数据，也不会关闭第三方插件中的生成能力，新闻摄影与交付审核仍需检查素材来源。Adobe 12/16为 <strong>Photoshop 28.1</strong>、<strong>Lightroom Classic 16.1</strong> 与 <strong>Lightroom 10.1</strong> 增加统一设置，涵盖其桌面及相应网页版；生成AI默认开启，用户在偏好设置取消勾选后，可停用生成填充、扩图、生成移除等内置功能。非生成式AI工具仍可用，例如主体选择与蒙版。公司还明确，生成或修改内容所附的 <strong>C2PA</strong> 信息与平台最终显示的AI标签是两层机制，是否展示及如何展示由社交平台、搜索引擎等决定。当前新增覆盖Photoshop与Lightroom，企业管理员集中管理及更细分权限仍在开发；Illustrator与InDesign计划 <strong>1月</strong> 接入，Premiere及After Effects排在春季。 <span class=\"inline-source\">（来源：<a href=\"https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud\" target=\"_blank\" rel=\"noreferrer\">Adobe</a> / <a href=\"https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/\" target=\"_blank\" rel=\"noreferrer\">MacRumors</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"fervo获最高48亿美元条件贷款承诺\">Fervo获最高48亿美元条件贷款承诺</h4>\n<p>额度包含<strong>$43亿</strong>合资格项目成本及最高<strong>$5亿</strong>建设期资本化利息，政府公告与公司披露的金额差异来自口径。Fervo12/16宣布获美国能源部融资办公室最高<strong>$48亿</strong>的有条件贷款承诺，用于扩建Utah的Cape Station增强型地热项目，最终新增容量拟达<strong>1GW</strong>。该技术沿用油气行业的钻井与压裂方法取得地下热能，扩建后拟为Google等客户提供持续电力。公司提交SEC的文件说明，融资交割仍需尽调、最终协议及其他条件，条款可能变化，贷款能否完成尚无保证。后续扩容还以签署获能源部认可的购电协议为条件，额度因此不能等同已收到现金或已投运电力。公司须在2027/9/30前选择是否启动后一阶段融资，建设和合同落实仍是扩容能否兑现的约束。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm\" target=\"_blank\" rel=\"noreferrer\">Fervo / SEC 8-K</a> / <a href=\"https://www.lse.co.uk/news/fervo-secures-us-loan-commitment-of-up-to-48-billion-for-utah-geothermal-project-ofmimi0nzoue4yt.html\" target=\"_blank\" rel=\"noreferrer\">Reuters（经 London South East）</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"physical-intelligence发布π1\">🔥 Physical Intelligence发布π1</h4>\n<p>公司评测中，机器人可处理的任务跨度由 <strong>39秒</strong> 升至接近 <strong>7分钟</strong>；这是按专家遥操作耗时折算、拟合任务进度到 <strong>50%</strong> 的指标，不代表每次都能连续自主成功这么久。12/16，Physical Intelligence 发布 <strong>π1</strong>，把动作与图像、视频、语言共同预训练，使高层任务规划、运动推理和精细控制形成同一流程，演示包括收纳食材、做菜和装配线束。该方法直接学习物理动作，而不是只在现成视觉语言模型上叠加控制层。公司还展示向训练未见机器人迁移的能力，但承认复杂任务稳定的零样本表现仍是难题。同日路透援引知情人士称，公司已完成超 <strong>$15亿</strong> 融资，估值 <strong>$206亿</strong>，Avenir、Lux Capital 领投；融资金额并非公司正式公告。性能数字均属公司评测，合作伙伴API仍通过测试申请接入。 <span class=\"inline-source\">（来源：<a href=\"https://www.pi.website/blog/pi1\" target=\"_blank\" rel=\"noreferrer\">Physical Intelligence</a> / <a href=\"https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376\" target=\"_blank\" rel=\"noreferrer\">路透（经 CNA）</a>）</span></p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"tesla申请加州无人驾驶测试许可\">Tesla申请加州无人驾驶测试许可</h4>\n<p>申请获受理仍不允许撤掉安全员，更不等于获准收取无人出租车车费。12/16，加州机动车管理局 <strong>DMV</strong> 向媒体确认，正在审查 <strong>Tesla</strong> 的无人驾驶测试申请；Bloomberg 披露文件实际在11月提交，此前未公开的申请由此首次获得确认。公司目前在加州只持有带安全驾驶员的测试许可，湾区叫车服务也仍由人类驾驶。路透称，4月出台的州规要求申请者先在拟运营区域完成至少 <strong>5万英里</strong> 有安全员测试；申请本身并不证明最终审查通过。即使取得无人测试许可，商业服务仍要满足部署许可要求，并获得公共事业委员会 <strong>CPUC</strong> 的载客运营批准。加州公开名单还按地域、时段和运行条件区分许可范围，不能把其他州车队数量或欧洲辅助驾驶支持直接换算成当地运营资格。目前主管机关未公布决定日期。 <span class=\"inline-source\">（来源：<a href=\"https://www.aol.com/articles/tesla-seeks-driverless-vehicle-testing-153931000.html\" target=\"_blank\" rel=\"noreferrer\">路透（经 AOL）</a> / <a href=\"https://news.bloomberglaw.com/california-brief/tesla-seeks-californias-blessing-to-test-driverless-cars-1\" target=\"_blank\" rel=\"noreferrer\">Bloomberg</a>）</span></p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"cyera融-10亿-估值升至-200亿\">Cyera融$10亿，估值升至$200亿</h4>\n<p>本轮资本将投向研发、国际扩张及并购，把敏感数据保护进一步延伸到Agent实际执行权限。12/16，<strong>Cyera</strong> 宣布完成 <strong>$10亿</strong> H轮融资，Cyberstarts 领投，Accel、Blackstone、Coatue、Goldman Sachs Alternatives、Morgan Stanley Investment Management 等参投；估值从此前 <strong>$120亿</strong> 升至 <strong>$200亿</strong>。公司旗下 <strong>Omni</strong> 平台把数据位置、身份和业务场景放在一起，实时判断Agent能否对某项数据采取行动，再调用现有安全工具或自有控制执行。Agent Guardian 提供工具调用、数据库查询等运行时可见性与控制，这些能力此前已加入平台，资金将支持扩大覆盖范围。本轮估值反映私人融资定价，并不等于已证明能阻止所有越权或错误操作。 <span class=\"inline-source\">（来源：<a href=\"https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise\" target=\"_blank\" rel=\"noreferrer\">Cyera</a> / <a href=\"https://wsau.com/2026/12/16/cybersecurity-company-cyera-valued-at-20-billion-in-latest-funding-round/\" target=\"_blank\" rel=\"noreferrer\">路透（经 WSAU）</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/17 14:30美国山地时间（16:30美东） — Micron财报电话会；延续前刊的内存产业链观察，核对实际收入及指引，尚非本期已公布结果（<a href=\"https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/\" target=\"_blank\" rel=\"noreferrer\">公司已排定日程</a>；详见12-16归档「本周值得盯」）。</li><li>未来数周（Google 12/16原文窗口） — Titanium向Fairwind Beacon伙伴提供CodeMender接入；未公布具体日期，也不等于向全部开发者开放（详见 §2）。</li><li>1月（年份按12/16公告上下文推算为2027） — Adobe计划向Illustrator及InDesign提供生成AI开关；Premiere与After Effects仍为春季窗口（详见 §4）。</li><li>2027年上半年 — Arm计划分享更多MHS进展；这是披露安排，未承诺届时已经全面开源或交付（详见 §3；<a href=\"https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard\" target=\"_blank\" rel=\"noreferrer\">Arm原公告</a>）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-17 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-16 00:00 至 2026-12-17 00:00</td></tr><tr><td>对应北京时间</td><td>12/16 8:00 至 12/17 8:00</td></tr><tr><td>归档比对</td><td>正式入口12/16、12/15均已阅读全文，与仓库副本一致，无缺期；逐条事件及跟踪事项已比对。</td></tr><tr><td>12/16前刊事件</td><td>多拉尔宣言、BIS规则实际生效、招聘滥用调查、Gemini Decision2、Lyria4、Gemini Mac免费扩围、NYT授权、韩国服务开放及恢复、NVIDIA暂停交付、Neuralwatt能耗、Tesla欧盟程序。无实质新增不重收。</td></tr><tr><td>12/15前刊事件</td><td>CMA WhatsApp接入令、韩国服务展示、DeepSeek Flash1214、Skydive、NemesIIS受害机构、Apple27.3、Oracle财报、WIRobotics、Kodiak、Perplexity估值、Seed3D3.0。无实质新增不重收。</td></tr><tr><td>到期事项</td><td>前刊没有明确落在本窗12/16的到期事项；Micron电话会12/17美东下午在窗外，未预写结果。其余12/30、2027年1–2月等节点尚未到期。</td></tr><tr><td>收录与排序</td><td>9条、8个板块；监管与司法置首，其后依次为模型安全、Agent、产品、算力、机器人、自动驾驶及资本，按本窗已核实影响排序。</td></tr><tr><td>跟踪口径</td><td>仅列来源明确排定的日期或时间窗口；部分跨周。预计、拟议与已完成分开，推算年份明确标注。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<p>“无窗口内可见新条目”仅表示本次实际打开的列表中未见当期条目，不表示全站或全部渠道没有更新。列表缺日、陈旧或不可读均单列。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>WhiteHouse声明</td><td>有窗口日期条目</td><td>12/16美哥互惠贸易框架、FosteringtheFutureAct成为联邦法；只巡检标题未深核实质，不能仅短标题判无AI。</td></tr><tr><td>WhiteHouse行政行动</td><td>列表可读未见窗口条目</td><td>最新12/15DoralDeclaration与TrumpRoute宣言；后者15已存在，不以16重抓当新。</td></tr><tr><td>FederalRegister16日</td><td>未能直取</td><td>日期目录失败；Govinfo同日collection替代也失败，不写无新文件。</td></tr><tr><td>FederalRegister公检</td><td>当日目录可读</td><td>12/16当期，特殊11:15ET2文/常规08:45ET111文。特殊含12/24机构关闭EO14444（此前WH11日）、2026-25758；当日目录实际find Intelligence及IndustryandSecurity均未命中，但不作全面无AI判定。</td></tr><tr><td>ECPressCorner</td><td>日期不足</td><td>工具成功但0可读行，不能判断有无当期条目。</td></tr><tr><td>NHTSA</td><td>列表可读未见窗口条目</td><td>最新12/15假期酒驾执法；12/14死亡率及更早条目，未见16日列表条目。</td></tr><tr><td>FTC</td><td>有窗口内新条目</td><td>Google儿童隐私拟议和解收 §1；须法院批准，搜索开关非已全面上线。</td></tr><tr><td>SEC</td><td>有窗口日期条目</td><td>12/16RTW投资顾问受益所有权申报执法，2026-134；仅标题未作AI关联认定。</td></tr><tr><td>网信办</td><td>主页条目日期不足；原件已核</td><td>首页AI城市治理意见另核为12/4转载、新华社12/2已披露，排旧；不因本日首页可见而当作新规。</td></tr><tr><td>工信部</td><td>有窗口日期线索</td><td>本次成功：首页12/16习创新议题发言与G20新闻（CST日期须核实际UTC，可能15日事件）；产业政策列表最新12/11水利用/节水，12/16江西监管会议。未把主页新闻16日日期直接当首次发生。</td></tr><tr><td>Microsoft</td><td>列表可读未见窗口条目</td><td>67行，最新12/8BradSmith；更早11月/10月，无16日条目。</td></tr><tr><td>NVIDIANewsroom</td><td>列表可读未见窗口条目</td><td>206行，最新12/14模型投资分析、12/8Perplexity部署、12/7研究开放模型等，未见16日新列表条目。15日停供已刊不重报。</td></tr><tr><td>NVIDIAIR</td><td>未能直取</td><td>实际web工具失败，不据新闻列表的空缺推断IR无更新。</td></tr><tr><td>MicronIR</td><td>未能直取/首页日期不足</td><td>新闻列表失败，micron.com/about/news亦失败；IR根成功改向overview143行，latestnews/events为无日期壳，仍列FY26Q4报告。12/17 16:30ET电话会在本窗外，不能提前写结果。</td></tr><tr><td>JabilIR</td><td>日期不足</td><td>73行动筛选导航壳，无实际发布日期/新闻，不能写无新条目。</td></tr><tr><td>AccentureIR</td><td>未能直取/替代日期不足</td><td>IR新闻及根首页失败；newsroom.accenture.com/news成功但0可读行。</td></tr><tr><td>WinnebagoIR</td><td>未能直取</td><td>实际web不可访问；不将一般车辆财报预设AI硬新闻。</td></tr><tr><td>DeepSeek</td><td>可读列表无窗口内新条目</td><td>2026-12-14 DeepSeek-V4.1-Flash-1214 Update；仅本次可读更新日志；不推断其他渠道全无消息</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>本次实际打开返回0可读行</td></tr><tr><td>智谱</td><td>未能直取</td><td>本次实际打开Internal Error；不沿用上次可见首页状态</td></tr><tr><td>Moonshot/Kimi</td><td>可读列表无窗口内新条目</td><td>2026-10-24 Kimi K3.1 Pro；可读研究列表较旧；不推断产品其他渠道无更新</td></tr><tr><td>MiniMax</td><td>有窗口内新条目</td><td>16日M4后训练算法文章已读，28专家和MOPD框架此前技术报告已有；未将技术解读重写为新模型发布。</td></tr><tr><td>字节Seed</td><td>英文列表未能直取；中文入口已补读</td><td>中文入口最新可见12/14 Seed3D3.0；16日FORCE大会商业数据及新品另核，不以官网列表滞后否定其他渠道。</td></tr><tr><td>Anthropic Newsroom</td><td>有窗口内新条目</td><td>与Arm扩展MHS收 §3；8月原标准不作新创立。</td></tr><tr><td>OpenAI News</td><td>可读当期列表，无窗口内新条目</td><td>列表最新Judgement bubble/Dynamic Weird Machine Programming/企业AI差距均15日，未见16日条目；仅就本列表。</td></tr><tr><td>Google DeepMind Blog</td><td>列表日期不足；文章已核</td><td>月度列表不能判断首日；Titanium原文元数据16日16:00 UTC及独立报道已核，收 §2。</td></tr><tr><td>Google Blog</td><td>列表日期不足；文章已核</td><td>Titanium收 §2；其他无日卡片不推定全部是当期更新。</td></tr><tr><td>Meta AI Blog</td><td>列表陈旧，不能确认窗口</td><td>返回7月及更早，不据此断言Meta当日无新。</td></tr><tr><td>xAI</td><td>重定向后列表陈旧，不能确认窗口</td><td>跳spacexsi.com/news；Grok4.7九月/伙伴网十月，非窗口。</td></tr><tr><td>Claude Code Releases</td><td>有窗口内新版本</td><td>16日349/350/351可见；MCP events此前15日已公开，其余一般修复未单列正文。</td></tr><tr><td>Cursor Changelog</td><td>可读列表最新12/7，未见窗口条目</td><td>Multiplayer Agents Everywhere you Work旧；只就可读列表。</td></tr><tr><td>GitHub Blog</td><td>有窗口日期条目</td><td>16日Copilot评测教程已记候选；教程不直接等于新产品发布。</td></tr><tr><td>GitHub Changelog</td><td>有窗口内新条目</td><td>MCP Apps、每周AI扫描及REST agentic autofix均记候选；完整独立交叉不足，未拆包充配额。</td></tr><tr><td>Claude Product Changelog</td><td>替代列表直取成功，有窗口内新条目</td><td>原whats-new入口失败，changelog可读；MCP tunnels GA、SDK及办公功能等记录候选，本期按影响优先收其他条目。</td></tr><tr><td>字节Seed中文入口</td><td>无窗口内可见新条目</td><td>本次实际打开，最新12/14 Seed3D3.0；仅限本列表。</td></tr><tr><td>商汤新闻中心</td><td>有窗口日期条目</td><td>16日ESG奖项不作AI产品硬新闻；14日Flash及更早Kairos排旧。</td></tr><tr><td>腾讯混元</td><td>未能直取有效列表</td><td>实际返回0可读行，不写无新消息。</td></tr><tr><td>中国信通院发布</td><td>未能直取</td><td>本次实际打开失败。</td></tr><tr><td>快手英文新闻</td><td>未能直取有效列表</td><td>返回0可读行；Kling旧开放日期不以本日聚合转载替代。</td></tr><tr><td>住建部新闻</td><td>有窗口日期条目</td><td>可读列表16日地方资讯等；AI城市治理相关节目及政策在窗口前已披露，未当作16日新规。</td></tr><tr><td>中国政府网最新政策</td><td>未能直取</td><td>实际打开失败，不能推断当日没有AI政策。</td></tr><tr><td>火山引擎发布中心</td><td>列表陈旧，不能确认窗口</td><td>可读卡片停在2025年10月；16日FORCE大会不能据此判无更新，另查官方活动日程及现场报道。</td></tr><tr><td>火山引擎FORCE官方日程</td><td>有明确当期会期</td><td>官方列12/16–18会期；日程只核活动安排，不代替营收、模型性能的原始数据。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>实际检索</th><th>候选与筛选</th></tr></thead><tbody><tr><td>政策与监管</td><td>两轮，每轮英文+中文（4次查询）</td><td>A政策6组；FTC拟议和解收 §1；中国城市治理意见排旧。</td></tr><tr><td>司法与诉讼</td><td>两轮，每轮英文+中文（4次查询）</td><td>A司法4组；四州诉九家开发商收 §1；原告诉求与已经生效的判令分开。</td></tr><tr><td>主要Labs与安全</td><td>两轮，每轮英文+中文（4次查询）</td><td>C Labs候选；Titanium收 §2；Meta模型15/16日首发冲突未硬收。</td></tr><tr><td>Agent与网络安全</td><td>两轮，每轮英文+中文（4次查询）</td><td>C Agent候选；MHS与Arm扩展收 §3；不把研究预览写成全面开源。</td></tr><tr><td>产品更新</td><td>两轮，每轮英文+中文（4次查询）</td><td>C产品候选；Adobe生成AI开关扩展收 §4；保留第三方插件及已有元数据边界。</td></tr><tr><td>芯片与算力</td><td>两轮，每轮英文+中文（4次查询）</td><td>A算力8组；Fervo条件性贷款收 §5；Micron17日结果在本窗外。</td></tr><tr><td>机器人与物理AI</td><td>两轮，每轮英文+中文（4次查询）</td><td>B机器人8组；Physical Intelligence新模型收 §6；Voxel及旧演示不移窗。</td></tr><tr><td>自动驾驶</td><td>两轮，每轮英文+中文（4次查询）</td><td>B自动驾驶4组；Tesla加州测试许可申请首次确认收 §7；申请不等于获批商业运营。</td></tr><tr><td>融资与并购</td><td>两轮，每轮英文+中文（4次查询）</td><td>B融资6组；Cyera本轮收 §8；PI融资与模型同条，不拆成第二事件。</td></tr></tbody></table></div>\n<ul><li>三组共36次带窗口日期的实际查询，九板块每个2英文+2中文；根组另做中英文及专项补检。三组原始候选分别18、18、22组（合计58组，包含重叠、旧闻和待核，不是58条合格新闻）。在全部九域检索完成后，全局保守去重仍超过20个不同事件，记录门槛后才开始逐条深核。</li><li>候选池与每域检索台账、原始返回、日期和数字证据保存在本日research目录；命中按人工事件组计，不把搜索返回页数或转载条数包装成召回率。部分工具批次合并返回，未虚构逐查询独立命中数。</li><li>TechCrunch12/16及补尾12/15日期页实际打开均失败，已直接补读12月归档第1、2页，逐标题覆盖16日到15日边界及尾部。The Verge AI完整读取到15日边界，VentureBeat AI列表可读但可见最新15日；Reuters Technology与AP Technology栏目未能直取，EC Press Corner为0可读行，均未记成无新闻。</li><li>TechCrunch等个别页面的可用转述额度较小，仅用于发现线索或交叉确认当日发布；价格、金额、技术细节另从官方或通讯社原文逐项核对。可见的网页索引、普通HTTP与网页抓取结果分别记录，未把抓取失败写成成功直取。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>四州或五州</td><td>原始111页诉状Doc1首面和AP均为Rhode Island、Kentucky、New Mexico、New Hampshire四州。另一通讯社稿写五州，但未取得加入Louisiana的修诉证据；以原件为准，不编造修诉时序。</td></tr><tr><td>安全禁令</td><td>四州提出独立审查、暂停及监督请求，不等于法院已经下令停止训练或全部AI被禁。诉状不寻求罚款及限制非高风险AI。</td></tr><tr><td>Google和解</td><td>10亿美元是拟议和解金额；法院批准、生效及产品未来分批提供尚有阶段差异。COPPA年龄门槛与公司全球学校产品覆盖不是同一范围。</td></tr><tr><td>Fervo43亿或48亿</td><td>公司SEC附件明确43亿美元为项目成本本金、另含最高5亿美元资本化利息；48亿是上限合计。条件承诺不等于交割、放款或新增容量投运。Google旧购电协议未当成本日新合同。</td></tr><tr><td>Titanium早期测试</td><td>48小时、逾百零日为Google及早期伙伴汇总口径，仍在负责任披露流程，不称已全部修复或外部独立复现。付费价格不自动授予访问资格。</td></tr><tr><td>MHS与Adobe阶段</td><td>MHS早在8月已提出，本期仅Arm及设备网络合作增量，仍研究预览。Adobe只扩展本期Photoshop/Lightroom设置，不清除已有元数据、不控制第三方插件，其他应用仍按计划窗口。</td></tr><tr><td>机器人指标</td><td>π1的任务进度、人类遥操作拟合时长及演示成功率不是同一个指标；公司自报与外部融资报道分开归属。Tuesday Labs Voxel原报道为15日，不能以16日聚合重收。</td></tr><tr><td>Tesla两项事项</td><td>欧盟成员国支持已经前刊收录；本期为加州测试申请12/16首次确认，实际提交在此前月份，尚在审核。无驾驶员测试、商业载客运营及许可获批分别核对。</td></tr><tr><td>Meta与旧模型</td><td>Muse Video2/Image2的开发者原文为12/15，与16日Newsroom存在首次日期冲突，未选；Engadget一稿16日19:09美东已是17日00:09 UTC，不能充本窗二源。Decision2、Lyria4、Gemini Mac、SenseNova Flash等前窗新闻不移窗。</td></tr><tr><td>财报与融资</td><td>Micron17日财报仍未来；Oracle14日电话会已刊。小额或AI战略关联不足融资不为填满板块强收。PI融资并入模型条目，Cyera轮次、当轮金额与累计金额分开。</td></tr><tr><td>中国城市治理意见</td><td>网信办原件12/4为转载，新华社12/2已披露，CCTV12/3已报道；16日首页标题不能改变首次公开时间，排除。</td></tr><tr><td>MiniMax算法文章</td><td>官方16日新技术解读已完整读取；M4、28专家及MOPD路线在早前技术报告已披露。新增算法实验目前独立交叉主要为自动摘要，未将同源转载算独立核查，不作为新模型发布入选。</td></tr><tr><td>字节FORCE大会</td><td>16日商业数据和模型发布已进入候选，现场报道及原始采访可读；官方公众号原文出现验证页，ByteDance新闻入口未能直取，Pekingnology演讲转载正文直取亦受限。本期未取得足够完整的官方数据原件，不以自动摘要填补来源链；仅在此披露缺口，不写成当日无中国AI新闻。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。涉及OpenAI的诉讼就地说明执行者及外部来源；原告指控、被告回应和司法认定分别描述，未取得内部材料。</li><li>每条保留2个真实文章或公告链接，至少1个一手来源或一线通讯社。同一通稿的多站转载不计作两家独立来源，合作方两篇公关也不自动充当独立二源。</li><li>模型性能、机器人测试、产品承诺及经营数据保留自报归属；匿名融资消息不写成公司确认。列表可读范围、访问限制及日期冲突如上所列，未用不可读付费墙内容补齐数字。</li><li>已逐条复核日期、数字、去重、正文280–390字符、标题及摘要对应；完整采编记录留在文末，网站默认收起。未来跟踪只列有源节点，不为满足条数引入旧闻或未经核实的数字。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
