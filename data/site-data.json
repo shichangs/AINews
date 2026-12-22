@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:20:31.028Z",
+  "generatedAt": "2026-12-22T01:13:20.231Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,177 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "label": "12月22日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月22日",
+      "summary": "- 🔥 众院完成出口法案审议：以 331比0 通过，报道时仍待总统批准。\n- 🔥 Claude双模型升级、API价格持平：Opus编程主测试由 47.3% 升至 57.6%，属厂商测试。\n- 🔥 GPT-Ada以合作项目限量开放：公司展示的 64位 处理器核设计中，通过方案的平均估计吞吐量为参考核的 5.0倍，尚非量产芯片。\n- 🔥 大华超节点交易获董事会审批：含税中标额约 36.94亿元、份额 12.28%，正式合同仍未签署。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "中国 AI"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 美众院331票通过AI出口法案",
+          "detail": "Reuters在投票后报道，法案将送交Trump批准，新增的是两院完成审议程序，而非行政部门已经放宽芯片销售。12/21，美国众院以331比0通过《出口管制现代化法案》，接续参院此前通过的方案。法案拟强化国会对先进AI芯片出口的监督，要求企业核验芯片流向以防转运，并推动盟友限制…",
+          "links": [
+            {
+              "label": "美国众院书记官",
+              "url": "https://clerk.house.gov/Votes/2026382"
+            },
+            {
+              "label": "Reuters（经Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/us-house-of-representatives-approves-chips-exportcontrol-legislation-5098987"
+            }
+          ],
+          "anchor": "美众院331票通过ai出口法案"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Claude双模型升级，API价格持平",
+          "detail": "Sonnet 成为免费账户的默认模型，付费用户可同时使用两款新品，升级直接覆盖日常使用入口。Anthropic 12/21 推出 Opus 5.6 与 Sonnet 5.6，均已登陆自家平台及主要云渠道；每百万输入／输出 token 分别维持 $4／$20、$2／$10。公司公…",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "label": "路透（经 Yahoo）",
+              "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-launches-claude-5-6-193849483.html"
+            }
+          ],
+          "anchor": "claude双模型升级-api价格持平"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 OpenAI限量开放GPT-Ada",
+          "detail": "合作按具体用途审批，部分伙伴直接调用模型，另一些由 OpenAI 研究员代做实验，前沿能力开始以项目合作形式向外释放。OpenAI 12/21 宣布 Voyager，首款模型为 GPT-Ada，面向少量企业和研究机构；未来可经 Codex、API 及伙伴平台使用，公告没有给出公…",
+          "links": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/voyager/"
+            },
+            {
+              "label": "路透（经 Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357"
+            }
+          ],
+          "anchor": "openai限量开放gpt-ada"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Pi Roam开放协作Agent平台",
+          "detail": "应用运行在用户控制的硬件上，跨网络访问和多人协作由开放平台承接，用户不必把整个 Agent 工作环境交给托管厂商。Earendil 12/21 将 Pi Roam 作为公开 alpha 推出，同日披露已完成 $2,500万 种子融资，由 USV、Accel 与 Balderto…",
+          "links": [
+            {
+              "label": "Earendil",
+              "url": "https://earendil.com/posts/announcing-roam-and-seed/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+            }
+          ],
+          "anchor": "pi-roam开放协作agent平台"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Proton推出75种语言隐私翻译",
+          "detail": "无需注册即可免费翻译，每次上限 2,000字符；免费注册和付费账户分别提高到 5,000、10,000字符，档位差别在单次容量，仍受防滥用限速约束。Proton 12/21 发布由 Lumo 驱动的网页版翻译服务，覆盖 75种语言，可处理文本、图片和文档，译文保留原始版式，也能…",
+          "links": [
+            {
+              "label": "Proton",
+              "url": "https://proton.me/blog/proton-translate"
+            },
+            {
+              "label": "BetaNews",
+              "url": "https://betanews.com/article/proton-launches-proton-translate/"
+            }
+          ],
+          "anchor": "proton推出75种语言隐私翻译"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Amazon接入Instinct商品推荐",
+          "detail": "用户无需登录或绑定购物账户即可在短信对话中比较商品，购买时跳转回 Amazon，交易入口仍由电商平台控制。Amazon 12/21 向美国全部 Instinct 用户开放合作，通过 iMessage 和 RCS 展示 Alexa for Shopping 提供的推荐；助手结合用…",
+          "links": [
+            {
+              "label": "Amazon",
+              "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+            },
+            {
+              "label": "路透（经 CNA）",
+              "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161"
+            }
+          ],
+          "anchor": "amazon接入instinct商品推荐"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 大华批准36.94亿元超节点交易",
+          "detail": "中标份额为12.28%，交货期为30天，但华启智慧与招标人尚未签订正式合同。大华股份12/21盘后披露，子公司收到中国移动第二批AI超节点设备集采的中标通知书，含税金额约36.94亿元；同日董事会审议通过中标及关联交易议案。招标人为公司重要股东中国移动控制的企业，因此需要履行关…",
+          "links": [
+            {
+              "label": "大华股份／巨潮公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF"
+            },
+            {
+              "label": "每日经济新闻（经东方财富）",
+              "url": "https://finance.eastmoney.com/a/202612213960571432.html"
+            }
+          ],
+          "anchor": "大华批准36-94亿元超节点交易"
+        },
+        {
+          "tag": "芯片",
+          "impact": "并购",
+          "title": "ST完成PICadvanced收购",
+          "detail": "交易金额未披露，新增的是设计、封装与电光验证能力，完成收购并不等于新增产能或取得客户订单。12/21，STMicroelectronics在证券文件中确认，已完成收购葡萄牙光子技术公司PICadvanced，把光子与电子集成电路设计、实验室、知识产权原型开发和封装开发纳入自身光…",
+          "links": [
+            {
+              "label": "ST / SEC 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001112/ss7187411_6k.htm"
+            },
+            {
+              "label": "New-Tech Europe",
+              "url": "https://www.new-techeurope.com/2026/12/21/stmicroelectronics-completes-picadvanced-acquisition-bringing-aveiro-optical-design-into-its-ai-interconnect-stack/"
+            }
+          ],
+          "anchor": "st完成picadvanced收购"
+        },
+        {
+          "tag": "中国 AI",
+          "impact": "关注",
+          "title": "美团重做小美，钱包授权上限500元",
+          "detail": "自动付款须先单独授权，免密支付默认关闭，500元限制的是单笔及总额授权，并非账户余额或所有消费的上限。12/21，美团发布按Personal Agent架构重构的新版小美，新增持续记忆、实时语音、计划调整与AI钱包，连接本地生活的筛选、下单和履约服务；这是既有独立应用升级，初代…",
+          "links": [
+            {
+              "label": "美团小美隐私政策",
+              "url": "https://page.meituan.net/html/1750736529465_1b76a3/index.html"
+            },
+            {
+              "label": "智东西（经新浪）",
+              "url": "https://t.cj.sina.com.cn/articles/view/5213469505/136bf3b41020016x03"
+            }
+          ],
+          "anchor": "美团重做小美-钱包授权上限500元"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-22.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>众院完成出口法案审议</strong>：以 <strong>331比0</strong> 通过，报道时仍待总统批准。</li><li>🔥 <strong>Claude双模型升级、API价格持平</strong>：Opus编程主测试由 <strong>47.3%</strong> 升至 <strong>57.6%</strong>，属厂商测试。</li><li>🔥 <strong>GPT-Ada以合作项目限量开放</strong>：公司展示的 <strong>64位</strong> 处理器核设计中，通过方案的平均估计吞吐量为参考核的 <strong>5.0倍</strong>，尚非量产芯片。</li><li>🔥 <strong>大华超节点交易获董事会审批</strong>：含税中标额约 <strong>36.94亿元</strong>、份额 <strong>12.28%</strong>，正式合同仍未签署。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"美众院331票通过ai出口法案\">🔥 美众院331票通过AI出口法案</h4>\n<p>Reuters在投票后报道，法案将送交Trump批准，新增的是两院完成审议程序，而非行政部门已经放宽芯片销售。12/21，美国众院以<strong>331比0</strong>通过《出口管制现代化法案》，接续参院此前通过的方案。法案拟强化国会对先进AI芯片出口的监督，要求企业核验芯片流向以防转运，并推动盟友限制关键制造设备向中国销售；内容来自<strong>AI OVERWATCH</strong>、<strong>Chip Security</strong>与<strong>MATCH</strong>等立法条款。众院书记官记录确认了票数及通过状态，Reuters则说明法案仍须总统批准。对GPU、境外云算力和设备企业，潜在影响同时覆盖许可、终端核查和供应链配套；这与此前BIS实体清单行政规则属于不同法律路径，不能把国会表决写成相关条款已全部生效或已恢复全部出口许可。 <span class=\"inline-source\">（来源：<a href=\"https://clerk.house.gov/Votes/2026382\" target=\"_blank\" rel=\"noreferrer\">美国众院书记官</a> / <a href=\"https://www.investing.com/news/stock-market-news/us-house-of-representatives-approves-chips-exportcontrol-legislation-5098987\" target=\"_blank\" rel=\"noreferrer\">Reuters（经Investing.com）</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"claude双模型升级-api价格持平\">🔥 Claude双模型升级，API价格持平</h4>\n<p>Sonnet 成为免费账户的默认模型，付费用户可同时使用两款新品，升级直接覆盖日常使用入口。Anthropic 12/21 推出 <strong>Opus 5.6</strong> 与 <strong>Sonnet 5.6</strong>，均已登陆自家平台及主要云渠道；每百万输入／输出 token 分别维持 <strong>$4／$20</strong>、<strong>$2／$10</strong>。公司公布的 FrontierCode 编程主测试中，Opus 在最高推理档得分由上一代的 <strong>47.3%</strong> 升至 <strong>57.6%</strong>，结果属于厂商测试，不能外推所有工作负载。此次也开放由提示词和草图生成可打印设计的能力，通过编写软件完成设计。能力提升伴随更保守的运行时防护，公司承认部分正常请求初期可能被拦截。符合资格的既有订阅用户另享假日优惠，可手动重置用量，重置权利与优惠整体各有截止时间，企业评估时仍需区分临时额度与长期服务能力。 <span class=\"inline-source\">（来源：<a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" target=\"_blank\" rel=\"noreferrer\">Anthropic</a> / <a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-launches-claude-5-6-193849483.html\" target=\"_blank\" rel=\"noreferrer\">路透（经 Yahoo）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"openai限量开放gpt-ada\">🔥 OpenAI限量开放GPT-Ada</h4>\n<p>合作按具体用途审批，部分伙伴直接调用模型，另一些由 OpenAI 研究员代做实验，前沿能力开始以项目合作形式向外释放。OpenAI 12/21 宣布 <strong>Voyager</strong>，首款模型为 <strong>GPT-Ada</strong>，面向少量企业和研究机构；未来可经 Codex、API 及伙伴平台使用，公告没有给出公众开放日期。公司用 <strong>64位</strong> RISC-V 处理器核设计展示进展：最高推理档中 <strong>90%</strong> 的方案同时满足功能、面积与性能约束，通过方案的平均估计吞吐量为参考核的 <strong>5.0倍</strong>。这些成绩来自仿真和工程验证，不代表芯片已流片量产。配套安全披露将其网络安全能力列为 <strong>Critical</strong>，其他高风险能力亦受防护约束。对企业而言，获得能力的前提是任务与访问资格审核，演示结果不能直接等同于自家项目的成本或交付收益。 <span class=\"inline-source\">（来源：<a href=\"https://openai.com/index/voyager/\" target=\"_blank\" rel=\"noreferrer\">OpenAI</a> / <a href=\"https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357\" target=\"_blank\" rel=\"noreferrer\">路透（经 Investing.com）</a>）</span></p>\n<p>利益披露：本报告由 OpenAI Codex 生成；本条依据 OpenAI 公告及路透等外部公开来源。</p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"pi-roam开放协作agent平台\">Pi Roam开放协作Agent平台</h4>\n<p>应用运行在用户控制的硬件上，跨网络访问和多人协作由开放平台承接，用户不必把整个 Agent 工作环境交给托管厂商。Earendil 12/21 将 <strong>Pi Roam</strong> 作为公开 alpha 推出，同日披露已完成 <strong>$2,500万</strong> 种子融资，由 USV、Accel 与 Balderton 领投。平台支持个人或多人构建、分享和运行 Agent 应用，代码完全开放；底层采用此前已发布的 <strong>Pi Durable</strong>，本次新增的是协作与远程使用的平台层，而非首次推出 Pi 执行框架。可选服务 <strong>Radius</strong> 提供远程访问配套，其中 Roaming 在公开 alpha 期间免费，存储和计算仍属后续规划。公告列举的大厂集成关系指向已有 Pi 生态，不能视作新平台的付费客户。对团队而言，新选择在于用自控机器承载共享应用，但产品仍在早期开发，免费期也没有永久延续的承诺。 <span class=\"inline-source\">（来源：<a href=\"https://earendil.com/posts/announcing-roam-and-seed/\" target=\"_blank\" rel=\"noreferrer\">Earendil</a> / <a href=\"https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/\" target=\"_blank\" rel=\"noreferrer\">TechCrunch</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"proton推出75种语言隐私翻译\">Proton推出75种语言隐私翻译</h4>\n<p>无需注册即可免费翻译，每次上限 <strong>2,000字符</strong>；免费注册和付费账户分别提高到 <strong>5,000</strong>、<strong>10,000字符</strong>，档位差别在单次容量，仍受防滥用限速约束。Proton 12/21 发布由 Lumo 驱动的网页版翻译服务，覆盖 <strong>75种语言</strong>，可处理文本、图片和文档，译文保留原始版式，也能调整正式程度或用听写输入。开发者同步获得兼容 Google Translate 与 DeepL 接口的 API，拥有 Lumo API 权限的计划可用现有额度支付，<strong>$5</strong> 对应 <strong>100万字符</strong>，网页免费不等于 API 免费。公司承诺不保留请求日志，也不把提交内容存储用于训练；内容经过加密传输后仍需由服务端处理，不能等同于全程本地推理。此服务为敏感合同和内部文档提供了新的供应商选项，隐私与质量承诺仍须按实际语言和材料验证，独立移动应用尚无确定发布日期。 <span class=\"inline-source\">（来源：<a href=\"https://proton.me/blog/proton-translate\" target=\"_blank\" rel=\"noreferrer\">Proton</a> / <a href=\"https://betanews.com/article/proton-launches-proton-translate/\" target=\"_blank\" rel=\"noreferrer\">BetaNews</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"amazon接入instinct商品推荐\">Amazon接入Instinct商品推荐</h4>\n<p>用户无需登录或绑定购物账户即可在短信对话中比较商品，购买时跳转回 Amazon，交易入口仍由电商平台控制。Amazon 12/21 向美国全部 <strong>Instinct</strong> 用户开放合作，通过 iMessage 和 RCS 展示 <strong>Alexa for Shopping</strong> 提供的推荐；助手结合用户的预算、偏好和既有对话帮助筛选，并可记住常用商店。双方利用 <strong>Shopping MCP</strong> 进行 Agent 间通信，用户能够继续细化搜索或替换商品，再进入 Amazon 应用或网站查看详情、价格并结账。这是受平台授权的推荐接入，不能据此推定第三方助手已获自主下单权限。与此前阻挡部分外部购物 Agent 的做法相比，<strong>Amazon</strong> 释放的是合作式发现入口，同时保留账户、支付和最终成交环节。商家获得了站外对话中的新曝光路径，公告未说明广告排序或分成，不能把推荐结果当作独立于平台的全网选品。 <span class=\"inline-source\">（来源：<a href=\"https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping\" target=\"_blank\" rel=\"noreferrer\">Amazon</a> / <a href=\"https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161\" target=\"_blank\" rel=\"noreferrer\">路透（经 CNA）</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"大华批准36-94亿元超节点交易\">🔥 大华批准36.94亿元超节点交易</h4>\n<p>中标份额为<strong>12.28%</strong>，交货期为<strong>30天</strong>，但华启智慧与招标人尚未签订正式合同。大华股份12/21盘后披露，子公司收到中国移动第二批AI超节点设备集采的中标通知书，含税金额约<strong>36.94亿元</strong>；同日董事会审议通过中标及关联交易议案。招标人为公司重要股东中国移动控制的企业，因此需要履行关联交易程序。此前公布的中标候选名单不是本次的新事件，本次增量是正式中标通知及董事会审批，不能重复计算成另一轮独立采购。对算力设备业务，客户和采购份额已比候选阶段更明确，但最终金额仍以实际合同为准；公司同时提示，含税中标额不等于当期可确认收入，收益还取决于履约执行，当前不能视为全部设备已经交付或款项到账。 <span class=\"inline-source\">（来源：<a href=\"https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF\" target=\"_blank\" rel=\"noreferrer\">大华股份／巨潮公告</a> / <a href=\"https://finance.eastmoney.com/a/202612213960571432.html\" target=\"_blank\" rel=\"noreferrer\">每日经济新闻（经东方财富）</a>）</span></p>\n<h3 id=\"6-创业融资与并购\">6. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"st完成picadvanced收购\">ST完成PICadvanced收购</h4>\n<p>交易金额未披露，新增的是设计、封装与电光验证能力，完成收购并不等于新增产能或取得客户订单。12/21，<strong>STMicroelectronics</strong>在证券文件中确认，已完成收购葡萄牙光子技术公司<strong>PICadvanced</strong>，把光子与电子集成电路设计、实验室、知识产权原型开发和封装开发纳入自身光引擎能力。相较此前宣布协议，本次增量是交易交割，双方既有合作进入内部组织整合阶段。公司称，这些能力将用于更快、更高效的<strong>AI</strong>互连；New-Tech Europe指出，光芯片制造之外，封装、电子控制和系统验证同样决定方案能否量产。对数据中心光连接供应链而言，设计到验证的衔接因此缩短，但公告未提供收入贡献、产品量产时间或客户项目，不能直接外推新增算力规模。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/932787/000094787126001112/ss7187411_6k.htm\" target=\"_blank\" rel=\"noreferrer\">ST / SEC 6-K</a> / <a href=\"https://www.new-techeurope.com/2026/12/21/stmicroelectronics-completes-picadvanced-acquisition-bringing-aveiro-optical-design-into-its-ai-interconnect-stack/\" target=\"_blank\" rel=\"noreferrer\">New-Tech Europe</a>）</span></p>\n<h3 id=\"7-中国-ai-产业\">7. 中国 AI 产业</h3>\n<h4 class=\"entry-heading\" id=\"美团重做小美-钱包授权上限500元\">美团重做小美，钱包授权上限500元</h4>\n<p>自动付款须先单独授权，免密支付默认关闭，<strong>500元</strong>限制的是单笔及总额授权，并非账户余额或所有消费的上限。12/21，美团发布按<strong>Personal Agent</strong>架构重构的新版小美，新增持续记忆、实时语音、计划调整与AI钱包，连接本地生活的筛选、下单和履约服务；这是既有独立应用升级，初代此前已邀测。同日发布、<strong>12/28</strong>生效的隐私政策要求用户设定商家或品类、频次、限额和有效期，调整授权还须再次同意，关闭代付后仍可手动结账。智东西的实际体验覆盖买菜、外卖和买药，也指出电话对话文字记录需要退出通话页才能查看。对生活服务Agent而言，新增的是在既有供给网络中持续执行的能力，操作边界仍受连接器、设备权限和支付规则约束；单次媒体体验不代表长期成功率。 <span class=\"inline-source\">（来源：<a href=\"https://page.meituan.net/html/1750736529465_1b76a3/index.html\" target=\"_blank\" rel=\"noreferrer\">美团小美隐私政策</a> / <a href=\"https://t.cj.sina.com.cn/articles/view/5213469505/136bf3b41020016x03\" target=\"_blank\" rel=\"noreferrer\">智东西（经新浪）</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/25 15:59（北京时间）— 符合条件的Claude付费用户须在此之前使用一次用量重置；资格与能否领取以<a href=\"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\" target=\"_blank\" rel=\"noreferrer\">官方条款</a>为准（原截止12/24 23:59 PT；详见 §2）。</li><li>12/28 — 小美新版隐私政策生效；重点核对AI钱包、连接器与任务执行的授权规则（详见 §7）。</li><li>2027/1/4 08:00（北京时间）— Claude假日双倍用量活动结束，恢复通常计费用量口径（原截止1/3 16:00 PT；<a href=\"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\" target=\"_blank\" rel=\"noreferrer\">官方条款</a>；详见 §2，跨周事项）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-22 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-21 00:00 至 2026-12-22 00:00</td></tr><tr><td>对应北京时间</td><td>12/21 8:00 至 12/22 8:00</td></tr><tr><td>归档比对</td><td>前两期12/21、12/20在正式入口及仓库均缺失，无法完成这两期的正式归档去重。另参考12/19正式稿及前两日研究底稿排除旧闻；研究底稿不视作已发布归档，不作📌回指。</td></tr><tr><td>跟踪与排序</td><td>前两期缺失，无法逐项核查其后续清单；参考12/19的已排定事项，没有12/21到期节点。本期9条、7板块，国会立法程序居首，其后为模型、Agent、产品、算力、并购与中国AI。</td></tr><tr><td>后续节点</td><td>仅列有明确截止或生效日期的事项，含跨周节点。大华30天交货期未给起算日，未自行推算到期日；Voyager公众开放、Proton独立移动应用均无确定日期。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>WhiteHouse声明</td><td>可读，有21日条目</td><td>21日FirstLady年度总结，是否新AI举措未核，不据年终总结当新增。</td></tr><tr><td>WhiteHouse行动</td><td>可读，有21日条目</td><td>21日AnthraciteCoal进口调整，尚无明确AI关联。</td></tr><tr><td>FederalRegister21目录</td><td>可读1825行</td><td>已实际打开，工具显示局部文本，未声称完整穷尽扫描全部标题。</td></tr><tr><td>FederalRegister公检</td><td>可读2052行</td><td>本次明确21日16:15ET特别栏及08:45ET一般栏更新；不是沿用周末不可读状态。</td></tr><tr><td>ECPressCorner</td><td>0可读行</td><td>未能直取有效列表，不作无新条目判断。</td></tr><tr><td>NHTSA</td><td>列表可读</td><td>可见最新仍15日节日酒驾/14死亡估计，无21可见列表新条目。</td></tr><tr><td>FTC</td><td>可读，有21条目</td><td>USAnesthesiaPartners拆分收购，无明确AI关联；17reverseacquihire旧。</td></tr><tr><td>SEC</td><td>可读，有21条目</td><td>BroadStreet/SRN6800万美元欺诈；尚无明确AI关联，不当AI新闻。</td></tr><tr><td>CAC</td><td>可读主页，单条日期不足</td><td>不得据主页标题无日期断言无21更新。</td></tr><tr><td>MIIT</td><td>可读，有21条目</td><td>最新政务活动及河南2026–2030通信网建设方案、云南制造业数智化会；19汽车制动调查、18机器人标准旧。</td></tr><tr><td>NVIDIA Newsroom</td><td>可读，无21可见列表新条目</td><td>最新14日模型投资分析、8日Perplexity部署。</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>直接打开失败。</td></tr><tr><td>Micron IR</td><td>93行动态壳</td><td>仅导航/筛选；实际新闻日期不足。</td></tr><tr><td>Accenture IR</td><td>未能直取</td><td>直接打开失败。</td></tr><tr><td>Jabil IR</td><td>73行动态壳</td><td>筛选及导航为主，实际日期不足。</td></tr><tr><td>AP Technology</td><td>未能直取</td><td>直接打开失败。</td></tr><tr><td>Reuters Technology</td><td>未能直取</td><td>直接打开失败。</td></tr><tr><td>Anthropic</td><td>有21日条目</td><td>收 §2；假日活动另核官方帮助中心。Opus5.6/Sonnet5.6、alignment reports、constitution；页头22不当文章日</td></tr><tr><td>OpenAI</td><td>有21日条目</td><td>收 §2；Voyager与GPT-Ada及安全卡合并为一条。Voyager、GPTAda及SystemCardaddendum、GPT6.2Cyber</td></tr><tr><td>DeepMind</td><td>日期不足</td><td>列表仅月份，Helium等旧；无法据其判断21完整更新</td></tr><tr><td>GoogleBlog</td><td>部分卡片缺日</td><td>正文可读但部分hero无日；不说无21新闻</td></tr><tr><td>MetaAI</td><td>列表陈旧，未覆盖窗口</td><td>最新July27；不说无新</td></tr><tr><td>xAI</td><td>跳转后列表陈旧</td><td>spacexsi.com/news最新Oct22，无法确认窗口</td></tr><tr><td>Microsoft</td><td>本次可见列表无21条目，覆盖有限</td><td>最新featuredDec8，MoreNews10月</td></tr><tr><td>ClaudeCode</td><td>有21日release</td><td>v2.1.354 released21Dec19:35；确切UTC可后续核API</td></tr><tr><td>Cursor</td><td>本次可读列表无21新条目</td><td>最新Dec7Multiplayer</td></tr><tr><td>GitHubBlog</td><td>有21日条目</td><td>Git2.98及员工CopilotSkills实践；发布/教程须分清</td></tr><tr><td>GitHubChangelog</td><td>有21日条目</td><td>Claude5.6接入、GPTAda私预览、issue/email等</td></tr><tr><td>ClaudeProduct</td><td>有21日条目</td><td>Duet模型/effort选项、5.6时间估计/新模型等</td></tr><tr><td>DeepSeek</td><td>可读列表无窗口内新条目</td><td>最新可见12/14 V4.1Flash，列表覆盖有限。</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>0可读行，不能判断无更新。</td></tr><tr><td>智谱</td><td>日期不足</td><td>跳转主页，旧财报与产品卡，无法确认21更新。</td></tr><tr><td>Moonshot</td><td>列表陈旧，未覆盖窗口</td><td>研究列表最新10/24 K3.1Pro，不断言整站无更新。</td></tr><tr><td>MiniMax</td><td>可读列表无窗口内新条目</td><td>最新可见12/16M4RL/MOPD，旧页不作新新闻。</td></tr><tr><td>字节Seed英文</td><td>未能直取有效列表</td><td>0可读行。</td></tr><tr><td>字节Seed中文</td><td>可读列表无窗口内新条目</td><td>最新12/14Seed3D3.0，覆盖有限。</td></tr><tr><td>TechCrunch日归档</td><td>未能直取</td><td>补读12月月度归档。</td></tr><tr><td>TechCrunch月归档</td><td>有窗口内新条目</td><td>逐个看21日标题，Claude5.6、OpenAI、PiRoam、ProtonTranslate等入候选。</td></tr><tr><td>The Verge AI</td><td>有窗口内新条目</td><td>21日标题逐个过，交C核Labs/产品。</td></tr><tr><td>VentureBeat AI</td><td>有窗口内新条目</td><td>4篇21日文章，交C择核。</td></tr><tr><td>ST投资者关系</td><td>未能直取</td><td>改取SEC原6-K，确认21日完成交易。</td></tr><tr><td>ST / SEC 6-K</td><td>原文可读</td><td>收 §6。web直开成功；urllib403。原始公告+New-TechEurope交叉。</td></tr><tr><td>美团新闻列表</td><td>未能直取</td><td>取小美官方政策及媒体原采编。</td></tr><tr><td>小美隐私政策</td><td>原文可读</td><td>收 §7。urllib200全文，发布21日，生效28日；500元为授权上限。</td></tr><tr><td>FF IR</td><td>有21日条目</td><td>CES1/4预告与教育机器人交付，低于本期入选权重；不以此补配额。</td></tr><tr><td>众院书记官</td><td>表决原件已核</td><td>收 §1；Roll382明确12/21 16:33 EST、331比0通过，未等同总统签署。</td></tr><tr><td>大华股份／巨潮</td><td>公告原件已核</td><td>收 §5；文件路径12/22，实际董事会21日，21日盘后已披露，由原文与媒体时间交叉核。</td></tr><tr><td>Earendil</td><td>12/21公告已核</td><td>收 §3；公开alpha与种子融资同条，Pi Durable旧发布不重计。</td></tr><tr><td>Proton</td><td>12/21公告已核</td><td>收 §4；官方75种语言口径，网页及API分开；不等同全程本地或端到端私密推理。</td></tr><tr><td>Amazon</td><td>12/21公告已核</td><td>收 §4；推荐接入与付款分开，结账仍在Amazon。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>检索</th><th>原始候选组</th><th>收录</th></tr></thead><tbody><tr><td>政策与监管</td><td>2轮，英文与中文共4次日期查询</td><td>5</td><td>1</td></tr><tr><td>司法与诉讼</td><td>2轮，英文与中文共4次日期查询</td><td>4</td><td>0</td></tr><tr><td>主要Labs与安全</td><td>2轮，英文与中文共4次日期查询</td><td>5</td><td>2</td></tr><tr><td>AI Agent与网络安全</td><td>2轮，英文与中文共4次日期查询</td><td>7</td><td>1</td></tr><tr><td>AI产品更新</td><td>2轮，英文与中文共4次日期查询</td><td>8</td><td>2</td></tr><tr><td>芯片与算力</td><td>2轮，英文与中文共4次日期查询</td><td>7</td><td>1</td></tr><tr><td>机器人与物理AI</td><td>2轮，英文与中文共4次日期查询</td><td>12</td><td>0</td></tr><tr><td>自动驾驶</td><td>2轮，英文与中文共4次日期查询</td><td>10</td><td>0</td></tr><tr><td>创业融资与并购</td><td>2轮，英文与中文共4次日期查询</td><td>13</td><td>1</td></tr></tbody></table></div>\n<ul><li>九域共36次实际检索；71组初始线索包含跨域重叠、旧闻及待核事件，不能理解为71条合格新闻。开始深核前已记录候选门槛；小美后续深核归入中国AI产业，不重复增加同一事件。逐次查询和命中保留在研究目录。</li><li>司法与诉讼、机器人与自动驾驶均已完成两轮以上检索，并复核强线索；没有通过本期日期、独立双源及选题门槛的入选新闻，具体剔除见下表，不以旧闻填补板块。</li><li>TechCrunch日归档未能直取，改读月归档；The Verge与VentureBeat的AI栏目已打开并检查12/21标题。Reuters Technology、AP Technology和EC Press Corner未能直取有效列表，补查可读的通讯社原文与独立报道，不把抓取失败写成无新闻。</li><li>ST原6-K可经网页工具读取，直接HTTP请求受403限制；小美政策与智东西全文由普通HTTP200取得。付费墙或不可抓取内容未用于补齐数字。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Thinker-RSI</td><td>arXiv报告12/11首发、12/15修订；21媒体还引20发布，缺21实质新增，不以报道日取代首披日。</td></tr><tr><td>EngineAI T800三周翻</td><td>12/19已披露，21聚合非新。</td></tr><tr><td>Ulupia Orbi CES预告</td><td>Robotics&amp;AutomationNews12/20原文已发表，21转载旧。</td></tr><tr><td>Agility Digit5</td><td>9月已发布；未核到21新承诺的独立双源。</td></tr><tr><td>DR02Pro深度图代码</td><td>目录/教程称新，缺原仓库21release及独立报道。</td></tr><tr><td>DH ADH5-13、NAVAIWA1、PrensiliaNH1era、BerkeleyLite</td><td>新增目录页面不能证明产品首次推出日期。</td></tr><tr><td>ASUS人形计划</td><td>21报道实引12/20声明，非21新增。</td></tr><tr><td>日本年产8万商用无人机目标</td><td>内阁12/18批准，20已报道，21综述不是首次。</td></tr><tr><td>Waymo宾州无人证书申请</td><td>WHYY12/18、PennWatch12/19首报，21聚合旧。</td></tr><tr><td>Waymo纽约/NYC Robotaxi工作组</td><td>12/18已报道，12/19正式日报已收工作组。</td></tr><tr><td>卡尔动力陕汽500台L4平台交付</td><td>官方微博明确12/15年会已交付，21转载将报道日误写成事件日，剔除。</td></tr><tr><td>AIVA ME7预订</td><td>12/19沟通会及12/16内饰稿已披露21预订计划；21实际预订新节点但未取得官方原件+独立双源的完整核验，不收。</td></tr><tr><td>Tesla AutoShift中国Beta</td><td>软件更新原changelog/首次时间及两源未核齐，不以聚合当事实。</td></tr><tr><td>Amazon费城无人机送货</td><td>1/4意见期有报道，未核到21首次公示与独立双源，不收。</td></tr><tr><td>Tesla加州申请/WeRide右舵/VayAustin</td><td>首报分别12/16、18、19，21股价/综述无新量。</td></tr><tr><td>DALPHA3500万美元A轮</td><td>21PR与20已宣布报道冲突，未核首次准确时刻；金额亦低于一般融资门槛。</td></tr><tr><td>PartexAI收购Altibbi</td><td>21聚合线索，缺独立第二原文，未通过。</td></tr><tr><td>Quantivly/upGradLymphLabs/fonioAI</td><td>小额轮或拟融资，战略意义/实际完成证据不足。</td></tr><tr><td>Serval Duke换股赞助</td><td>21Axios当地原文为体育赞助合同，未见足够行业级新增，未收。</td></tr><tr><td>Blackstone BXDC/AWS交易</td><td>21公告与18实际交割日期不同；可确认21披露，但为避免重复同域与过多财务分项本期择ST光子收购；不误称21交割或50亿美元现金收购价。</td></tr><tr><td>Databricks/Ramp/PaloAltoClutch/SKF/CharacterAI</td><td>首发/协议在此前窗口，不以21周汇总再计。</td></tr><tr><td>FFR CES预告与教育机器人交付</td><td>21披露可读双源，但发布计划与公司周报权重低，本期已有更高权重新增，不凑机器人板块。</td></tr><tr><td>Exascale／SUNON B300</td><td>21日公司PR与此前IR材料重叠，独立第二源不足；10月合同不写成21日新签，设备到场不写成全已投产。</td></tr><tr><td>湖北950DT集群</td><td>10/28上线、12/16采访；21版面不足以证明新增数据首次披露，未通过原刊及独立双源核验。</td></tr><tr><td>xAI撤Colorado诉讼</td><td>21日报道明确12/18自愿撤诉，旧事件。</td></tr><tr><td>Etzioni报告提交期限</td><td>18日法官令要求21日提交；未核到本窗实际提交与双源，不能把到期写成新裁决。</td></tr><tr><td>四州AI诉讼、Grok新诉</td><td>首发分别16／17日，21周综述非新增。</td></tr><tr><td>NVIDIA付款条款、Micron HBM售罄</td><td>首披分别15日FT、17日财报；21分析不重报。</td></tr><tr><td>国家数据局征意见</td><td>20日事件且未核准确UTC首小时，本期无21日新落地，不能挪日期或写成正式政策。</td></tr><tr><td>Claude与GPT-Ada发布包</td><td>宪法、安全卡、设计工具与各自模型合并，渠道接入不机械拆条。厂商成绩标明归属，不当作独立复现。</td></tr><tr><td>Proton语言数及隐私边界</td><td>媒体召回出现27与75冲突，采用官方75并由可读媒体交叉；数据在服务端处理，不声称端到端私密推理。</td></tr><tr><td>Instinct与小美支付边界</td><td>Instinct仅推荐并跳Amazon结账；小美500元为自动支付授权上限，两者不混同为无限自主付款。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。涉及OpenAI条目依据官方公告与路透等外部公开来源，并已就地披露。模型成绩、隐私承诺、产品能力及企业经营数据均按来源归属，不视为本报告独立测试。</li><li>前两期正式档案缺失使去重与到期事项追踪存在限制，已明确披露；网页巡检受可读范围、动态列表与抓取限制影响，陈旧或缺日期的页面不作完整无更新判断。</li><li>每条日期、数字及来源核验记录保留在本期研究目录；报告先核查、审稿与解析，再经正式入口交给现有同步和发布流程。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-19",
       "date": "2026-12-19",
