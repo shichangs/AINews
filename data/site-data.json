@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:14:41.179Z",
+  "generatedAt": "2026-12-24T01:09:24.066Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,177 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "label": "12月24日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月24日",
+      "summary": "- 🔥 智谱开放旗舰权重：GLM-5.4总参数 754B，定制许可对年营收超过 $10亿 的模型即服务经营者另设审查条件。\n- 🔥 面壁让全双工对话接入工具：MiniCPM-o 5.5以 350亿 总参数、约 30亿 激活参数开放API，权重开源仍待后续。\n- 🔥 Cybercab首次交付私人车主：售价 $29,990，还须支付 $299/月，使用范围仍受既有运营区域限制。\n- 🔥 Palo Alto拟收购Terra：CTech称价格约 $5.5亿，双方未确认金额；官方预计 2027财年第三季度 完成交割。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "自动驾驶",
+        "中国 AI"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "美参院议员警告4家AI企业不得报复",
+          "detail": "员工向国会提供安全风险信息、匿名披露及配合调查，成为这轮监督明确保护的渠道，信件没有设立新罚款或回复截止日。12/23，参议员Richard Blumenthal向4家企业的CEO分别发信，要求Meta、Google、OpenAI及SpaceXSI不得威慑或报复吹哨人，并警告阻…",
+          "links": [
+            {
+              "label": "美国参院调查小组委员会",
+              "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf"
+            },
+            {
+              "label": "路透（经Investing）",
+              "url": "https://www.investing.com/news/stock-market-news/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-5102720"
+            }
+          ],
+          "anchor": "美参院议员警告4家ai企业不得报复"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "Altman列出联邦AI机构五项原则",
+          "detail": "按这项提议，监管范围将限于少数最前沿开发商及可能造成灾难性危害的系统，普通AI应用不自动纳入。12/23，Sam Altman在X公布5项机构设计原则：对最强模型设共同能力上限，越过上限前须提交安全论证，并允许监管机构检查开发过程，同时保障评估者的客观性与问责。他重申，未来可限…",
+          "links": [
+            {
+              "label": "Sam Altman公开原帖",
+              "url": "https://x.com/sama/status/2135841878721589325"
+            },
+            {
+              "label": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+            }
+          ],
+          "anchor": "altman列出联邦ai机构五项原则"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "📌 GPT-Ada展示可独立编辑的动画场景",
+          "detail": "艺术家可以单独修改灯光、角色、环境或镜头，并保留其余场景细节，交付物因此更接近可继续制作的工程资产。OpenAI 12/23 发布 Animating worlds 研究预览，展示人类创作者结合 GPT-Ada、代码和专业三维工具构建动画的流程；这是在既有 Voyager 项目…",
+          "links": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/animating-worlds/"
+            },
+            {
+              "label": "Okay News",
+              "url": "https://www.okaynews.com/openai-gpt-ada-editable-3d-animation-voyager-research-preview/"
+            }
+          ],
+          "anchor": "gpt-ada展示可独立编辑的动画场景"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "高热",
+          "title": "🔥 面壁发布MiniCPM-o 5.5",
+          "detail": "持续对话时调用工具已进入模型原生能力，但端侧演示尚未包含完整工具调用。面壁智能与OpenBMB于12/23发布MiniCPM-o 5.5，官方仓库确认API已开放；模型采用MoE架构，总参数 350亿、每次激活约 30亿，在上一代边看、边听、边说的基础上加入实时推理和行动，持续…",
+          "links": [
+            {
+              "label": "OpenBMB发布记录",
+              "url": "https://github.com/OpenBMB/MiniCPM-o#news"
+            },
+            {
+              "label": "36氪",
+              "url": "https://eu.36kr.com/zh/p/4124616297320454"
+            }
+          ],
+          "anchor": "面壁发布minicpm-o-5-5"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "Laser Blue开放API及本地部署",
+          "detail": "开发者可通过 OpenAI兼容API 调用，企业也能申请本地部署；本次增量是服务实际开放，不只是前一日的模型预告。Fortytwo 12/23 推出 Laser Blue，以 DeepSeek V4.1 Flash 1214 为底座做后训练，让多份模型实例并行提出和评估候选推理…",
+          "links": [
+            {
+              "label": "Fortytwo",
+              "url": "https://laser.fortytwo.network/"
+            },
+            {
+              "label": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+            }
+          ],
+          "anchor": "laser-blue开放api及本地部署"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Tesla首次向私人交付Cybercab",
+          "detail": "个人车主仍只能在获准的Robotaxi运营区域使用车辆，购买不意味着获得全国通行或载客营收资格。12/23，奥斯汀车主Matt Holm记录了首辆私人Cybercab从工厂驶抵住处的过程，Tesla官方Robotaxi账号回应确认，Musk也转发交付消息。车辆售价 $29,99…",
+          "links": [
+            {
+              "label": "Tesla／Musk交付确认",
+              "url": "https://x.com/elonmusk/status/2135784277367533998"
+            },
+            {
+              "label": "Not a Tesla App",
+              "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery"
+            }
+          ],
+          "anchor": "tesla首次向私人交付cybercab"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 Palo Alto拟收购Terra",
+          "detail": "交易预计在Palo Alto Networks的 2027财年第三季度 完成，财务对价仍未获双方确认。公司12/23宣布拟收购 Terra Security，CTech援引其获悉的信息称价格约 $5.5亿；这是媒体估值口径，不能与已经签约披露的成交金额画等号。Terra通过AI…",
+          "links": [
+            {
+              "label": "Palo Alto Networks公告",
+              "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
+            },
+            {
+              "label": "CTech",
+              "url": "https://www.calcalistech.com/ctechnews/article/ptjs6sf6o"
+            }
+          ],
+          "anchor": "palo-alto拟收购terra"
+        },
+        {
+          "tag": "中国 AI",
+          "impact": "高热",
+          "title": "🔥 智谱开放GLM-5.4权重",
+          "detail": "自托管与微调已具备权重入口，但大型模型服务商仍受定制许可约束。12/23，智谱在Hugging Face与ModelScope开放GLM-5.4权重，前者显示总参数 754B；该模型11/23已发布、12/2已有API，本次增量是可下载部署，不能再次计为新模型首发。官方模型卡列…",
+          "links": [
+            {
+              "label": "智谱官方模型卡",
+              "url": "https://huggingface.co/zai-org/GLM-5.4"
+            },
+            {
+              "label": "IT之家",
+              "url": "https://www.ithome.com/1/046/592.htm"
+            }
+          ],
+          "anchor": "智谱开放glm-5-4权重"
+        },
+        {
+          "tag": "中国 AI",
+          "impact": "关注",
+          "title": "商汤开放4B决策模型权重与代码",
+          "detail": "模型直接返回候选概率、图像坐标或视频时间段，无需先生成一段解释再提取答案。12/23，商汤SenseNova Decision的代码与权重发布提交落地，官方Hugging Face模型卡标注当日发布；这款 4B 模型以Qwen3.5视觉语言骨干为基础，支持文本、图像和视频，最长…",
+          "links": [
+            {
+              "label": "商汤官方模型卡",
+              "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+            },
+            {
+              "label": "IT之家",
+              "url": "https://m.ithome.com/html/1046560.htm"
+            }
+          ],
+          "anchor": "商汤开放4b决策模型权重与代码"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-24.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>智谱开放旗舰权重</strong>：GLM-5.4总参数 <strong>754B</strong>，定制许可对年营收超过 <strong>$10亿</strong> 的模型即服务经营者另设审查条件。</li><li>🔥 <strong>面壁让全双工对话接入工具</strong>：MiniCPM-o 5.5以 <strong>350亿</strong> 总参数、约 <strong>30亿</strong> 激活参数开放API，权重开源仍待后续。</li><li>🔥 <strong>Cybercab首次交付私人车主</strong>：售价 <strong>$29,990</strong>，还须支付 <strong>$299/月</strong>，使用范围仍受既有运营区域限制。</li><li>🔥 <strong>Palo Alto拟收购Terra</strong>：CTech称价格约 <strong>$5.5亿</strong>，双方未确认金额；官方预计 <strong>2027财年第三季度</strong> 完成交割。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"美参院议员警告4家ai企业不得报复\">美参院议员警告4家AI企业不得报复</h4>\n<p>员工向国会提供安全风险信息、匿名披露及配合调查，成为这轮监督明确保护的渠道，信件没有设立新罚款或回复截止日。12/23，参议员<strong>Richard Blumenthal</strong>向<strong>4家</strong>企业的CEO分别发信，要求Meta、Google、OpenAI及SpaceXSI不得威慑或报复吹哨人，并警告阻碍国会调查会被严肃对待。信件援引现有联邦与州保护法律，称参院常设调查小组委员会欢迎保密及匿名提交，关注AI发展、敏感技术流向及公众安全。对<strong>OpenAI</strong>，议员引用了安全团队成员被解雇及保密条款争议；这些是信件援引的既有指控，其中员工与公司的说法存在分歧，并非本日法院认定。路透报道，他预计将在下一届国会主持该小组；企业面对的是新增调查沟通信号，尚非已经启动的处罚程序。 <span class=\"inline-source\">（来源：<a href=\"https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf\" target=\"_blank\" rel=\"noreferrer\">美国参院调查小组委员会</a> / <a href=\"https://www.investing.com/news/stock-market-news/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-5102720\" target=\"_blank\" rel=\"noreferrer\">路透（经Investing）</a>）</span></p>\n<p>本报告由OpenAI Codex生成；涉及OpenAI的内容依据所附公开原件及外部媒体，不代表对其自报主张的独立验证。</p>\n<h4 class=\"entry-heading\" id=\"altman列出联邦ai机构五项原则\">Altman列出联邦AI机构五项原则</h4>\n<p>按这项提议，监管范围将限于少数最前沿开发商及可能造成灾难性危害的系统，普通AI应用不自动纳入。12/23，<strong>Sam Altman</strong>在X公布<strong>5项</strong>机构设计原则：对最强模型设共同能力上限，越过上限前须提交安全论证，并允许监管机构检查开发过程，同时保障评估者的客观性与问责。他重申，未来可限制AI相对人类的智能水平，随人类能力提高再调整；这是其政策建议，尚非政府批准的监管规则。<strong>OpenAI</strong>此前已经倡议设联邦AI机构，这篇五原则帖具体列出权限、适用边界与联邦优先路径；在联邦框架形成前，仍会与加州等州合作。他同时称公司已主动放慢能力提升以侧重安全，但未给出可独立比较的减速指标。拟议机构还将推动国际安全标准，具体授权仍须经过美国制度程序。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/sama/status/2135841878721589325\" target=\"_blank\" rel=\"noreferrer\">Sam Altman公开原帖</a> / <a href=\"https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/\" target=\"_blank\" rel=\"noreferrer\">SiliconANGLE</a>）</span></p>\n<p>本报告由OpenAI Codex生成；涉及OpenAI的内容依据所附公开原件及外部媒体，不代表对其自报主张的独立验证。</p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"gpt-ada展示可独立编辑的动画场景\">📌 GPT-Ada展示可独立编辑的动画场景</h4>\n<p>艺术家可以单独修改灯光、角色、环境或镜头，并保留其余场景细节，交付物因此更接近可继续制作的工程资产。OpenAI 12/23 发布 <strong>Animating worlds</strong> 研究预览，展示人类创作者结合 <strong>GPT-Ada</strong>、代码和专业三维工具构建动画的流程；这是在既有 Voyager 项目上公开更多制作细节，并非新模型或面向公众的视频生成服务（详见 12-22 归档 §2）。案例用同一恐龙场景反复改变天气、外形和机位，并公开围巾布料、纹样与镜头控制的示例代码，说明创作者既可通过对话调整，也能手动接管修改。公司称同一三维世界还能复用到游戏，工作仍通过 <strong>OpenAI Voyager</strong> 与精选企业和研究机构合作。预览没有公布生产成本、端到端工时或独立质量评测，不能据示范片推定影视项目已能无人交付，也没有新的公众开放日期。 <span class=\"inline-source\">（来源：<a href=\"https://openai.com/index/animating-worlds/\" target=\"_blank\" rel=\"noreferrer\">OpenAI</a> / <a href=\"https://www.okaynews.com/openai-gpt-ada-editable-3d-animation-voyager-research-preview/\" target=\"_blank\" rel=\"noreferrer\">Okay News</a>）</span></p>\n<p>利益披露：本报告由 OpenAI Codex 生成；本条依据 OpenAI 公告及外部报道。</p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"面壁发布minicpm-o-5-5\">🔥 面壁发布MiniCPM-o 5.5</h4>\n<p>持续对话时调用工具已进入模型原生能力，但端侧演示尚未包含完整工具调用。面壁智能与OpenBMB于12/23发布MiniCPM-o 5.5，官方仓库确认API已开放；模型采用MoE架构，总参数 <strong>350亿</strong>、每次激活约 <strong>30亿</strong>，在上一代边看、边听、边说的基础上加入实时推理和行动，持续结合视听输入与用户目标更新上下文。公司用 <strong>OmniAgent-Flow</strong> 调度语音、思考和工具执行，复杂任务可交后台云端模型处理。36氪现场报道指出，借助LES 2.0，团队已在搭载M4的iPad上演示本地实时交互；这不等于手机端完整Agent已量产交付。开源权重仍属后续计划，官网的能力评测和延迟优化均为团队自报，尚不能据此推定所有设备可复现同等体验。 <span class=\"inline-source\">（来源：<a href=\"https://github.com/OpenBMB/MiniCPM-o#news\" target=\"_blank\" rel=\"noreferrer\">OpenBMB发布记录</a> / <a href=\"https://eu.36kr.com/zh/p/4124616297320454\" target=\"_blank\" rel=\"noreferrer\">36氪</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"laser-blue开放api及本地部署\">Laser Blue开放API及本地部署</h4>\n<p>开发者可通过 <strong>OpenAI兼容API</strong> 调用，企业也能申请本地部署；本次增量是服务实际开放，不只是前一日的模型预告。Fortytwo 12/23 推出 <strong>Laser Blue</strong>，以 <strong>DeepSeek V4.1 Flash 1214</strong> 为底座做后训练，让多份模型实例并行提出和评估候选推理，再合成为输出。公司称，在超过 <strong>100项</strong> 端到端软件开发任务中，按成功完成任务计入输入与输出 token，最大效率提升达 <strong>10倍</strong>；这是最佳改进而非所有任务的平均降幅。官方页面同时区分标准运行与高预算 Goal mode，较强基准表现依赖额外迭代，不能把不同模式的得分与成本混为一谈。对需要长程编码和研究工具的团队，新增的是开放权重底座上的商业推理选择，实际总成本仍包括额外模型计算、服务费与部署支出，厂商测试不能代替同条件独立复现。 <span class=\"inline-source\">（来源：<a href=\"https://laser.fortytwo.network/\" target=\"_blank\" rel=\"noreferrer\">Fortytwo</a> / <a href=\"https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/\" target=\"_blank\" rel=\"noreferrer\">SiliconANGLE</a>）</span></p>\n<h3 id=\"5-自动驾驶\">5. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"tesla首次向私人交付cybercab\">🔥 Tesla首次向私人交付Cybercab</h4>\n<p>个人车主仍只能在获准的Robotaxi运营区域使用车辆，购买不意味着获得全国通行或载客营收资格。12/23，奥斯汀车主Matt Holm记录了首辆私人Cybercab从工厂驶抵住处的过程，Tesla官方Robotaxi账号回应确认，Musk也转发交付消息。车辆售价 <strong>$29,990</strong>，另须订阅 <strong>$299/月</strong> 的自动驾驶服务，首月包含在售价内；目前仍为邀请购买，交付范围限于已有服务的城市。Holm还演示了屏幕摇杆式低速挪车，Not a Tesla App报道其上限为 <strong>2英里/小时</strong>，屏幕明确提示不可用于公共道路。新进展是从自营车队走向外部车主，车辆无方向盘和踏板不代表车主能在任意道路接管或自由驾驶；私人所有权、运行区域和实际运营能力仍是不同边界。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/elonmusk/status/2135784277367533998\" target=\"_blank\" rel=\"noreferrer\">Tesla／Musk交付确认</a> / <a href=\"https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery\" target=\"_blank\" rel=\"noreferrer\">Not a Tesla App</a>）</span></p>\n<h3 id=\"6-创业融资与并购\">6. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"palo-alto拟收购terra\">🔥 Palo Alto拟收购Terra</h4>\n<p>交易预计在Palo Alto Networks的 <strong>2027财年第三季度</strong> 完成，财务对价仍未获双方确认。公司12/23宣布拟收购 <strong>Terra Security</strong>，CTech援引其获悉的信息称价格约 <strong>$5.5亿</strong>；这是媒体估值口径，不能与已经签约披露的成交金额画等号。Terra通过AI智能体持续测试企业的Web、API、云、身份和内部网络，验证漏洞是否可被利用，并支持临时虚拟补丁与修复复测。买方称交割后将原生整合至 <strong>Cortex</strong>，也保留独立部署及由Unit 42托管的选择；生产环境护栏、停止开关和人工监督属于公司披露的产品设计。对采购方，新变化在于渗透测试、检测与修复拟接入同一平台，实际收益仍取决于整合及客户验证。交割尚须满足惯常条件，不能把收购意向写成已完成交易。 <span class=\"inline-source\">（来源：<a href=\"https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders\" target=\"_blank\" rel=\"noreferrer\">Palo Alto Networks公告</a> / <a href=\"https://www.calcalistech.com/ctechnews/article/ptjs6sf6o\" target=\"_blank\" rel=\"noreferrer\">CTech</a>）</span></p>\n<h3 id=\"7-中国-ai-产业\">7. 中国 AI 产业</h3>\n<h4 class=\"entry-heading\" id=\"智谱开放glm-5-4权重\">🔥 智谱开放GLM-5.4权重</h4>\n<p>自托管与微调已具备权重入口，但大型模型服务商仍受定制许可约束。12/23，智谱在Hugging Face与ModelScope开放GLM-5.4权重，前者显示总参数 <strong>754B</strong>；该模型11/23已发布、12/2已有API，本次增量是可下载部署，不能再次计为新模型首发。官方模型卡列出SGLang、vLLM等部署路径，核心采用 <strong>Loop Transformer</strong>，通过循环计算复用部分层权重。新许可允许使用、修改、分发和商业部署，但若被许可方或关联方经营模型即服务，且任意连续12个月合计营收超过 <strong>$10亿</strong>，商业使用前须通过Z.ai安全审查。终端功能内嵌及单纯转发服务在定义上另有区分。对企业，开放权重增加部署和定制选项；硬件成本、框架适配与许可条件仍需各自核验，官方对智能水平的比较不视为独立评测。 <span class=\"inline-source\">（来源：<a href=\"https://huggingface.co/zai-org/GLM-5.4\" target=\"_blank\" rel=\"noreferrer\">智谱官方模型卡</a> / <a href=\"https://www.ithome.com/1/046/592.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"商汤开放4b决策模型权重与代码\">商汤开放4B决策模型权重与代码</h4>\n<p>模型直接返回候选概率、图像坐标或视频时间段，无需先生成一段解释再提取答案。12/23，商汤SenseNova Decision的代码与权重发布提交落地，官方Hugging Face模型卡标注当日发布；这款 <strong>4B</strong> 模型以Qwen3.5视觉语言骨干为基础，支持文本、图像和视频，最长上下文 <strong>256K</strong>，采用 <strong>Apache-2.0</strong> 许可。开发者可用其做分类、工具路由和目标定位，输出为结构化结果；概率置信度仍须结合业务样本验证，不能直接当成可靠性保证。IT之家称量化版本已同步开放，但官方页面把8位GGUF消费显卡版本列为12/24的计划，本期只确认已公开的BF16权重和推理代码，不把后续版本写成到货。因此，已可复用的是模型与推理流程；消费显卡上的量化部署仍须等待对应文件实际交付，不能用计划中的显存需求替代可运行结果。 <span class=\"inline-source\">（来源：<a href=\"https://huggingface.co/sensenova/SenseNova-Decision-4B\" target=\"_blank\" rel=\"noreferrer\">商汤官方模型卡</a> / <a href=\"https://m.ithome.com/html/1046560.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/24 — 商汤官方模型卡预告8位GGUF消费显卡版本；核查是否提供实际可下载文件，不能用媒体所称“已开放”代替交付（详见 §7）。</li><li>12/25前（声明未注明时区）— Friend承诺最迟圣诞节开放新版硬件购买；这是前刊承诺的延续跟踪，不是本窗口新发布（详见 12-23 归档 §3）。</li><li>12/25 15:59（北京时间）— Claude前刊所列符合资格的节日用量重置截止；以官方适用套餐与账户显示为准（详见 12-22 归档 §2）。</li><li>2027财年第三季度 — Palo Alto Networks预计完成Terra收购，仍须满足惯常条件；此处保留财年口径，不写成自然年第三季度（详见 §6）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-24 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-23 00:00 至 2026-12-24 00:00</td></tr><tr><td>对应北京时间</td><td>12/23 8:00 至 12/24 8:00</td></tr><tr><td>归档比对</td><td>已完整读取12/23与12/22正式归档，共20条事件；两期均不缺失。GPT-Ada动画制作的新细节标跟进，回指12-22归档§2；旧模型发布、前刊采购或运营数字不重收。</td></tr><tr><td>前刊到期事项</td><td>12/25 Friend购机承诺及Claude重置、12/28小美政策、12/28至1/3 Friend推算发货周、1/4 Claude优惠结束、1/5 Waymo演讲及SAP交割均未在本UTC窗口到期；没有以未到期代替核查结果。</td></tr><tr><td>跟踪与排序</td><td>本期9条、7板块；监督信函与监管主张在前，其后按新制作工艺、Agent、可调用产品、私人交付、收购及中国模型开放排序。Altman是企业提出的制度方案，未当成政府立法；没有元首级新政入选。</td></tr><tr><td>日期与增量</td><td>Animating worlds官方RSS首披为12/23 00:00Z，恰在窗口起点；GLM仅收23日权重开放；SenseNova仅收23日可核代码与模型文件发布；MiniCPM-o 5.5区分已开放API及后续权重计划。</td></tr><tr><td>后续节点</td><td>仅列明确日期或交割窗口；保留财年、资格限制和未给时区。旧刊仍待到期的承诺只放观察清单，不充作本日新闻。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>White House声明</td><td>可读列表无窗口内AI新条目</td><td>可读，23日FirstLady年度消息；未见23AI政策标题，不据此断言未签法案。</td></tr><tr><td>White House行政行动</td><td>可读列表无窗口内AI新条目</td><td>可读，最新SNAP完整性行政令；未见AI法案签署，不等于不存在。</td></tr><tr><td>Federal Register当日目录</td><td>未能直取有效列表</td><td>未能直取目录。</td></tr><tr><td>Federal Register公开检阅</td><td>列表已直取</td><td>可读23日目录，特别更新11:15AMET、普通08:45AMET；2315行工具仅部分可见，不声称全部无AI。</td></tr><tr><td>欧盟委员会Press Corner</td><td>日期不足或列表未覆盖窗口</td><td>返回0行，日期不足。</td></tr><tr><td>NHTSA</td><td>无窗口内可见新条目</td><td>可读最新15日酒驾/14日交通死亡，无23窗口新闻可见。</td></tr><tr><td>FTC</td><td>无窗口内可见新条目</td><td>可读最新22日MiMedx/Roblox/四儿童App，无23新条目可见。</td></tr><tr><td>SEC</td><td>无窗口内可见新条目</td><td>可读最新21日BroadStreet/SRN，无23新条目可见。</td></tr><tr><td>中国网信办</td><td>未能直取有效列表</td><td>本次未能直取。</td></tr><tr><td>工信部</td><td>有窗口内条目；未收录</td><td>可读23日老干部指示、稀土行政处罚裁量基准通知、天津会议/上海通信培训，稀土AI关联待核，不当新出口禁令。</td></tr><tr><td>NVIDIA Newsroom</td><td>无窗口内可见新条目</td><td>可读最新14日AI模型博客，未见23新条目。</td></tr><tr><td>NVIDIA投资者关系</td><td>未能直取有效列表</td><td>IR未能直取。</td></tr><tr><td>Micron投资者关系</td><td>日期不足或列表未覆盖窗口</td><td>93行动态筛选导航壳，日期不足。</td></tr><tr><td>Accenture投资者关系</td><td>未能直取有效列表</td><td>IR未能直取。</td></tr><tr><td>Jabil投资者关系</td><td>日期不足或列表未覆盖窗口</td><td>73行动态导航壳，日期不足。</td></tr><tr><td>AP科技栏目</td><td>未能直取有效列表</td><td>Technology目录未能直取。</td></tr><tr><td>路透科技栏目</td><td>未能直取有效列表</td><td>Technology目录未能直取。</td></tr><tr><td>Intel新闻室</td><td>未能直取有效列表</td><td>新闻列表未能直取。</td></tr><tr><td>Anthropic</td><td>可读；可见最新文章21日，无23文章</td><td>页头24是系统当前日，5.6/宪法/alignment均21旧；未据有限可见列表断言全站没有新研究</td></tr><tr><td>OpenAI</td><td>可读；有23日条目</td><td>Animating worlds Research23；22金融/safety/Canada旧；21Voyager旧；新动画工艺收§2。</td></tr><tr><td>DeepMind</td><td>可读；仅月份，日期不足</td><td>Helium/security oversight等December；没有实际日级日期，不能报无23更新</td></tr><tr><td>GoogleBlog</td><td>可读；部分缺日期</td><td>What'snew最新可见22日trafficlights及securityoversight；hero日期不足，不能据此判全部23更新</td></tr><tr><td>MetaAI</td><td>可读但陈旧，窗口未覆盖</td><td>最新可见July27，不能当无23新闻</td></tr><tr><td>xAI</td><td>可读跳转后陈旧</td><td>spacexsi.com/news最新可见Oct22及Sept，无法确认23窗口</td></tr><tr><td>Microsoft</td><td>可读但可见列表陈旧</td><td>FeaturedDec8、MoreNews10月，覆盖不足不说全站无23</td></tr><tr><td>ClaudeCode</td><td>可读；有23release</td><td>v2.1.357 23Dec03:05；确切UTC需元数据，泛bugfix是否重要待核</td></tr><tr><td>Cursor</td><td>可读；最新可见12/7</td><td>MultiplayerAgents旧，有限列表不涵盖23</td></tr><tr><td>GitHubBlog</td><td>可读；可见最新22文章</td><td>Analyticsagent可学习实践22；Git2.98/员工skills21，不据Popular旧文当新</td></tr><tr><td>GitHubChangelog</td><td>可读；有23条目</td><td>Secret scanning CrowdStrike/GoDaddy detectors；AI关联及重要性未核</td></tr><tr><td>ClaudeProduct</td><td>可读；最新可见22条目</td><td>Projects互发消息22；21Duet/5.6特性旧</td></tr><tr><td>DeepSeek</td><td>无窗口内可见新条目</td><td>可读更新列表最新12/14 V4.1 Flash1214；不把旧模型再发。</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>返回0可读行，不能判无新条目。</td></tr><tr><td>智谱</td><td>日期不足或列表未覆盖窗口</td><td>官网产品卡缺日级日期、新闻列表较旧；补核官方HF23日权重提交，收中国AI板块。</td></tr><tr><td>Moonshot</td><td>无窗口内可见新条目</td><td>可读最新12/22 K3.2Flash，已收12-23归档§9，本期不重复。</td></tr><tr><td>MiniMax</td><td>无窗口内可见新条目</td><td>可读最新12/22 EDA合作，已收12-23归档§5；旧文不重收。</td></tr><tr><td>字节Seed英文</td><td>未能直取有效列表</td><td>返回0可读行。</td></tr><tr><td>字节Seed中文</td><td>无窗口内可见新条目</td><td>可读最新12/14 Seed3D3.0，有限列表无23条目。</td></tr><tr><td>TechCrunch日归档</td><td>未能直取有效列表</td><td>日页失败，改读当月列表，逐一筛23及邻近日标题。</td></tr><tr><td>TechCrunch月归档</td><td>有窗口内新条目</td><td>已扫当前可见标题；Tesla私交、Terra并购有23新进展；其余二次报旧或证据不足不收。</td></tr><tr><td>The Verge AI</td><td>有窗口内新条目</td><td>完整可读列表已扫23日标题；Friend与Claude登录为22首次披露，未重收；评论与体验不当硬新闻。</td></tr><tr><td>VentureBeat AI</td><td>日期不足或列表未覆盖窗口</td><td>栏目可读最新仍为12/21，不能断言全站23无新闻。</td></tr><tr><td>OpenBMB发布记录</td><td>有窗口内新条目</td><td>23日API发布明确；MiniCPM-o5.5权重开放仍待后续，收AI Agent。</td></tr><tr><td>商汤HF及代码仓库</td><td>有窗口内新条目</td><td>23日09:54Z初始模型文件/代码发布已核；GitHub新闻栏22日的冲突保留披露，只写本次可核提交。</td></tr><tr><td>智谱HF与许可</td><td>有窗口内新条目</td><td>23日11:21Z初始提交、15:32Z更新许可；收中国AI，区分11月模型及12/2API。</td></tr><tr><td>Tesla及车主X原帖</td><td>有窗口内新条目</td><td>CEO明确FirstCybercabdeliverytoexternalcustomer；原帖公开嵌入核实23日，另与买家及Robotaxi回应交叉。</td></tr><tr><td>Palo Alto Networks</td><td>有窗口内新条目</td><td>23日拟收购Terra；官方无金额，财年第三季度交割是预期。</td></tr><tr><td>美国参院调查小组委员会</td><td>23日原信及官网时间已核</td><td>收§1；四封原件共8页，官网首披14:00Z；反报复警告不是新罚则或传票。</td></tr><tr><td>Sam Altman公开原帖</td><td>23日20:56Z原文已读</td><td>收§1；新增五项设计原则，创建机构及相对人类智能上限均非首次提出。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>已搜</th><th>候选处理与入选情况</th></tr></thead><tbody><tr><td>政策与监管</td><td>两轮；英文、中文各2次日期查询</td><td>监督函及企业五原则入选2条；未核到总统23日新签署增量，不推定法案进度。</td></tr><tr><td>司法与诉讼</td><td>两轮；英文、中文各2次日期查询</td><td>Apple反诉动议原件18日、Grammarly和解22日已收；无可核窗内新裁决入选。</td></tr><tr><td>主要Labs与安全</td><td>两轮；英文、中文各2次日期查询</td><td>Ada新动画工艺入选；中国权重开放按来源另设§7；METR等报道与原文日期逐项分开。</td></tr><tr><td>AI Agent与网络安全</td><td>两轮；英文、中文各2次日期查询</td><td>MiniCPM-o 5.5新API入选；Terra按并购计1次；Cloudflare23日转报的数据原披22日。</td></tr><tr><td>AI产品更新</td><td>两轮；英文、中文各2次日期查询</td><td>Laser Blue实际开放入选；Claude保存登录、Devin移动端首次披露早于窗口。</td></tr><tr><td>芯片与算力</td><td>两轮；英文、中文各2次日期查询</td><td>SpaceX采购预测、韩厂七年长协未满足本刊独立交叉与一手／通讯社门槛；未收。</td></tr><tr><td>机器人与物理AI</td><td>两轮；英文、中文各2次日期查询</td><td>KNR全身公开有23日报导，但缺可读一手或通讯社；其他多为22日及更早，没有合格条目入选。</td></tr><tr><td>自动驾驶</td><td>两轮；英文、中文各2次日期查询</td><td>Tesla私人首次交付入选；Uber／WeRide伦敦、推荐活动及应用拆解不能用23日转载入窗。</td></tr><tr><td>创业融资与并购</td><td>两轮；英文、中文各2次日期查询</td><td>Terra收购意向入选；旧融资、总结稿及低于金额门槛且战略增量不足的线索不收。</td></tr></tbody></table></div>\n<ul><li>九域36次初始日期查询，初始池86组原始线索（含旧文、转载重叠和待核项），跨过广扫门槛后再深核。A组39条文章线索、C组22组、主编组三域25组；合计不是86条独立新事件，也不是86条合格新闻。MiniCPM等后续新增线索未倒填进初始池。</li><li>多查询合并返回无法准确拆分每个单query的命中数，草稿保存实际查询和每组返回；本表不伪造单次计数。未出现的司法、算力、机器人均完成至少两轮，缺的是本窗新增量或证据门槛，不声称世界上没有发生新闻。</li><li>TechCrunch日页失败，补读月归档当前可见的23日及邻近日标题；The Verge AI可读列表已逐条扫23日标题。VentureBeat可读最新21日，不据此判全站无新闻。Reuters、AP科技及欧委会Press Corner未能直取有效窗口列表，补核可访问的具体文章。</li><li>普通HTTP已读取官方模型卡、许可、公开仓库元数据、36氪、IT之家、Not a Tesla App、CTech及相关独立报道全文。部分站点网页工具失败而普通请求成功，保留原始访问结果；X原帖通过官方公开嵌入核日期与文字，Altman全文另经已登录浏览器实际读取。</li><li>没有用不可读付费墙内容补齐数字；转载同一独家、PRNewswire镜像和汇编不算额外独立来源。API已开放是公开文档状态，本次没有调用付费API或独立运行模型测试。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Altman设联邦机构及相对人类上限</td><td>概念分别在12/15及11/30已公开；只收23日五项原则与适用边界、检查和问责的新组织化阐释，不写首次提议。</td></tr><tr><td>Claude保存登录／Devin移动客户端</td><td>官方首次披露22日或更早，中文23日报道不构成本窗口增量；Devin23日优惠另有新帖，但次要交叉来源较弱、硬新闻数量已足，未入正文。</td></tr><tr><td>METR、Anthropic研究工作流与Cloudflare响应需求</td><td>23日媒体时间不等于原报告或数据首次披露；22日已公开的内容不移窗。</td></tr><tr><td>SpaceX采购预测及三星／SK长协</td><td>匿名独家或转载链不足；不能把单链预测写成已采购，也不能用18日Micron文件拼成三厂23日共同新披露。</td></tr><tr><td>KNR、Figure、Physical Intelligence</td><td>KNR缺本刊要求的一手／通讯社交叉；Figure22日已收，Physical Intelligence16日融资属旧闻；均不为补机器人板块而放宽。</td></tr><tr><td>SenseNova日期与量化版本</td><td>GitHub新闻栏标22日、HF新闻标23日；两处可核初始发布提交均23日09:54Z，只收这项明确增量。媒体称8位已开放，官方标24日计划，保留一手限制。</td></tr><tr><td>GLM-5.4与MiniCPM开源状态</td><td>GLM已发布模型不重记首发；补核23日定制许可，避免笼统称无限制开源。MiniCPM API与未开放权重分开；自报评测不作独立验证。</td></tr><tr><td>Terra交易价格及交割</td><td>采用CTech约$5.5亿并注明双方未确认；Globes约$5亿为不同媒体口径，官方未给金额，不能自行裁定确定成交价。财年第三季度保留原口径。</td></tr><tr><td>Tesla首交与运行能力</td><td>仅收外部车主交付，不把邀请小范围交付解释为全国通行、普遍上市或已加入商业载客网络；低速屏幕挪车不当公路人工接管。</td></tr><tr><td>前刊政策、产品、运营数字</td><td>中方22日回应、Kimi Flash、Figure和Waymo新规模等均已在12/23归档，无本窗可核新增量则不重复。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。涉及OpenAI的政策主张、研究预览与第三方批评均按所附公开原件和外部报道归属，不代表独立验证或公司立场。</li><li>模型参数、基准、效率、设备演示、产品护栏及交割计划按公司或明确媒体来源披露；本刊未独立复现实验、实车安全或采购合同。监督函中的旧指控不是当日法院认定。</li><li>可读列表只是本次实际看到的覆盖；日期不足、陈旧列表与抓取失败均单列，不能等同“无更新”。来源冲突优先保留一手边界和可核时间，不补写缺失事实。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-23",
       "date": "2026-12-23",
