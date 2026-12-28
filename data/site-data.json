@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:11:18.059Z",
+  "generatedAt": "2026-12-28T01:12:29.623Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,161 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "label": "12月28日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月28日",
+      "summary": "- 🔥 特朗普不签出口法案但允许继续推进：改变此前将签立场，路透提示 10天 处理期及国会可接收否决等条件；尚不能认定限制已经生效。\n- 🔥 算力链盈利增速分化：前11个月电子业利润同比增 1.0倍，计算机整机增 2.8倍；统计包含非AI业务。\n- 🔥 比亚迪城市领航开始分批推送：面向超过 300万 用户，按 3批 展开，官方承诺终身免费。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 📌 特朗普改口不签出口法案，仍允推进",
+          "detail": "总统处理方式再次改变，法案继续推进的表态仍不等于签署完成或所有出口限制已经适用。Trump12/27在Truth Social宣布不会签署《2026年出口管制现代化法案》，但允许其继续推进，改变24日表示将签署的立场（详见 12-25 归档 §1）。他声称法案损害对华关系、农业…",
+          "links": [
+            {
+              "label": "Trump公开声明",
+              "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859"
+            },
+            {
+              "label": "路透（经StreetInsider）",
+              "url": "https://new.streetinsider.com/Reuters/Trump%2Bwon%27t%2Bsign%2BChina%2BAI%2Bchip%2Bbill%2Bbut%2Bwill%2Blet%2Bit%2Bbecome%2Blaw/27514938.html"
+            }
+          ],
+          "anchor": "特朗普改口不签出口法案-仍允推进"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "Google为Gemini加入密码用途限制",
+          "detail": "模型防护已开始部署，书面政策的修改仍是后续安排，两者不能视为同日全部完成。Google DeepMind 12/27公告，正向Gemini Carbon和Neon推出限制，阻止用户借模型削弱广泛使用的密码保护；公司称此前已与防御人员和美国政府沟通，并将更明确地写入生成式AI禁止…",
+          "links": [
+            {
+              "label": "Google DeepMind公告",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "label": "Investing.com（经Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html"
+            }
+          ],
+          "anchor": "google为gemini加入密码用途限制"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "风险",
+          "title": "Claude云会话恢复，部分文件仍有风险",
+          "detail": "服务恢复并不代表工作文件完整，最终公告把需要检查的时间范围向前扩大。12/27，Anthropic在13:14 UTC关闭Claude Code网页端与Claude Cowork的会话无响应事故；首次调查公告发布于11:21，随后称问题涉及未具名的上游云服务商。最终提示用户检查…",
+          "links": [
+            {
+              "label": "Anthropic事故公告",
+              "url": "https://status.claude.com/incidents/vvbkfxvwkx5m"
+            },
+            {
+              "label": "Mike Gingerich",
+              "url": "https://www.mikegingerich.com/blog/claude-code-outage-users-urged-to-check-files-for-damage/"
+            }
+          ],
+          "anchor": "claude云会话恢复-部分文件仍有风险"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "📌 Codex称Plus重置完成，再承诺一次",
+          "detail": "负责人首次明确承认Plus环节卡住后已完成，但没有给出逐账户实际到账时间。12/27 01:21 UTC，OpenAI的Codex负责人Tibo Sottiaux发帖确认这一进度，并承诺太平洋时间当日16:00前再做一次节日重置，换算为北京时间12/28 08:00。独立报道s…",
+          "links": [
+            {
+              "label": "Tibo公开确认",
+              "url": "https://x.com/thsottiaux/status/2136995950824673692"
+            },
+            {
+              "label": "sysnote",
+              "url": "https://sysnote.net/news/openai-s-tibo-announces-a-third-holiday-codex-usage-limit-reset-by-4pm-pst-on-de"
+            }
+          ],
+          "anchor": "codex称plus重置完成-再承诺一次"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 电子业利润增1倍，算力链分化",
+          "detail": "整机、电子材料和光通信的盈利增速明显不同，AI需求增长并非均匀落到所有硬件环节。国家统计局12/27发布前11个月工业企业利润数据及解读，称算力芯片、智能终端、自动化制造与基础材料需求持续释放，带动电子行业利润同比增长1.0倍，拉动全部规模以上工业利润增长10.0个百分点。细分…",
+          "links": [
+            {
+              "label": "国家统计局",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
+            },
+            {
+              "label": "路透（经Gulf Times）",
+              "url": "https://www.gulf-times.com/article/740986/business/china-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak"
+            }
+          ],
+          "anchor": "电子业利润增1倍-算力链分化"
+        },
+        {
+          "tag": "机器人",
+          "impact": "更新",
+          "title": "智元预告12/29发布NORA",
+          "detail": "预告没有公开售价、硬件参数或商业化安排，现阶段能确认的是新品亮相日程。智元12/27宣布将推出NORA，把它定位为超拟人高阶智能机器人，并使用“全球首个具身偶像”的厂商说法；这一定位尚不是经独立验证的行业纪录。科创板日报记者李佳怡同日报道这一预告，IT之家另行报道并展示预告海报…",
+          "links": [
+            {
+              "label": "科创板日报记者获悉（经澎湃）",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34798767"
+            },
+            {
+              "label": "IT之家",
+              "url": "https://www.ithome.com/1/048/237.htm"
+            }
+          ],
+          "anchor": "智元预告12-29发布nora"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "高热",
+          "title": "🔥 比亚迪向300万用户推送城市领航",
+          "detail": "升级按车型分批展开，海鸥等后续批次仍要等待，功能免费也不等于获得无人驾驶许可。比亚迪12/27发布天神之眼C城市领航视觉版，宣布面向超过300万存量用户开启OTA，并承诺该功能终身免费。新方案采用无图端到端路线，用纯视觉硬件处理城市道路导航；首批涉及钛7、汉、宋Pro、海豚和海…",
+          "links": [
+            {
+              "label": "比亚迪公开发布声明",
+              "url": "https://weibo.com/2729215972/RxV4q4n0u"
+            },
+            {
+              "label": "财联社记者徐昊",
+              "url": "https://m.cls.cn/detail/2573784"
+            }
+          ],
+          "anchor": "比亚迪向300万用户推送城市领航"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "比亚迪拟投地平线3.9亿港元",
+          "detail": "首笔资金仍是拟认购安排，后续权证资金还取决于是否行权，不能把潜在总额视作已到账。地平线12/27披露，与比亚迪于12/25签约，后者拟以3.9亿港元认购新股，每股3.439港元；若所获认股权证全部行使，累计投资约7.8亿港元。双方另订五年合作框架，将既有智能驾驶合作延伸至座舱、…",
+          "links": [
+            {
+              "label": "港交所（地平线框架公告）",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf"
+            },
+            {
+              "label": "财联社",
+              "url": "https://m.cls.cn/detail/2573784"
+            }
+          ],
+          "anchor": "比亚迪拟投地平线3-9亿港元"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-28.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>特朗普不签出口法案但允许继续推进</strong>：改变此前将签立场，路透提示 <strong>10天</strong> 处理期及国会可接收否决等条件；尚不能认定限制已经生效。</li><li>🔥 <strong>算力链盈利增速分化</strong>：前11个月电子业利润同比增 <strong>1.0倍</strong>，计算机整机增 <strong>2.8倍</strong>；统计包含非AI业务。</li><li>🔥 <strong>比亚迪城市领航开始分批推送</strong>：面向超过 <strong>300万</strong> 用户，按 <strong>3批</strong> 展开，官方承诺终身免费。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"特朗普改口不签出口法案-仍允推进\">🔥 📌 特朗普改口不签出口法案，仍允推进</h4>\n<p>总统处理方式再次改变，法案继续推进的表态仍不等于签署完成或所有出口限制已经适用。Trump12/27在<strong>Truth Social</strong>宣布不会签署《2026年出口管制现代化法案》，但允许其继续推进，改变24日表示将签署的立场（详见 12-25 归档 §1）。他声称法案损害对华关系、农业采购及美国技术影响力，这些是总统判断，并非中方已经取消订单的确认。路透独立报道指出，国会通过的法案在总统既未签署也未否决、且国会仍能接收否决的条件下，可于<strong>10天</strong>处理期后成法，星期日不计入。<strong>S.6088</strong>涉及先进AI芯片位置核验、国会对出口许可的监督及盟友设备管制；本次新增的是总统公开选择不签但继续推进，未宣布撤回文本、否决或豁免现有订单。对算力买方和设备供应商，实际约束仍须按最终法律状态与实施规则分别判断，不能据一句政治表态认定许可已获批或供应已恢复。 <span class=\"inline-source\">（来源：<a href=\"https://truthsocial.com/@realDonaldTrump/posts/117860386332225859\" target=\"_blank\" rel=\"noreferrer\">Trump公开声明</a> / <a href=\"https://new.streetinsider.com/Reuters/Trump%2Bwon%27t%2Bsign%2BChina%2BAI%2Bchip%2Bbill%2Bbut%2Bwill%2Blet%2Bit%2Bbecome%2Blaw/27514938.html\" target=\"_blank\" rel=\"noreferrer\">路透（经StreetInsider）</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"google为gemini加入密码用途限制\">Google为Gemini加入密码用途限制</h4>\n<p>模型防护已开始部署，书面政策的修改仍是后续安排，两者不能视为同日全部完成。<strong>Google DeepMind</strong> 12/27公告，正向<strong>Gemini Carbon</strong>和<strong>Neon</strong>推出限制，阻止用户借模型削弱广泛使用的密码保护；公司称此前已与防御人员和美国政府沟通，并将更明确地写入生成式AI禁止用途政策。公告同时保留安全审查、采用现成密码库加固软件及迁移到后量子密码等防御用途，也称教育和其他科学工作应继续得到支持。这使企业安全团队面对的边界从一般网络滥用扩展到特定模型请求，但并非停止全部安全开发服务。Google承认防护偶尔可能误拒正常请求，正在持续调整；它只预计受影响请求范围较小，没有提供比例、部署完成日或各产品覆盖清单。 <span class=\"inline-source\">（来源：<a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\" target=\"_blank\" rel=\"noreferrer\">Google DeepMind公告</a> / <a href=\"https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html\" target=\"_blank\" rel=\"noreferrer\">Investing.com（经Yahoo Finance）</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"claude云会话恢复-部分文件仍有风险\">Claude云会话恢复，部分文件仍有风险</h4>\n<p>服务恢复并不代表工作文件完整，最终公告把需要检查的时间范围向前扩大。12/27，<strong>Anthropic</strong>在<strong>13:14 UTC</strong>关闭<strong>Claude Code网页端</strong>与<strong>Claude Cowork</strong>的会话无响应事故；首次调查公告发布于11:21，随后称问题涉及未具名的上游云服务商。最终提示用户检查当日<strong>10:40–11:30 UTC</strong>使用过的会话、聊天和项目线程，较早说明中的起点更早，部分文件可能缺失或损坏。官方称受影响活跃会话占比较小，但没有披露人数、文件数量或恢复成功率；在问题会话中后来写入的文件也可能受影响。它建议发现异常后在新会话继续，同时不要删除或归档旧会话。本次公告没有列出所有API或本地命令行使用受影响，不能据此扩大为整个Claude平台的数据丢失。 <span class=\"inline-source\">（来源：<a href=\"https://status.claude.com/incidents/vvbkfxvwkx5m\" target=\"_blank\" rel=\"noreferrer\">Anthropic事故公告</a> / <a href=\"https://www.mikegingerich.com/blog/claude-code-outage-users-urged-to-check-files-for-damage/\" target=\"_blank\" rel=\"noreferrer\">Mike Gingerich</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"codex称plus重置完成-再承诺一次\">📌 Codex称Plus重置完成，再承诺一次</h4>\n<p>负责人首次明确承认Plus环节卡住后已完成，但没有给出逐账户实际到账时间。12/27 <strong>01:21 UTC</strong>，OpenAI的<strong>Codex</strong>负责人<strong>Tibo Sottiaux</strong>发帖确认这一进度，并承诺太平洋时间当日16:00前再做一次节日重置，换算为<strong>北京时间12/28 08:00</strong>。独立报道sysnote核对了前后帖文：此前负责人只称首次大致推送，并为第二次给出截止承诺；本次新增是Plus延迟处理结果及下一次明确时点（详见 12-26 归档 §3）。负责人没有列出其他套餐、地区或短时与周用量池的处理办法，仍须以各自Usage页面为准。公开确认晚于前刊承诺截止，但发帖时点不等于每个账户实际重置时点，不能据此计算所有用户新增了多少可用量。下一轮也只是承诺，覆盖范围尚未列明，不能推成永久提额、降价或新增可储存重置卡。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/thsottiaux/status/2136995950824673692\" target=\"_blank\" rel=\"noreferrer\">Tibo公开确认</a> / <a href=\"https://sysnote.net/news/openai-s-tibo-announces-a-third-holiday-codex-usage-limit-reset-by-4pm-pst-on-de\" target=\"_blank\" rel=\"noreferrer\">sysnote</a>）</span></p>\n<p>本报告由OpenAI Codex生成；本条依据负责人公开声明及外部报道，未登录用户账户核实额度到账。</p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"电子业利润增1倍-算力链分化\">🔥 电子业利润增1倍，算力链分化</h4>\n<p>整机、电子材料和光通信的盈利增速明显不同，AI需求增长并非均匀落到所有硬件环节。国家统计局12/27发布前11个月工业企业利润数据及解读，称算力芯片、智能终端、自动化制造与基础材料需求持续释放，带动电子行业利润同比增长<strong>1.0倍</strong>，拉动全部规模以上工业利润增长<strong>10.0个百分点</strong>。细分看，计算机整机制造利润增长<strong>2.8倍</strong>，电子专用材料增长<strong>1.9倍</strong>；统计局另明确将光纤、光缆制造利润分别增长<strong>6.6倍和1.7倍</strong>归因于算力带动的行业景气。路透当日报道同样指出，AI相关电子产业的高增长与部分传统行业需求疲弱并存。这组数据说明算力需求已经在不同制造环节形成利润贡献，但统计范围包含非AI业务，未单列AI收入或利润金额；行业利润增速也不等同于产品出货增速、企业订单增幅或单个供应商的业绩承诺。 <span class=\"inline-source\">（来源：<a href=\"https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html\" target=\"_blank\" rel=\"noreferrer\">国家统计局</a> / <a href=\"https://www.gulf-times.com/article/740986/business/china-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak\" target=\"_blank\" rel=\"noreferrer\">路透（经Gulf Times）</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"智元预告12-29发布nora\">智元预告12/29发布NORA</h4>\n<p>预告没有公开售价、硬件参数或商业化安排，现阶段能确认的是新品亮相日程。智元12/27宣布将推出<strong>NORA</strong>，把它定位为超拟人高阶智能机器人，并使用“全球首个具身偶像”的厂商说法；这一定位尚不是经独立验证的行业纪录。科创板日报记者李佳怡同日报道这一预告，IT之家另行报道并展示预告海报。与工业搬运机型不同，公开材料着重强调拟人外观、动作及交互，但没有给出自主执行、遥操作占比或持续运行可靠性的测试结果。智元此前已让<strong>灵犀X2</strong>等产品参与文娱表演，本次是新产品预告，不能把既有机型的语言数量、表情或群控能力移植到NORA，也不能将舞台展示等同于可销售、可交付的服务。对文娱场景采购者，产品形态和服务边界仍缺少可比较的规格。公司计划在<strong>12/29 14:30</strong>举行新品发布会。 <span class=\"inline-source\">（来源：<a href=\"https://www.thepaper.cn/newsDetail_forward_34798767\" target=\"_blank\" rel=\"noreferrer\">科创板日报记者获悉（经澎湃）</a> / <a href=\"https://www.ithome.com/1/048/237.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家</a>）</span></p>\n<h3 id=\"7-自动驾驶\">7. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"比亚迪向300万用户推送城市领航\">🔥 比亚迪向300万用户推送城市领航</h4>\n<p>升级按车型分批展开，海鸥等后续批次仍要等待，功能免费也不等于获得无人驾驶许可。比亚迪12/27发布<strong>天神之眼C</strong>城市领航视觉版，宣布面向超过<strong>300万</strong>存量用户开启OTA，并承诺该功能终身免费。新方案采用无图端到端路线，用纯视觉硬件处理城市道路导航；首批涉及钛7、汉、宋Pro、海豚和海狮06，第二批计划在<strong>2027年1月底</strong>启动，第三批安排在2月底。相比此前的功能预告，本次新增的是正式发布及分批推送安排，尚不能据此认定所有车型或车主已经升级完成。公司同时公布<strong>MoE-B6</strong>基座模型，但本报告未实测接管率、雨夜表现或实际事故风险。对车主，新增的是现有硬件的软件功能覆盖；对供应链，更多车型进入持续更新阶段，发布会展示及免费承诺仍不能替代真实路况下的效果验证与驾驶员责任。 <span class=\"inline-source\">（来源：<a href=\"https://weibo.com/2729215972/RxV4q4n0u\" target=\"_blank\" rel=\"noreferrer\">比亚迪公开发布声明</a> / <a href=\"https://m.cls.cn/detail/2573784\" target=\"_blank\" rel=\"noreferrer\">财联社记者徐昊</a>）</span></p>\n<h3 id=\"8-创业融资与并购\">8. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"比亚迪拟投地平线3-9亿港元\">比亚迪拟投地平线3.9亿港元</h4>\n<p>首笔资金仍是拟认购安排，后续权证资金还取决于是否行权，不能把潜在总额视作已到账。地平线12/27披露，与<strong>比亚迪</strong>于12/25签约，后者拟以<strong>3.9亿港元</strong>认购新股，每股<strong>3.439港元</strong>；若所获认股权证全部行使，累计投资约<strong>7.8亿港元</strong>。双方另订<strong>五年</strong>合作框架，将既有智能驾驶合作延伸至座舱、车规级半导体及具身智能，并探索长期产能保障、合规供应链与海外配套协同。此次战略投资把整车客户与端侧计算供应商的资本关系进一步绑定；对比亚迪而言，合作也为自研之外的芯片供应与海外合规提供协同路径。不过，框架除期限、保密等条款外不具法律约束力，公告时尚未签订框架项下具体商业交易的约束协议，不能把合作意向计作芯片订单或具身产品交付。 <span class=\"inline-source\">（来源：<a href=\"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf\" target=\"_blank\" rel=\"noreferrer\">港交所（地平线框架公告）</a> / <a href=\"https://m.cls.cn/detail/2573784\" target=\"_blank\" rel=\"noreferrer\">财联社</a>）</span></p>\n<p>地平线公司公告及拟议认购口径；战略框架并非已落实的商业订单。</p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>12/29 14:30（北京时间）— 智元计划举行NORA新品发布会；目前仅为预告，尚无已公开的售价、硬件规格或商业化安排（详见 §6）。</li><li>2027年1月 — GMO计划逐步交付Ability Hand；受理订单与实物交付分开，尚未公布准确首批日期（详见 12-26 归档 §5，跨周事项）。</li><li>2027年1月底 — 比亚迪计划启动第二批天神之眼C城市领航OTA，覆盖海鸥等车型；按车机实际收到的更新核查（详见 §7，跨周事项）。</li><li>2027年2月底 — 比亚迪计划启动第三批OTA，涉及腾势D9、N7等更多车型；发布会排期不等于所有账户同日完成（详见 §7，跨周事项）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-28 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-27 00:00 至 2026-12-28 00:00，含左端、不含右端</td></tr><tr><td>对应北京时间</td><td>12/27 8:00 至 12/28 8:00</td></tr><tr><td>归档比对</td><td>已读12/26正式归档九条及本周值得盯。12/27在正式入口及仓库镜像均缺失，不能完成该期已刊去重；其research草稿不是正式归档。另只读补查12/25§1，确认Trump24日将签意向确已刊发。没有把26日未发布的候选移到本窗口。</td></tr><tr><td>到期事项核查</td><td>12/26前刊所列第二次Codex重置截止为12/27 08:00北京时间。负责人在本窗口01:21UTC公开确认Plus卡住后完成，收§4；不能以发帖时间认定每个账户到账时刻。其下一轮承诺恰在本窗口右端12/28 08:00北京时间，截至本次原件核查未取得可靠新完成声明，追踪页标签与正文冲突未当结果。</td></tr><tr><td>数量与排序</td><td>本期八条、八板块。先列总统级政策表态，再列Labs防护、Agent运行可靠性、产品、算力产业统计、机器人、辅助驾驶及战略投资。司法经两轮以上检索未核到符合本窗首次披露与双源门槛的新裁判或程序。</td></tr><tr><td>事件阶段</td><td>出口法案不签不等于否决或已生效；Google护栏开始部署、书面政策仍拟更新；云服务恢复不代表文件完整；OTA分批不代表全部完成；NORA仅预告；股权拟认购及非约束框架不等于到账、订单或产品交付。</td></tr><tr><td>后续节点</td><td>仅列明确日程，部分跨周。没有自行推算成法日、交割日、模型防护部署完成日或事故文件恢复期限。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>White House声明</td><td>可读列表；未见窗口条目</td><td>272行，最新12/25圣诞词；24H.R11270不能当S6088签署。列表未更新不证明绝对无动作。；另外TruthSocial27日新总统表态已直取并由Reuters窗内报道交叉，未在此列表出现不妨碍按原帖核实。</td></tr><tr><td>White House行政行动</td><td>可读列表；未见窗口条目</td><td>272行，最新12/24外包备忘录；未见27窗口条目。</td></tr><tr><td>FederalRegister27目录</td><td>未能直取</td><td>日期页InternalError，不写无新。</td></tr><tr><td>FederalRegister公检</td><td>公检假期不可用</td><td>135行，明确午夜ET后列表不可用，28日08:45ET恢复；不等于无文件。</td></tr><tr><td>ECPressCorner</td><td>日期不足</td><td>0可读行，不能确认窗口列表。</td></tr><tr><td>NHTSA</td><td>可读列表；未见窗口条目</td><td>113行，最新12/15反酒驾及14事故统计，无27可见。</td></tr><tr><td>FTC</td><td>可读列表；未见窗口条目</td><td>190行最新12/22，无27可见。</td></tr><tr><td>SEC</td><td>可读列表；未见窗口条目</td><td>103行最新12/21BroadStreet欺诈案，无27可见。</td></tr><tr><td>CAC</td><td>日期不足</td><td>495行，多数标题未带日期；数据赋能服务业/算力网/AI科学研究仅线索，未打开单篇。</td></tr><tr><td>MIIT</td><td>有窗口日期候选</td><td>369行，12/27全国工业和信息化人才工作会议；12/26工业会议旧候选。深核人才会27日13:56公布26日会议，通用人才安排无专门AI硬增量，不入稿。</td></tr><tr><td>NVIDIA Newsroom</td><td>可读列表；未见窗口条目</td><td>206行最新12/14，无27可见。</td></tr><tr><td>NVIDIA IR</td><td>未能直取</td><td>本次IR InternalError。</td></tr><tr><td>Micron IR</td><td>日期不足</td><td>91行动态导航壳，无有效当日新闻。</td></tr><tr><td>Accenture IR</td><td>未能直取</td><td>本次InternalError。</td></tr><tr><td>Jabil IR</td><td>日期不足</td><td>73行动态导航壳。</td></tr><tr><td>APTechnology</td><td>未能直取</td><td>本次InternalError。</td></tr><tr><td>ReutersTechnology</td><td>未能直取</td><td>本次InternalError。</td></tr><tr><td>SKhynix Newsroom</td><td>原件UTC日期已核，属前窗</td><td>183行，HBM4E页面标12/27；前一研究已核原PR26日23:31UTC，不能因27韩国署期挪窗。此处不把前期研究当已刊。</td></tr><tr><td>国家统计局数据解读（定向补核）</td><td>本次实际直开并点击27日窗口内新原件</td><td>解读列表27条目；原解读页面27日09:30CST，AI芯片/材料/光纤光缆利润数据收§5。</td></tr><tr><td>Anthropic</td><td>可读列表未见窗口条目</td><td>最新新闻条目21；页首December28为页面当前日期，非发布。</td></tr><tr><td>OpenAI</td><td>可读列表未见窗口条目</td><td>最新23日Animatingworlds/Sonnet研究。</td></tr><tr><td>DeepMind</td><td>有窗口内新条目（列表仅标月份，原文已核）</td><td>本次目录有Dedicated safeguards标题但仅标December2026；对应官方原文datePublished=12/27 14:50:31Z，收主要Labs/安全。只报道政策，不研究密码分析。</td></tr><tr><td>GoogleBlog</td><td>部分日期不足</td><td>主页顶条安全监督标题无日，不能据部分22/23可见项确认27完整覆盖。</td></tr><tr><td>MetaAI</td><td>列表陈旧</td><td>当次可见最新7/27，不能确认12/27。</td></tr><tr><td>xAI</td><td>列表陈旧</td><td>本次跳SpaceXSI，最新10/22伙伴网络，不能确认12/27。</td></tr><tr><td>Microsoft</td><td>列表陈旧</td><td>featured最新12/8，more仍10月，不能确认12/27。</td></tr><tr><td>ClaudeCode</td><td>可读列表未见窗口条目</td><td>最新v2.1.358，24日03:55。</td></tr><tr><td>Cursor</td><td>可读列表未见窗口条目</td><td>最新12/7Multiplayer。</td></tr><tr><td>GitHubBlog</td><td>可读列表未见窗口条目</td><td>最新22日analyticsagents；附录GHChangelog另核。</td></tr><tr><td>GitHubChangelog</td><td>可读列表未见窗口条目</td><td>最新26日SecretScanning Anthropic/Baseten，不能按27媒体解读再收。</td></tr><tr><td>ClaudeProduct</td><td>可读列表未见窗口条目</td><td>最新22日Projects消息。</td></tr><tr><td>ClaudeStatus</td><td>有窗口内事故</td><td>27日ClaudeCodeWeb/Cowork会话无响应，11:21调查、13:14已解决；文件可能损坏/缺失。仅候选待独立交叉。</td></tr><tr><td>OpenAIStatus</td><td>当前正常历史不足</td><td>fullyoperational首页没有27完整事故历史，不能当整日无事故。</td></tr><tr><td>DeepSeek更新日志</td><td>可读列表未见窗口条目</td><td>最新12/25图片搜索，已刊12/26§3。</td></tr><tr><td>Qwen</td><td>日期不足</td><td>0可读行，不能认定无新发布。</td></tr><tr><td>智谱</td><td>未能直取</td><td>本次web错误，不沿用前日可读结果。</td></tr><tr><td>Moonshot</td><td>可读列表未见窗口条目</td><td>跳首页，研究列表最新10/24，仅针对本次可见列表。</td></tr><tr><td>MiniMax Blog</td><td>可读列表未见窗口条目</td><td>最新12/22 EDA合作；不深入旧研究。</td></tr><tr><td>MiniMax News</td><td>日期不足</td><td>导航壳，无新闻日期。</td></tr><tr><td>字节Seed</td><td>日期不足</td><td>0可读行。</td></tr><tr><td>TechCrunch27日归档</td><td>未能直取</td><td>补月归档可见27日/26日标题；26日尾页也失败。</td></tr><tr><td>TechCrunch月归档</td><td>已读窗口可见标题</td><td>出口法案表态、Google模型防护、Vodafone安全事件、亚太年度网络安全稿和创业年度名单；不把盘点当首披。</td></tr><tr><td>The Verge AI</td><td>列表陈旧</td><td>前排仍12/25黄仁勋评论、旧Rabbit OS3等，不能据此断言27全站无新闻。</td></tr><tr><td>VentureBeat AI</td><td>列表陈旧</td><td>可读最新21日，不能确认27完整覆盖。</td></tr><tr><td>Trump原帖</td><td>窗口内新声明原文已读</td><td>收§1；白宫列表未列不等于没有社交声明，原帖不伪造小时。</td></tr><tr><td>国家统计局解读</td><td>27日09:30北京时间原文已读</td><td>收§5；按累计期1—11月的官方同比利润口径。</td></tr><tr><td>比亚迪公开声明</td><td>官方微博公开widget已读；原帖直开为登录壳</td><td>收§7；widget明示27日20:56、杨冬生、300万及MoE-B6。财联社与CnEVPost原文独立交叉；未声称原帖直开读到全文。</td></tr><tr><td>比亚迪新闻中心</td><td>导航与列表日期不足</td><td>补以官方微博声明及当日具名记者原稿，不据官网列表断言无更新。</td></tr><tr><td>智元新闻中心</td><td>本次列表最新25日，无27日可见原件</td><td>NORA收§6，一手依据来自科创板日报具名记者取得的公司说法，不伪称已读智元官网NORA公告。</td></tr><tr><td>科创板日报NORA原采编稿（经澎湃）</td><td>27日具名记者稿全文已读</td><td>收§6；李佳怡记者获悉并标据智元表示，IT之家远洋另有独立稿。澎湃仅为载体，不另计第三源。</td></tr><tr><td>地平线港交所披露</td><td>当次列表及两份原PDF已读</td><td>收§8；框架27日18:08、股权18:13香港时间首次公开，25日为签约日。</td></tr><tr><td>vLLM正式发布页</td><td>原始API时间已核，属前窗</td><td>实际published_at12/25 10:21:27UTC，27日归档不改变首发日；剔除。</td></tr><tr><td>DeepSeek Harness候选版</td><td>原始API时间已核，属前窗</td><td>实际published_at12/26 16:14:27UTC，即北京时间27日00:14；不混作UTC27日。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>已搜</th><th>本期处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>两轮，2英文＋2中文日期查询</td><td>收Trump27日新表态；工信部人才会无AI专项硬增量，不凑通用人才新闻。</td></tr><tr><td>司法与诉讼</td><td>两轮，2英文＋2中文日期查询</td><td>广州诽谤案27转载明确26日央视首披；原判日未知。旧案展望与既有排期不当27新裁定，无合格新条目。</td></tr><tr><td>主要Labs与安全</td><td>两轮，2英文＋2中文日期查询</td><td>收Google新防护政策；Ling模型说明、价格及吞吐均前日已披露，不重收。</td></tr><tr><td>AI Agent与网络安全</td><td>两轮，2英文＋2中文日期查询</td><td>收Claude Code网页端与Cowork真实事故及文件风险；旧GitHub检测器、年度安全稿不移窗。</td></tr><tr><td>AI产品更新</td><td>两轮，2英文＋2中文日期查询</td><td>收Codex Plus完成确认及新承诺；不把26日每日重置想法重发成政策。</td></tr><tr><td>芯片与算力</td><td>两轮，2英文＋2中文日期查询</td><td>收27日国家统计局AI需求与硬件细分利润新数据；HBM4E原PR26日23:31UTC、vLLM25日、Harness26日均排旧。</td></tr><tr><td>机器人与物理AI</td><td>两轮，2英文＋2中文日期查询</td><td>收NORA当日新品预告；UBTECH产量26日、BMW与Figure测试旧采访、机器人目录新增索引不作新产品。</td></tr><tr><td>自动驾驶</td><td>两轮，2英文＋2中文日期查询</td><td>收比亚迪城市领航正式发布及OTA；Waymo26日洪水、Zoox24日暂停、Tesla旧加州申请及估算里程均未列本期新闻。</td></tr><tr><td>创业融资与并购</td><td>两轮，2英文＋2中文日期查询</td><td>收地平线与产业客户比亚迪的战略资本合作，金额未达5亿美元但芯片、端侧计算和供应链意义明确；合并框架与股权，不拆成两条。其它年度索引与周回顾不当新融资。</td></tr></tbody></table></div>\n<ul><li>初始检索共36次，九领域各2英文、2中文。全局闸门在12/28 01:02:21UTC落盘，此后才深核。A十五、C十七、主编二十八组初始线索，共六十组，含重复、旧闻及待核，不能当成六十条合格事件。</li><li>主编与A的合并查询无法可靠拆出每个query命中数，保留原始结果与组内候选表；C按单query保留返回来源块数，同样不将来源块数冒充独立事件数。</li><li>TechCrunch27日日归档和26日补尾均未能直取，补扫月归档的窗口及邻日可见标题，未声称Load More全部覆盖。The Verge、VentureBeat列表陈旧；Reuters、AP目录失败，欧委会0行，均如实记录。普通HTTP补取文章时核对了实际正文，未以200状态代替内容可读性。</li><li>FT机器人访谈原件抓取失败，未用付费墙不可见内容或纯转述补数字。官方X以公开oEmbed、微博以官方公开widget补核时，均保留实际日期及原文，不使用仅搜索标题推断完成状态。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Trump出口法案</td><td>与12/25§1所记24日将签意向有明确新变化，标跟进。10天不含周日及国会可接收否决为Reuters所列条件；没有凭未签推算已成法、已否决、撤回限制或供应恢复。</td></tr><tr><td>国家统计局利润数据</td><td>官方电子业增1.0倍，Reuters给更细103.1%；本文统一官方公开舍入口径，不写精确100.0%。六个细分增速是利润同比，不是收入、出货、订单；规上统计包含非AI业务。</td></tr><tr><td>Google防护</td><td>公司仅称开始部署两款模型护栏，书面政策将更新；没有完成日和误拒比例，不推导全产品生效。</td></tr><tr><td>Claude云事故</td><td>13:14UTC服务解决与文件完整不同。按最终10:40—11:30UTC检查范围，不沿用早期10:54起点，也不把11:21调查公告当故障起点。未扩大为本地CLI或全部API数据丢失。</td></tr><tr><td>Codex重置</td><td>Plus卡住后完成是原帖确认；下一轮仍是计划。第二来源头部Landed标签与正文未执行冲突、无新原帖，未据标签认定第三次完成；未登录用户账户。</td></tr><tr><td>NORA来源与阶段</td><td>具名科创板日报记者明确获悉及据智元表示，为原始公司说法报道；IT之家为独立编辑链。没有取得官网单独原文，正文只报道预告，全球首个标厂商说法；未将旧机型规格移植到新机型。独立审稿后删除未从所附原文确认的直播平台名。</td></tr><tr><td>比亚迪OTA</td><td>300万为公司称覆盖的存量，不是已升级完成量。第一批27日开启、第二批1月底、第三批2月底，不采用部分摘要二月前全部完成的概括；不混入A/B的功能或L3准入。</td></tr><tr><td>地平线投资</td><td>首期拟认购3.9亿港元，全行权才累计约7.8亿；框架大多不具约束与独立股权协议仍需条件分别处理。股权与框架属同一战略事件，只收一条。</td></tr><tr><td>HBM4E、vLLM、Harness</td><td>原始PR与API时间分别落26日23:31、25日10:21、26日16:14UTC，韩国署期或北京时间已到27日不改变UTC窗口；27日缺刊也不允许移窗。</td></tr><tr><td>自动驾驶及机器人旧线索</td><td>Zoox暂停原24日、Tesla申请原16日；Waymo26日洪水不因27跟帖再当新故障。UBTECH5000台26日发生；BMW/Figure报道引用10月旧采访及7月旧视频。</td></tr><tr><td>融资、司法及其它限制</td><td>OpenAI等融资索引、年度并购清单与周回顾没有建立本窗新首次披露；MIIT通用人才会、广州旧首披不凑数。访问不到或日期不清不等于事件不存在。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成；涉及OpenAI的条目就地披露执行者及外部来源。未登录用户账户确认重置到账，也未测试OTA、模型防护、机器人或生产系统。</li><li>政府统计、厂商覆盖量和计划均注明归属；没有将行业统计换算成AI专属收入，或将发布会展示、免费承诺和框架合作当成独立效果验证、实际交付或商业订单。</li><li>两份公司公告不当双独立来源；财经记者对公司说法的原始报道与其转载载体也只算一源。NORA未取得公司官网原件，BYD原微博直接页为登录壳，其公开widget正文与媒体原稿用于核查。</li><li>12/27正式归档缺失，相关去重有已说明的限制；本次没有以未刊研究稿冒充已刊，也没有更改UTC窗口填入前一天新闻。</li><li>列表陈旧、动态壳、抓取错误或日期不足逐项标明。未使用付费墙不可见部分补写事实，没有把“未能核实”改写成“无新闻”。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-26",
       "date": "2026-12-26",
