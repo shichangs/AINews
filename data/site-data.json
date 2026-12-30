@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:19:35.370Z",
+  "generatedAt": "2026-12-30T01:14:46.495Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,177 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "label": "12月30日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月30日",
+      "summary": "- 🔥 美众院公布AI高管听证排期：委员会定于 2027/2/9 听取 5家 公司负责人证词，尚非新法生效。\n- 🔥 Google首次披露Gemini代码失窃：涉及 2款 已提供模型；公司称暂未发现用户或训练数据遭未授权访问。\n- 🔥 Anthropic披露设备检测范围与删数处置：测试涉及 不到10% 个人桌面账户；停止测试与完成删数仍是不同阶段。\n- 🔥 摩尔线程正式发布推理产品规格：T1000配 192GB 显存，C32最多容纳 32张 卡；新品尚未形成销售收入。\n- 🔥 蚂蚁灵波完成A轮融资：融资 60亿元，20余家 机构参投，资金主要投向具身模型与商业化。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 美众院排定2/9听取AI公司证词",
+          "detail": "Sam Altman与Elon Musk均被列入拟作证名单，听证将聚焦可执行的AI治理规则。美国众议院能源和商业委员会候任主席Frank Pallone于12/29公布听证排期，定于2027/2/9听取前沿AI公司负责人证词；正式名单涵盖五家公司，除OpenAI与SpaceX外…",
+          "links": [
+            {
+              "label": "美国众院能源和商业委员会民主党办公室",
+              "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+            },
+            {
+              "label": "路透（经AOL）",
+              "url": "https://www.aol.com/articles/us-house-panel-sets-february-161347000.html"
+            }
+          ],
+          "anchor": "美众院排定2-9听取ai公司证词"
+        },
+        {
+          "tag": "焦点",
+          "impact": "关注",
+          "title": "上海目标2028年AI产业超8,500亿元",
+          "detail": "算力券、模型券与语料支持将衔接场景开放，政策把模型研发进一步延伸到企业应用。上海12/29公开“模塑申城”新实施方案，并在当日上午新闻通气会介绍部署；目标到2028年，重点领域智能体应用普及率达85%、推动2万台具身智能机器人实景应用，带动AI产业规模超过8,500亿元。方案提…",
+          "links": [
+            {
+              "label": "上海市政府办公厅",
+              "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html"
+            },
+            {
+              "label": "中新社记者郑莹莹",
+              "url": "https://www.chinanews.com/cj/2026/12-29/10756726.shtml"
+            }
+          ],
+          "anchor": "上海目标2028年ai产业超8-500亿元"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Google披露两款Gemini代码被窃",
+          "detail": "公司称尚未发现用户、客户或训练数据遭未授权访问，被窃材料的完整范围仍未公开。Google12/29披露，攻击者在12/24–12/25进入独立云测试环境，利用涉及员工凭据的漏洞复制了两款已广泛提供模型的代码，分别为Gemini 4 Hydrogen和Gemini 4 Carbo…",
+          "links": [
+            {
+              "label": "Google（安全事件公告）",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "label": "路透（经StreetInsider）",
+              "url": "https://new.streetinsider.com/Reuters/Google%2Bsays%2Bhacker%2Bstole%2Bcode%2Bof%2Btwo%2BGemini%2BAI%2Bmodels%2Bin%2Bdata%2Bbreach/27521034.html"
+            }
+          ],
+          "anchor": "google披露两款gemini代码被窃"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Anthropic披露检测范围，正删除数据",
+          "detail": "受影响范围按个人账户而非设备归属划分，因此在办公电脑登录个人套餐的用户也可能被纳入。Anthropic12/29更新帮助说明，称设备反欺诈测试于12/15–12/27运行，触及使用Claude Desktop的不到10%个人Free、Pro、Max和Ultra账户，未在Team…",
+          "links": [
+            {
+              "label": "Anthropic（官方说明）",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            }
+          ],
+          "anchor": "anthropic披露检测范围-正删除数据"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Coforge推出保险市场拓展Agent",
+          "detail": "保险公司的专家继续承担审核与批准责任，Agent主要接管重复的市场拓展工作。Coforge12/29发布Agentic State and Product Rollout，面向财产险、意外险及特种险公司，将保险知识平台NEXA与企业治理层Nuuron组合，用于跨州拓展和新产品上…",
+          "links": [
+            {
+              "label": "Coforge官方发布",
+              "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-agentic-state-and-product-rollout-to-help-insurers-turn-new-markets-into-revenue-faster"
+            },
+            {
+              "label": "Gadgets Now（Pratyush Raj）",
+              "url": "https://gadgetsnow.indiatimes.com/tech-news/coforge-launches-agentic-ai-solution-to-accelerate-insurance-product-and-market-expansion/articleshow/137134065.cms"
+            }
+          ],
+          "anchor": "coforge推出保险市场拓展agent"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "TinyASR改用Apache许可开放集成",
+          "detail": "新增的是闭源应用集成的授权空间，而不是又发布一套语音识别模型。Telegram创始人Pavel Durov于12/29明确宣布，TinyASR可由任何人在自己的项目中免费使用，许可改为Apache 2.0；此前公开版本采用GPL，不能把既有权重和离线能力都算作本日首次推出。官方…",
+          "links": [
+            {
+              "label": "Telegram（模型卡及许可）",
+              "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+            },
+            {
+              "label": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/"
+            }
+          ],
+          "anchor": "tinyasr改用apache许可开放集成"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 摩尔线程发布192GB推理GPU",
+          "detail": "单卡与超节点都面向推理部署，但公司披露这些新品仍未形成销售收入。摩尔线程12/29在MUSA开发者大会正式发布MTT T1000，搭载192GB显存、支持原生FP4，面向大语言模型、视频生成及计算机视觉推理。公司同时展示MTT C32超节点，可容纳最多32张推理卡，宣称AI算力…",
+          "links": [
+            {
+              "label": "摩尔线程自愿披露公告（巨潮资讯）",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            },
+            {
+              "label": "IT之家现场记者汪淼",
+              "url": "https://www.ithome.com/1/048/915.htm"
+            }
+          ],
+          "anchor": "摩尔线程发布192gb推理gpu"
+        },
+        {
+          "tag": "机器人",
+          "impact": "关注",
+          "title": "📌 智元展示NORA，2027年拟商用",
+          "detail": "此次公开的是概念版，品牌合作已开放，售价仍未公布，不能把发布会等同于商业交付。12/29，智元按前期预告正式展示 NORA（详见 12-28 归档 §6），新增披露配备灵巧手时全身可达 103 个自由度，由全身运控模型协同控制，面向文娱、零售场景探索表演主持、品牌代言、门店导购…",
+          "links": [
+            {
+              "label": "智元官方发布",
+              "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+            },
+            {
+              "label": "证券时报·e公司",
+              "url": "https://egs.stcn.com/news/detail/2378848.html"
+            }
+          ],
+          "anchor": "智元展示nora-2027年拟商用"
+        },
+        {
+          "tag": "机器人",
+          "impact": "高热",
+          "title": "🔥 蚂蚁灵波完成60亿元A轮融资",
+          "detail": "资金将主要投入具身原生基础模型研发及商业化，覆盖从感知、预测到执行的机器人能力链。12/29，蚂蚁灵波宣布完成 60 亿元 A 轮融资，20 余家产业及财务机构参投，蚂蚁集团继续跟投；投资方包括 中国电信人工智能基金、汇川产投及深创投等，既有产业资本，也有多地国资背景基金。公司…",
+          "links": [
+            {
+              "label": "新华财经",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515233_1.html"
+            },
+            {
+              "label": "证券时报",
+              "url": "https://stcn.com/article/detail/4400646.html"
+            }
+          ],
+          "anchor": "蚂蚁灵波完成60亿元a轮融资"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-30.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>美众院公布AI高管听证排期</strong>：委员会定于 <strong>2027/2/9</strong> 听取 <strong>5家</strong> 公司负责人证词，尚非新法生效。</li><li>🔥 <strong>Google首次披露Gemini代码失窃</strong>：涉及 <strong>2款</strong> 已提供模型；公司称暂未发现用户或训练数据遭未授权访问。</li><li>🔥 <strong>Anthropic披露设备检测范围与删数处置</strong>：测试涉及 <strong>不到10%</strong> 个人桌面账户；停止测试与完成删数仍是不同阶段。</li><li>🔥 <strong>摩尔线程正式发布推理产品规格</strong>：T1000配 <strong>192GB</strong> 显存，C32最多容纳 <strong>32张</strong> 卡；新品尚未形成销售收入。</li><li>🔥 <strong>蚂蚁灵波完成A轮融资</strong>：融资 <strong>60亿元</strong>，<strong>20余家</strong> 机构参投，资金主要投向具身模型与商业化。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"美众院排定2-9听取ai公司证词\">🔥 美众院排定2/9听取AI公司证词</h4>\n<p>Sam Altman与Elon Musk均被列入拟作证名单，听证将聚焦可执行的AI治理规则。美国众议院能源和商业委员会候任主席<strong>Frank Pallone</strong>于12/29公布听证排期，定于<strong>2027/2/9</strong>听取前沿AI公司负责人证词；正式名单涵盖<strong>五家</strong>公司，除OpenAI与SpaceX外，还包括Anthropic、Google及Meta，对应负责人为Dario Amodei、Sundar Pichai与Mark Zuckerberg。此次新增的是确切日期与证人名单，而非泛泛宣布准备讨论监管。路透报道，民主党将在新一届国会掌控众院，AI安全、就业冲击及经济权力集中成为加强审查的背景；参院也另有邀请高管作证的计划。对模型开发商，听证将提供公开解释产品风险和治理主张的场合；现有公告没有附上拟议法案文本，作证安排本身不产生新的模型上市许可或安全测试义务。 <span class=\"inline-source\">（来源：<a href=\"https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos\" target=\"_blank\" rel=\"noreferrer\">美国众院能源和商业委员会民主党办公室</a> / <a href=\"https://www.aol.com/articles/us-house-panel-sets-february-161347000.html\" target=\"_blank\" rel=\"noreferrer\">路透（经AOL）</a>）</span></p>\n<p>本报告由OpenAI Codex生成；本条涉及OpenAI，依据委员会官方公告及路透外部报道。</p>\n<h4 class=\"entry-heading\" id=\"上海目标2028年ai产业超8-500亿元\">上海目标2028年AI产业超8,500亿元</h4>\n<p>算力券、模型券与语料支持将衔接场景开放，政策把模型研发进一步延伸到企业应用。上海12/29公开“模塑申城”新实施方案，并在当日上午新闻通气会介绍部署；目标到<strong>2028年</strong>，重点领域智能体应用普及率达<strong>85%</strong>、推动<strong>2万台</strong>具身智能机器人实景应用，带动AI产业规模超过<strong>8,500亿元</strong>。方案提出<strong>16项</strong>重点任务，包括建设面向智能体的词元工厂、发展高性能智算云服务、深化芯片与模型适配，以及建设智能体开发平台、应用商店和技能市场。较此前侧重基础要素建设的政策，本轮强调市区协同、“一区一策”，通过中试基地和供需撮合推动技术形成可复制的产品与服务。对供应商，可争取的方向涵盖算力、语料及真实业务场景，而不是仅扩大模型参数；上述规模与应用数量均为规划目标，文件未逐项公开补贴额度，企业仍需依后续申报办法判断可获得的支持。 <span class=\"inline-source\">（来源：<a href=\"https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html\" target=\"_blank\" rel=\"noreferrer\">上海市政府办公厅</a> / <a href=\"https://www.chinanews.com/cj/2026/12-29/10756726.shtml\" target=\"_blank\" rel=\"noreferrer\">中新社记者郑莹莹</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"google披露两款gemini代码被窃\">🔥 Google披露两款Gemini代码被窃</h4>\n<p>公司称尚未发现用户、客户或训练数据遭未授权访问，被窃材料的完整范围仍未公开。<strong>Google</strong>12/29披露，攻击者在<strong>12/24–12/25</strong>进入独立云测试环境，利用涉及员工凭据的漏洞复制了两款已广泛提供模型的代码，分别为<strong>Gemini 4 Hydrogen</strong>和<strong>Gemini 4 Carbon</strong>。安全团队已切断其访问，公司正与执法部门调查攻击者身份；公告没有披露代码数量，也没有确认模型权重被取走。Google同时称，没有发现模型遭篡改、内部人员参与或未发布下一代模型被访问的迹象，产品与日常运营正常。路透独立报道将其列为主要AI公司少见的公开技术失窃案例；这些无受损迹象的说明仍是公司调查口径，并不等于调查已经完成。本期新增是事故首次公开及处置说明，不能把发生于圣诞期间的入侵误写成12/29当天才发生。 <span class=\"inline-source\">（来源：<a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\" target=\"_blank\" rel=\"noreferrer\">Google（安全事件公告）</a> / <a href=\"https://new.streetinsider.com/Reuters/Google%2Bsays%2Bhacker%2Bstole%2Bcode%2Bof%2Btwo%2BGemini%2BAI%2Bmodels%2Bin%2Bdata%2Bbreach/27521034.html\" target=\"_blank\" rel=\"noreferrer\">路透（经StreetInsider）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"anthropic披露检测范围-正删除数据\">🔥 Anthropic披露检测范围，正删除数据</h4>\n<p>受影响范围按个人账户而非设备归属划分，因此在办公电脑登录个人套餐的用户也可能被纳入。<strong>Anthropic</strong>12/29更新帮助说明，称设备反欺诈测试于<strong>12/15–12/27</strong>运行，触及使用Claude Desktop的<strong>不到10%</strong>个人Free、Pro、Max和Ultra账户，未在Team、Enterprise、API账户或终端版Claude Code运行。公司称测试没有读取聊天、文档或键入内容，现已对所有用户关闭，并正在删除所收集信息。收集项目因设备而异，包括设备标识、硬件配置、安全及网络设置等。公司承认，加入客户端的代码范围超出测试需要，可能允许访问实际未采集的数据，并表示今后将提高透明度。此前研究者已发现新版移除Umber Finch，本次新增是官方披露测试边界、数据类别和删除处置；用户更新客户端可移除失活代码，但不能据文件曾存在就断言该设备实际执行了扫描。 <span class=\"inline-source\">（来源：<a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\" target=\"_blank\" rel=\"noreferrer\">Anthropic（官方说明）</a> / <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\" target=\"_blank\" rel=\"noreferrer\">The Verge</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"coforge推出保险市场拓展agent\">Coforge推出保险市场拓展Agent</h4>\n<p>保险公司的专家继续承担审核与批准责任，Agent主要接管重复的市场拓展工作。<strong>Coforge</strong>12/29发布Agentic State and Product Rollout，面向财产险、意外险及特种险公司，将保险知识平台<strong>NEXA</strong>与企业治理层<strong>Nuuron</strong>组合，用于跨州拓展和新产品上线。前者把监管与行业信息连成知识图谱，后者连接保险机构自己的规则、流程和控制要求；公司称每份输出都可追溯来源，并由客户专家签核。方案与已有核心系统配合，由<strong>Forward Deployed Engineers</strong>和客户团队共同交付，意味着落地仍包含配置、集成及人工审查。NEXA此前已发布，本次新增的是两层平台结合的具体服务方案。公告没有披露客户部署、定价或经独立核实的节省幅度，尚不能将缩短上市时间的目标当成已实现的保费增长。 <span class=\"inline-source\">（来源：<a href=\"https://news.coforge.com/newsroom/press-release/coforge-launches-agentic-state-and-product-rollout-to-help-insurers-turn-new-markets-into-revenue-faster\" target=\"_blank\" rel=\"noreferrer\">Coforge官方发布</a> / <a href=\"https://gadgetsnow.indiatimes.com/tech-news/coforge-launches-agentic-ai-solution-to-accelerate-insurance-product-and-market-expansion/articleshow/137134065.cms\" target=\"_blank\" rel=\"noreferrer\">Gadgets Now（Pratyush Raj）</a>）</span></p>\n<h3 id=\"4-ai-产品更新\">4. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"tinyasr改用apache许可开放集成\">TinyASR改用Apache许可开放集成</h4>\n<p>新增的是闭源应用集成的授权空间，而不是又发布一套语音识别模型。Telegram创始人Pavel Durov于12/29明确宣布，<strong>TinyASR</strong>可由任何人在自己的项目中免费使用，许可改为<strong>Apache 2.0</strong>；此前公开版本采用GPL，不能把既有权重和离线能力都算作本日首次推出。官方仓库同日替换许可证，Hugging Face模型页也更新了代码、量化模型及浮点检查点的许可。模型覆盖<strong>75种</strong>语言与文字变体，每个语言包压缩后约<strong>30–38 MiB</strong>，可在手机、桌面及浏览器离线转录，支持流式识别并对完整录音再处理。对语音输入、字幕和本地助手开发者，变化在于可按较宽松许可将这一能力纳入产品，同时仍须遵守许可声明等条件。TestingCatalog交叉确认了由GPL转Apache的变化，性能数字则仍来自Telegram自测；许可放宽不代表各语言、口音和噪声环境下的识别质量已获独立验证。 <span class=\"inline-source\">（来源：<a href=\"https://huggingface.co/TelegramMessenger/TinyASR\" target=\"_blank\" rel=\"noreferrer\">Telegram（模型卡及许可）</a> / <a href=\"https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/\" target=\"_blank\" rel=\"noreferrer\">TestingCatalog</a>）</span></p>\n<h3 id=\"5-芯片与算力\">5. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"摩尔线程发布192gb推理gpu\">🔥 摩尔线程发布192GB推理GPU</h4>\n<p>单卡与超节点都面向推理部署，但公司披露这些新品仍未形成销售收入。摩尔线程12/29在MUSA开发者大会正式发布<strong>MTT T1000</strong>，搭载<strong>192GB</strong>显存、支持原生FP4，面向大语言模型、视频生成及计算机视觉推理。公司同时展示<strong>MTT C32</strong>超节点，可容纳最多<strong>32张</strong>推理卡，宣称AI算力达到<strong>28 PFLOPS</strong>，报道未注明该数值的精度。相较大会前公告只交代产品定位，此次现场披露了显存容量与节点规格，企业可据模型规模判断单卡还是多卡部署；单卡能够承担何种完整业务，仍取决于模型权重、精度与并发要求。IT之家记者在现场获悉上述参数，公司自愿披露公告则称，当前仍处客户技术对接与订单需求沟通阶段。产品矩阵已从训练扩展到更细分的推理配置，企业仍需用实际业务负载测试效果；本次材料未列售价、交付排期或已签订单，采购预算仍缺少价格和供货依据。 <span class=\"inline-source\">（来源：<a href=\"https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF\" target=\"_blank\" rel=\"noreferrer\">摩尔线程自愿披露公告（巨潮资讯）</a> / <a href=\"https://www.ithome.com/1/048/915.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家现场记者汪淼</a>）</span></p>\n<h3 id=\"6-机器人与物理-ai\">6. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"智元展示nora-2027年拟商用\">📌 智元展示NORA，2027年拟商用</h4>\n<p>此次公开的是概念版，品牌合作已开放，售价仍未公布，不能把发布会等同于商业交付。12/29，智元按前期预告正式展示 NORA（详见 12-28 归档 §6），新增披露配备灵巧手时全身可达 <strong>103 个自由度</strong>，由全身运控模型协同控制，面向文娱、零售场景探索表演主持、品牌代言、门店导购及场馆导览。公司称，其头部可呈现 <strong>30 余种微表情</strong>，表情响应小于 <strong>200 毫秒</strong>；搭载的 <strong>WITA-Omni</strong> 将语言、表情、动作与眼神协同起来，并支持记住此前对话信息。这把预告中的外观展示推进到参数、交互能力及应用定位的正式披露，但上述表现仍属厂商口径，不能据此推断长期运营可靠性或已有规模化部署。智元预计于 <strong>2027 年</strong>推出商用版，尚未给出具体发售日期。 <span class=\"inline-source\">（来源：<a href=\"https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx\" target=\"_blank\" rel=\"noreferrer\">智元官方发布</a> / <a href=\"https://egs.stcn.com/news/detail/2378848.html\" target=\"_blank\" rel=\"noreferrer\">证券时报·e公司</a>）</span></p>\n<h3 id=\"7-创业融资与并购\">7. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"蚂蚁灵波完成60亿元a轮融资\">🔥 蚂蚁灵波完成60亿元A轮融资</h4>\n<p>资金将主要投入具身原生基础模型研发及商业化，覆盖从感知、预测到执行的机器人能力链。12/29，蚂蚁灵波宣布完成 <strong>60 亿元</strong> A 轮融资，<strong>20 余家</strong>产业及财务机构参投，蚂蚁集团继续跟投；投资方包括 <strong>中国电信人工智能基金</strong>、<strong>汇川产投</strong>及深创投等，既有产业资本，也有多地国资背景基金。公司披露，已与钛虎、乐聚等本体厂商及系统集成商合作，应用涉及工业上下料、线束整理与物流分拣，本轮将支持从单点场景向规模化集成交付推进。CEO 朱兴在全员信中同时强调，模型与数据增长的技术范式尚未收敛，产业应用仍处早期小范围试点阶段。因此融资完成扩大了持续研发和交付建设的资源，不能将合作场景直接折算为收入；公司未公布本轮投后估值。 <span class=\"inline-source\">（来源：<a href=\"https://www.cnfin.com/gs-lb/detail/20261229/4515233_1.html\" target=\"_blank\" rel=\"noreferrer\">新华财经</a> / <a href=\"https://stcn.com/article/detail/4400646.html\" target=\"_blank\" rel=\"noreferrer\">证券时报</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>2027/1/6–1/9 — CES 2027举行；核查LG Innotek此前预告的机器人模组、灵巧手与传感数据采集演示是否实际展出（详见 12-29 归档 §5，跨周事项）。</li><li>2027年1月底 — 比亚迪计划启动第二批天神之眼C城市领航OTA；核查适用车型实际收到的更新（详见 12-28 归档 §7，跨周事项）。</li><li>2027/2/9 — 美众院能源和商业委员会排定AI高管听证；核查实际出席、证词及具体立法提议，不能把名单当作各公司已另行确认出席（详见 §1，跨周事项）。</li><li>2027年（公司计划，尚无月份）— 智元拟推出NORA商用版；核查发售日期、定价和交付安排，当前概念版展示不等于量产交付（详见 §6，跨周事项）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-30 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-29 00:00 至 2026-12-30 00:00，含左端、不含右端</td></tr><tr><td>对应北京时间</td><td>12/29 8:00 至 12/30 8:00</td></tr><tr><td>归档比对</td><td>12/29、12/28两期正式稿均已全文比对，合计十六条新闻及各期本周值得盯。没有把研究稿当成已刊内容。</td></tr><tr><td>到期事项核查</td><td>前刊NORA12/29 14:30北京时间发布会落在本窗口；官网与记者原稿确认实际展示概念版并披露规格、商业化计划，收§6并📌回指12/28§6。其余前刊跟踪日期均在未来。</td></tr><tr><td>数量与排序</td><td>本期9条、7板块。先列议会治理排期与地方产业政策，随后为Labs安全、Agent、产品许可、推理算力、机器人及战略融资。两项同属Labs安全的事件合并一个板块，不重复拆条。财报零条。</td></tr><tr><td>事件日期口径</td><td>Google入侵发生24–25日、29日首次披露；Anthropic测试15–27日，29日新增官方范围和删数说明；TinyASR收29日许可变化，不重报此前模型；上海文件成文8日、印发14日、29日首次公开。</td></tr><tr><td>后续节点</td><td>仅列原文明确日期或窗口，部分跨周。NORA仅2027年预期、没有月份；Google调查、Anthropic删数、新GPU交付均未给完成日，不推算截止。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>White House</td><td>有窗口内条目（非AI）</td><td>12/29 Christmas志愿装饰者公告；未见AI新公告。</td></tr><tr><td>Federal Register 12-29</td><td>未能直取</td><td>12/29正式日目录不可达；不能判无新。</td></tr><tr><td>FR Public Inspection</td><td>有窗口内条目</td><td>公检12/29共87件（85regular+2special），正式期延迟；已扫本次抓取返回可见目录，无AI关键标题；不据此排除未显示内容。</td></tr><tr><td>EC</td><td>空壳/未能直取</td><td>0行正文。</td></tr><tr><td>NHTSA</td><td>列表陈旧/窗口不足</td><td>可读最新12/15，不能据陈旧列表推断本窗口绝无更新。</td></tr><tr><td>FTC</td><td>列表陈旧/窗口不足</td><td>最新12/22；无窗口条目可见，不等于查遍全部FTC动作。</td></tr><tr><td>SEC</td><td>列表陈旧/窗口不足</td><td>最新12/21，无12/29新闻稿可见；不涵盖非公开案件。</td></tr><tr><td>CAC</td><td>日期不足</td><td>CAC首页可读，但返回新闻链接多数无时间，不能可靠判断全窗口更新。</td></tr><tr><td>MIIT</td><td>空壳/未能直取</td><td>工信动态仅13行导航，无有效列表。</td></tr><tr><td>NVIDIA</td><td>列表陈旧/窗口不足</td><td>最新12/14博客，无12/29条目可见；不能宣称NVIDIA当天无更新。</td></tr><tr><td>NVIDIA IR</td><td>空壳/日期不足</td><td>IR动态日历没有可读活动列表，无法核到12/29财报安排。</td></tr><tr><td>TSMC IR</td><td>日期不足</td><td>页面1632行导航及历年结构，返回内容未给当日可核财报事件。</td></tr><tr><td>MIIT首页补巡</td><td>有窗口内新条目</td><td>12/29侵害用户权益APP/SDK通报；AI关联须核。12/28汽车十五五标准、12/18人形机器人标准均旧。</td></tr><tr><td>AMD IR</td><td>可读无本日财报排期</td><td>最新活动12/9，页面明确无已排未来事件。</td></tr><tr><td>Microsoft IR</td><td>空壳/日期不足</td><td>35行导航，无可核活动列表。</td></tr><tr><td>智元新闻列表</td><td>有窗口内新条目</td><td>列表明确列29日NORA正式展示；具体官稿及独立记者稿已核，收§6。</td></tr><tr><td>宇树新闻列表</td><td>可见列表无窗口内新条目，覆盖有限</td><td>可见最新为12/9 GD01相关新闻，列表夹杂旧条目，不能据此确认其它渠道无新消息。</td></tr><tr><td>蔚来英文新闻列表</td><td>可见列表无窗口内新条目，覆盖有限</td><td>可见最新12/19 ET5T；国内社交渠道可能另有发布，不据国际站断言全公司无新。</td></tr><tr><td>比亚迪英文新闻列表</td><td>未能直取有效列表</td><td>返回0可读行，不记作无新条目。</td></tr><tr><td>Waymo新闻列表</td><td>可见列表无窗口内新条目</td><td>可见最新12/22年度回顾，其后12/17 FIA、12/10 Swiss Re旧稿；宾州许可首披日期另核为28日。</td></tr><tr><td>蚂蚁集团新闻列表</td><td>未能直取有效列表</td><td>返回0可读行；融资通过公司全员信、新华财经和具名记者原稿核查。</td></tr><tr><td>Robbyant Blog</td><td>列表日期不足</td><td>首页可读技术模型及应用，博客正文只有框架未显示新闻，不判无更新</td></tr><tr><td>Anthropic</td><td>已直取，可见列表无窗口内条目</td><td>当次列表最新21日5.6/constitution，无29条目可见</td></tr><tr><td>OpenAI</td><td>已直取，可见列表无窗口内条目</td><td>当次最新23动画/诗歌</td></tr><tr><td>DeepMind</td><td>已直取，日期不足</td><td>当前列表仅月度December，不作29无更新结论</td></tr><tr><td>Google</td><td>已直取，日期不足</td><td>新60项全年回顾，What'snew首监督未给日，其后22交通灯；无完整29覆盖</td></tr><tr><td>MetaAI</td><td>列表陈旧，不能确认完整窗口</td><td>当次最新7/27</td></tr><tr><td>xAI</td><td>列表陈旧，不能确认完整窗口</td><td>跳spacexsi，最新10/22</td></tr><tr><td>Microsoft</td><td>列表陈旧，不能确认完整窗口</td><td>当前最新12/8</td></tr><tr><td>ClaudeCode</td><td>已直取，可见列表无窗口内条目</td><td>当前最新v2.1.358 24Dec03:55</td></tr><tr><td>Cursor</td><td>已直取，可见列表无窗口内条目</td><td>当前最新Dec7Multiplayer</td></tr><tr><td>GitHubBlog</td><td>已直取，可见列表无窗口内条目</td><td>当前最新28DNS重构，无29可见</td></tr><tr><td>GitHubChangelog</td><td>已直取，可见列表无窗口内条目</td><td>当前最新26SecretScanning</td></tr><tr><td>DeepSeek</td><td>已直取，可见列表无窗口内条目</td><td>当前最新25图搜</td></tr><tr><td>Qwen</td><td>未取得有效正文（动态壳）</td><td>本次0可读行</td></tr><tr><td>Zhipu</td><td>列表陈旧，不能确认完整窗口</td><td>当前最新动态含2026/3财报，无法查29全覆盖</td></tr><tr><td>Moonshot</td><td>已直取，可见列表无窗口内条目</td><td>当前主页最新22Kimi3.2</td></tr><tr><td>MiniMax</td><td>已直取，可见列表无窗口内条目</td><td>当前最新22EDA签约，未见29</td></tr><tr><td>Seed</td><td>未取得有效正文（动态壳）</td><td>本次0可读行</td></tr><tr><td>ClaudeStatus</td><td>read-no-window-new-incident</td><td>29明确No incidents reported；27事故仍27resolved</td></tr><tr><td>TechCrunch29日日归档</td><td>未能直取</td><td>web失败，普通HTTP403；补读月归档可见标题，不宣称Load More完整。</td></tr><tr><td>TechCrunch28日补尾</td><td>未能直取</td><td>web失败，HTTP403。</td></tr><tr><td>TechCrunch月归档</td><td>网页抓取可读</td><td>最新九标题已逐个过目，Meta高管/XPeng采访为候选；年度回顾、榜单、未来预测不直接当硬新闻；相对小时仍须核UTC。普通HTTP403不抹去web实际可读。</td></tr><tr><td>The Verge AI</td><td>窗口附近列表可读</td><td>29日PlayStation数据政策报道、2/9听证排期、Google安全披露、ClaudeOffice评论、移除设备检查、新Satya随笔均已记候选。Google护栏为27已刊，不收29转载；Meta采访可能窗口后。</td></tr><tr><td>VentureBeat AI</td><td>列表陈旧</td><td>网页抓取最新仍21日，不能确认29日完整性；普通HTTP429。</td></tr><tr><td>Reuters Technology</td><td>未能直取</td><td>web失败，HTTP401，不称无新闻，单篇通讯社另核。</td></tr><tr><td>AP Technology</td><td>未能直取</td><td>web失败，HTTP403，不称无新闻。</td></tr><tr><td>Coforge投资者披露列表</td><td>有窗口内新条目</td><td>12/29列Agentic State and Product Rollout披露，列表普通HTTP200正文已读；同日NSE三页PDF与官方具体PR另核。</td></tr><tr><td>众院委员会听证公告</td><td>29日首次公告已读</td><td>收§1；原HTMLpublished15:31:38UTC，普通HTTP200全文，网页工具失败不等于没有原件。此前12/16仅有听证意向。</td></tr><tr><td>上海市政府实施方案</td><td>29日公开原件已读</td><td>收§1；页面明确成文8日、印发14日、发布日期29；中新社记者同日上午通气会原稿交叉，不称29日签署。</td></tr><tr><td>Google安全公告</td><td>29日14:00UTC首次公开</td><td>收§2；原HTML与路透独立全文，代码复制不扩写为权重失窃，未发现损害只是公司调查口径。</td></tr><tr><td>Anthropic设备测试说明</td><td>29日新范围与处置声明已核</td><td>收§2；官方HTML更新00:52:55UTC，The Verge29日独立稿交叉。仅modified不当唯一首披证据；与28研究者发现移除分开。</td></tr><tr><td>Telegram TinyASR模型卡</td><td>29日新许可原件已核</td><td>收§4；官方代码与模型卡许可、Durov29日公开声明、TestingCatalog独立稿相互印证，不以commit单独判公开日。</td></tr><tr><td>Coforge具体发布及NSE披露</td><td>29日新组合方案已核</td><td>收§3；官网、29日NSE PDF与公司IR列表同日，Gadgets Now具名记者29日14:30IST独立稿已读。</td></tr><tr><td>摩尔线程披露原件</td><td>公司原PDF与29现场稿已读</td><td>收§5；28盘后拟发布预告不重报，收29大会正式发布及规格；28PFLOPS未注明精度，不跨平台对比。</td></tr><tr><td>智元NORA正式发布</td><td>29日实际展示及参数已核</td><td>收§6；官稿时刻未标时区，不擅定UTC精秒；当日发布会及证券时报独立直接公司采访确认窗口内实际展示。</td></tr><tr><td>新华财经蚂蚁灵波原稿</td><td>29日通讯社原稿已读</td><td>收§7；王淑娟原电普通HTTP200全文及meta15:52:31北京时间，证券时报张淑贤独立稿交叉；公司全员信另核首次宣布。官网空壳不伪称已读本次融资官稿。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>已搜</th><th>初始候选组数</th><th>本期处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>8</td><td>收听证新排期、上海新公开方案；长鑫移名单28日、机器人出口限制中国29日零时折合UTC28日，均排旧。</td></tr><tr><td>司法与诉讼</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>4</td><td>两轮以上仍未核得本窗口新司法程序或裁定；Apple相关动议及唐坦材料令为24/28日旧首次披露，Megaspeed28日已刊。</td></tr><tr><td>主要Labs与AI安全</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>5</td><td>收Google29首次披露代码失窃、Anthropic29首次官方覆盖与删数说明，不把事故发生日或研究者发现日挪动。</td></tr><tr><td>AI Agent与网络安全</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>5</td><td>收Coforge新保险服务组合。安全论文、支付系统旧攻击转载及单PR小工具未核到同等强度新增量，不强收。</td></tr><tr><td>AI产品更新</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>5</td><td>收TinyASR新Apache许可，不重报模型首发；ClaudeOffice29为使用评论、Codex与DT-OCR28已发布且前刊收录。</td></tr><tr><td>芯片与算力</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>4</td><td>收摩尔线程大会新规格，预告与正式发布分开；Waaree备选尚未完成独立二源，旧SKhynix财报不改日期。</td></tr><tr><td>机器人与物理AI</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>3</td><td>收NORA概念版实际亮相，完成前刊到期跟踪；XPeng利润展望与旧技术回顾不作量产或新订单。</td></tr><tr><td>自动驾驶</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>4</td><td>两轮以上未核得本窗合格新硬新闻。Tesla瑞典监管原件28日、TT28日首报；Waymo宾州许可同为28日首披，29日转载不收。</td></tr><tr><td>创业融资与并购</td><td>两轮以上，起步2英文＋2中文日期查询</td><td>5</td><td>收灵波60亿元新A轮；累计估值传闻与小额交易未满足本期证据或战略门槛，不把融资额当新收入。</td></tr></tbody></table></div>\n<ul><li>九板块起步共36次实际查询，各两轮中英检索。全局闸门12/30 01:05:45UTC保存时，A15、B12、C15共42组初始线索已达到不少于20组的要求；其中包含旧闻、待核及跨组关联，不等于42条合格新闻。上海方案及主编Coforge等为后续补核，不回填成闸门前线索。</li><li>合并搜索返回无法可靠拆分逐query命中，保留各组实际查询和原始结果，组内候选数与搜索来源块数分列，不伪造独立事件命中率。</li><li>TechCrunch29日归档及28日补尾未能直取（普通HTTP403），月页网页抓取可读，九个最新可见标题均过目；有些美西29日晚稿已是UTC30日，须另核首披，未宣称所有Load More已穷尽。The Verge29日栏目实际可读；VentureBeat最新仍21日，Reuters/AP栏目失败，欧委会0行，均不记作无新新闻。</li><li>Federal Register公检可见87件的总数，但本次工具仅返回部分目录，未冒称完整扫过全部原件；正式29日目录延迟/失败。官源社交声明和具体发布可早于或不在官网列表，已逐篇追原件。</li><li>Google、听证与融资原稿等在网页工具失败后通过普通HTTP取得全文；The Verge与Gadgets Now等另由网页抓取取得可读正文。HTTP成功本身不替代正文核对。未从付费墙不可读部分补数字，也未用相同通稿多站转载凑双源。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>听证排期</td><td>29日确切日期和名单区别16日意向；按委员会排定写，不声称五位负责人均另行答应。路透报道部分公司未回应或拒评，尚无新法文本或实施义务。</td></tr><tr><td>上海方案</td><td>原件成文8日、印发14日、公开29日，记者确认29日新闻通气会；收首次公开，不写29日签署。85%、2万台、8,500亿元为2028目标，不是现有结果或已下订单。</td></tr><tr><td>Google与Anthropic</td><td>Google仅确认代码复制，不推权重被盗；未发现某类损害不等于绝对排除。Anthropic删除进行中，程序存在、测试运行、采集范围、数据删除分开；不以可访问字段推断实际上传。</td></tr><tr><td>TinyASR</td><td>模型26–28日已公开，29日原声明、正式许可变更及独立记者稿支持新授权。只收GPL转Apache，不写29日首次开源；不推所有历史软件包许可均已替换。</td></tr><tr><td>Coforge</td><td>6月NEXA、7月Nuuron已有产品不重报，29为领域知识与治理层结合的新保险市场拓展方案；不用6月30%改善目标充当新方案实测，不补未披露客户或价格。</td></tr><tr><td>摩尔线程</td><td>仅收29大会正式发布及参数，前晚拟发布已公开。公司未形成新品销售收入；28PFLOPS精度未标，不与单卡FP4能力混成统一基准，也不用未明测试条件的宣传对比。</td></tr><tr><td>NORA与融资</td><td>NORA为概念版，配备灵巧手时最高103自由度，表情与响应属厂商数据，2027商用是计划。灵波60亿元为人民币融资、非美元；20余参投非新增客户，未公布估值，不采用匿名多档估值或暗示全款到账。</td></tr><tr><td>移名单、管制与司法旧稿</td><td>长鑫原DoD公开28日；机器人限制11/30公布，按中国29日零时实施折合28日16UTC；Apple动议及法庭材料令24/28已有首披，均不能以29转载移窗。</td></tr><tr><td>自动驾驶旧首披</td><td>瑞典监管页面最后更新28日14:59、TT28日17:45UTC已报；Waymo宾州28日已公布。没有把29日跟写、讨论或日期页收录当新批准。</td></tr><tr><td>回顾、评论及其它候选</td><td>ClaudeOffice为过去一周使用评论；NVIDIA投资清单、年度预测、XPeng利润展望无新的交付事实。Meta高管夏季发言29日被披露，但缺足够本期定量经营增量且原始录音未直接读，不列正文；TechCrunch相应稿已UTC30日。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成；涉及OpenAI的听证条目就地披露，并附路透外部报道。没有测试模型、设备扫描、GPU、机器人或保险业务部署。</li><li>厂商自报性能、调查未发现项、政府规划、未来听证和商业化安排均按其阶段及来源表达；未将其写成独立验证、已执行法律义务、产品收入或量产交付。</li><li>前两期正式稿均可读，已完成已刊去重和到期事项核查；本期NORA仅写正式发布新增量并回指27日预告所在归档。官源列表陈旧、日期不足或不可抓取仅表示覆盖受限，不代表事件不存在。</li><li>两来源按独立采编链计算。灵波使用新华财经通讯社原电与证券时报具名独立记者稿，公司全员信另核；Coforge采用官方原件与具名媒体稿，未用多个PR载体互证。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-29",
       "date": "2026-12-29",
