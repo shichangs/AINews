@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:14:46.495Z",
+  "generatedAt": "2026-12-31T01:13:24.235Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,177 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "label": "12月31日",
+      "title": "每日前沿 AI 行业新闻 — 2026年12月31日",
+      "summary": "- 🔥 SK hynix落实光刻设备采购：合同金额€65.3亿，分批交付，末台计划于2028年底前取得。\n- 🔥 NRG正式披露AI供电协议：期限15年，配套1.2GW天然气电站，项目投资预算为此前已介绍的规模。\n- 🔥 小米公开具身模型与工厂测试：开放任务自测成功率54.2%；两台机器人连续运行20小时，权重与API仍属计划。",
+      "sections": [
+        "AI Agent",
+        "产品",
+        "芯片",
+        "机器人",
+        "自动驾驶"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "更新",
+          "title": "香港发布AI网络指引，2027年测试",
+          "detail": "有潜力的防卫用例将被考虑纳入沙盒，实际测试计划安排在2027年。香港金管局牵头的AI生成网络风险专责小组12/30发布两份公共刊物，分别为实务指引及网络防卫用例集，供金融机构免费浏览和使用。前者把成员经验整理为覆盖网络风险管理各阶段的良好做法，后者展示如何安全、负责任地用AI加…",
+          "links": [
+            {
+              "label": "香港金管局",
+              "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261230-3/"
+            },
+            {
+              "label": "新华社记者刘英伦",
+              "url": "https://www3.xinhuanet.com/20261230/aea65d3f61554a3a80f086dc69c2b744/c.html"
+            }
+          ],
+          "anchor": "香港发布ai网络指引-2027年测试"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "KAERI向全员开放本地智能体",
+          "detail": "未公开研究资料留在内部网络，员工可让系统直接处理文件与代码，而不只获取操作建议。韩国原子能研究院KAERI12/30宣布启用全员可用的本地 Agent 门户，把原有AtomicGPT的问答能力扩展为文书、数据分析、图表及 CAD 制作。研究员可从论文图形提取数值到 Excel，…",
+          "links": [
+            {
+              "label": "KAERI",
+              "url": "https://kaeri.re.kr/board/view?linkId=13300&menuId=MENU00326"
+            },
+            {
+              "label": "NEWSIS",
+              "url": "https://www.newsis.com/view/NISX20261230_0003929019"
+            }
+          ],
+          "anchor": "kaeri向全员开放本地智能体"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "关注",
+          "title": "Coforge新增20余设计智能体",
+          "detail": "企业设计从研究到原型再到验收被接入同一工作流，但每个阶段仍需人工批准。Coforge 12/30为CXNova增加20 余个专用设计 Agent，覆盖调研与无障碍审查、原型生成、可用性及品牌一致性验证。系统以客户研究、文档和品牌规范构建知识图谱，并吸收设计师反馈；交互原型可导出…",
+          "links": [
+            {
+              "label": "Coforge",
+              "url": "https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design"
+            },
+            {
+              "label": "AIM",
+              "url": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform"
+            }
+          ],
+          "anchor": "coforge新增20余设计智能体"
+        },
+        {
+          "tag": "产品",
+          "impact": "关注",
+          "title": "📌 Codex启动新重置并拟暂歇",
+          "detail": "连续假日补额度的安排将暂时停一停，但这次仍只有启动公告，不能据此认定所有账户已经到账。Codex 负责人 Thibault Sottiaux 在 12/30 的新帖称正在推送，预计于12/29 18:00（PST），即北京时间12/30 10:00前传播完成，并表示这是近期最后…",
+          "links": [
+            {
+              "label": "Tibo（OpenAI）",
+              "url": "https://x.com/thsottiaux/status/2138086935554113935"
+            },
+            {
+              "label": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/ChatGPT-limits-reset-again-OpenAI-calls-it-the-last-for-now.1490896.0.html"
+            }
+          ],
+          "anchor": "codex启动新重置并拟暂歇"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 SK hynix拟购€65.3亿设备",
+          "detail": "设备将分批交付并付款，最后一台预计在2028/12/31前取得，采购额不是当期一次性支出。SK hynix12/30决定向ASML采购DUV光刻设备，合同金额为€65.3亿，用于支持存储半导体生产，预计取得过程持续两年。公司监管文件说明，披露金额还包含设备部署所需的新机器、安装…",
+          "links": [
+            {
+              "label": "SK hynix监管文件（SEC6-K）",
+              "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
+            },
+            {
+              "label": "Stock Analysis编辑Aubrey Wood",
+              "url": "https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/"
+            }
+          ],
+          "anchor": "sk-hynix拟购-65-3亿设备"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 NRG披露15年AI数据中心供电协议",
+          "detail": "此前只谈妥主要商业条款的项目已有正式购电协议，新增负荷将配套建设电源。NRG12/30披露，与一家未具名、具投资级信用的全球云及AI客户签订15年长期购电协议，计划在得州Donie附近开发、持有并运营1.2GW天然气电站，预计总投资约$32亿。这是其Bring Your Own…",
+          "links": [
+            {
+              "label": "NRG公告（SEC8-K附件）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
+            },
+            {
+              "label": "POWER记者Rod Walton",
+              "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/"
+            }
+          ],
+          "anchor": "nrg披露15年ai数据中心供电协议"
+        },
+        {
+          "tag": "机器人",
+          "impact": "高热",
+          "title": "🔥 小米具身模型自测成功率54.2%",
+          "detail": "开源权重和API仍属后续计划，本次先公开模型能力与测试结果。小米12/30发布 Xiaomi-Robotics-2，称同一套权重可按自然语言指令处理未见环境中的操作任务，覆盖柔性物体、铰链机构与工具使用。公司选取 48项开放任务量测，报告平均任务成功率 54.2%，因此演示中能…",
+          "links": [
+            {
+              "label": "小米机器人（官方项目）",
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            },
+            {
+              "label": "IT之家·汪淼",
+              "url": "https://www.ithome.com/1/049/685.htm"
+            }
+          ],
+          "anchor": "小米具身模型自测成功率54-2"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "关注",
+          "title": "坡州L3公交开始免费载客",
+          "detail": "车辆仍配备试驾员，遇到突发情况由人接管，服务并未取消驾驶席上的安全责任。韩国坡州市12/30开始面向市民运行 Pajuro 自动驾驶公交日间线，连接坡州出版城、GTX-A云井中央站及野塘站；12/29举行的是开通仪式，本窗新增为正式运行。市府将系统界定为 L3，初期另有安全管理…",
+          "links": [
+            {
+              "label": "韩国坡州市政府",
+              "url": "https://safe.paju.go.kr/news/user/BD_newsView.do?newsSeq=1189&q_ctgCd=1001"
+            },
+            {
+              "label": "坡州时代·金永中",
+              "url": "https://pajusidae.com/article/25525"
+            }
+          ],
+          "anchor": "坡州l3公交开始免费载客"
+        },
+        {
+          "tag": "自动驾驶",
+          "impact": "资本",
+          "title": "普渡新融资约$1.5亿，估值超$20亿",
+          "detail": "资金将支持新品、制造扩张、研发及全球运营，公司没有在公告中逐项列出分配额度。Pudu Robotics12/30宣布已获约 $1.5亿新融资，投后估值超过 $20亿；业务涵盖配送、清洁、工业物流及通用具身AI，并以导航、操作和交互技术支撑不同机器人形态。公司自报累计出货超过 1…",
+          "links": [
+            {
+              "label": "普渡机器人公告（美通社）",
+              "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+            },
+            {
+              "label": "Humanoids Daily·Pontus Armini",
+              "url": "https://www.humanoidsdaily.com/news/pudu-robotics-150-million-2-billion-valuation"
+            }
+          ],
+          "anchor": "普渡新融资约-1-5亿-估值超-20亿"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2026-12-31.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>SK hynix落实光刻设备采购</strong>：合同金额<strong>€65.3亿</strong>，分批交付，末台计划于2028年底前取得。</li><li>🔥 <strong>NRG正式披露AI供电协议</strong>：期限<strong>15年</strong>，配套<strong>1.2GW</strong>天然气电站，项目投资预算为此前已介绍的规模。</li><li>🔥 <strong>小米公开具身模型与工厂测试</strong>：开放任务自测成功率<strong>54.2%</strong>；两台机器人连续运行<strong>20小时</strong>，权重与API仍属计划。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"香港发布ai网络指引-2027年测试\">香港发布AI网络指引，2027年测试</h4>\n<p>有潜力的防卫用例将被考虑纳入沙盒，实际测试计划安排在<strong>2027年</strong>。香港金管局牵头的<strong>AI生成网络风险专责小组</strong>12/30发布<strong>两份</strong>公共刊物，分别为实务指引及网络防卫用例集，供金融机构免费浏览和使用。前者把成员经验整理为覆盖网络风险管理各阶段的良好做法，后者展示如何安全、负责任地用AI加强防卫；这属于公开实践资源，不是新增一部具有统一处罚条款的法规。专责小组汇集<strong>四间</strong>金融监管机构、政府部门及业界和学术专家，后续拟通过GenAI沙盒++的网络专用通道验证用例。金管局副总裁阮国恒当日另称，将在未来数月推出网络防卫韧性测试框架，与现行评估机制互补。对银行及服务商，本次新增的是可公开采用的做法和测试路径；进入用例集不等于已通过监管认证，也未有公开结果证明这些AI工具已经减少事故损失。 <span class=\"inline-source\">（来源：<a href=\"https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261230-3/\" target=\"_blank\" rel=\"noreferrer\">香港金管局</a> / <a href=\"https://www3.xinhuanet.com/20261230/aea65d3f61554a3a80f086dc69c2b744/c.html\" target=\"_blank\" rel=\"noreferrer\">新华社记者刘英伦</a>）</span></p>\n<h3 id=\"2-ai-agent\">2. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"kaeri向全员开放本地智能体\">KAERI向全员开放本地智能体</h4>\n<p>未公开研究资料留在内部网络，员工可让系统直接处理文件与代码，而不只获取操作建议。韩国原子能研究院<strong>KAERI</strong>12/30宣布启用全员可用的本地 Agent 门户，把原有<strong>AtomicGPT</strong>的问答能力扩展为文书、数据分析、图表及 CAD 制作。研究员可从论文图形提取数值到 Excel，或分析许可文件并定位原文；编程智能体还能辅助核能分析软件<strong>CUPID</strong>、PRAGMA 的代码分析与开发。院方称正式开放前的<strong>11 天</strong>内部试用，日均消耗约<strong>3 亿</strong>token，但未披露准确率、节省工时或外部评测。员工亦可制作并共享专用智能体。此次变化是敏感行业在自有服务器内扩大任务执行范围，使用量尚不能证明科研效率改善，辅助代码开发也不等于获准自主执行核安全决策。 <span class=\"inline-source\">（来源：<a href=\"https://kaeri.re.kr/board/view?linkId=13300&amp;menuId=MENU00326\" target=\"_blank\" rel=\"noreferrer\">KAERI</a> / <a href=\"https://www.newsis.com/view/NISX20261230_0003929019\" target=\"_blank\" rel=\"noreferrer\">NEWSIS</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"coforge新增20余设计智能体\">Coforge新增20余设计智能体</h4>\n<p>企业设计从研究到原型再到验收被接入同一工作流，但每个阶段仍需人工批准。Coforge 12/30为<strong>CXNova</strong>增加<strong>20 余个</strong>专用设计 Agent，覆盖调研与无障碍审查、原型生成、可用性及品牌一致性验证。系统以客户研究、文档和品牌规范构建知识图谱，并吸收设计师反馈；交互原型可导出至<strong>Figma</strong>，获批设计再对接工程开发。公司称原型制作最多提速<strong>50%</strong>、可探索的设计方案增加至<strong>3 倍</strong>，未提供独立测试、客户样本或收费标准，这些上限不能当作普遍交付效果。与前刊保险产品组合不同，本次扩展面向企业数字体验设计，平台本身并非首次推出。它把重复审查与原型生产交给智能体，设计师保留创意决策权和逐步审批，不能据此视为无人介入的自动开发。 <span class=\"inline-source\">（来源：<a href=\"https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design\" target=\"_blank\" rel=\"noreferrer\">Coforge</a> / <a href=\"https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform\" target=\"_blank\" rel=\"noreferrer\">AIM</a>）</span></p>\n<h3 id=\"3-ai-产品更新\">3. AI 产品更新</h3>\n<h4 class=\"entry-heading\" id=\"codex启动新重置并拟暂歇\">📌 Codex启动新重置并拟暂歇</h4>\n<p>连续假日补额度的安排将暂时停一停，但这次仍只有启动公告，不能据此认定所有账户已经到账。<strong>Codex</strong> 负责人 <strong>Thibault Sottiaux</strong> 在 <strong>12/30</strong> 的新帖称正在推送，预计于12/29 18:00（PST），即北京时间12/30 <strong>10:00</strong>前传播完成，并表示这是近期最后一次。相比详见12-29归档§4的启动安排，本次新增的是另一轮推送与暂停追加的表态，并非永久停止或改为每日固定补发。Notebookcheck 当日更新报道交叉确认该帖，同时指出原帖未列适用套餐、地区和额度种类。OpenAI 帮助中心也明确，所谓全局重置并不保证覆盖每个账户或每项限制；一次重置不永久提高套餐额度，亦不自动增加可储存的重置次数。用户实际可用量与下次正常刷新时间仍以自身 Usage 页面为准，预计传播截止不等于官方已确认全量完成。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/thsottiaux/status/2138086935554113935\" target=\"_blank\" rel=\"noreferrer\">Tibo（OpenAI）</a> / <a href=\"https://www.notebookcheck.net/ChatGPT-limits-reset-again-OpenAI-calls-it-the-last-for-now.1490896.0.html\" target=\"_blank\" rel=\"noreferrer\">Notebookcheck</a>）</span></p>\n<p>利益披露：本报告由 OpenAI Codex 生成；本条依据负责人公开帖、OpenAI帮助中心及外部媒体Notebookcheck交叉核实。</p>\n<h3 id=\"4-芯片与算力\">4. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"sk-hynix拟购-65-3亿设备\">🔥 SK hynix拟购€65.3亿设备</h4>\n<p>设备将分批交付并付款，最后一台预计在<strong>2028/12/31</strong>前取得，采购额不是当期一次性支出。<strong>SK hynix</strong>12/30决定向<strong>ASML</strong>采购DUV光刻设备，合同金额为<strong>€65.3亿</strong>，用于支持存储半导体生产，预计取得过程持续<strong>两年</strong>。公司监管文件说明，披露金额还包含设备部署所需的新机器、安装和改造费用；最终金额与进度可能随汇率及双方协商调整。此次设备为深紫外光刻扫描机，不是将全部订单归为处理最先进微细图形的EUV设备。采购显示扩产准备已落实到设备安排，但文件没有公开扫描机台数，也没有按HBM、DRAM或NAND产品分别分配产能，因此不能据金额推算某一类AI存储芯片的新增出货。相较只发布需求展望，新增的是带金额、付款方式与交付窗口的具体投资决定；实际供给增量仍要经过设备到位、安装调试及工厂生产爬坡。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm\" target=\"_blank\" rel=\"noreferrer\">SK hynix监管文件（SEC6-K）</a> / <a href=\"https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/\" target=\"_blank\" rel=\"noreferrer\">Stock Analysis编辑Aubrey Wood</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"nrg披露15年ai数据中心供电协议\">🔥 NRG披露15年AI数据中心供电协议</h4>\n<p>此前只谈妥主要商业条款的项目已有正式购电协议，新增负荷将配套建设电源。<strong>NRG</strong>12/30披露，与一家未具名、具投资级信用的全球云及AI客户签订<strong>15年</strong>长期购电协议，计划在得州Donie附近开发、持有并运营<strong>1.2GW</strong>天然气电站，预计总投资约<strong>$32亿</strong>。这是其Bring Your Own Power策略下首个项目，将大型数据中心需求与新增可调度发电相配合，而非单靠现有电网供电；富余能力可供ERCOT电网使用。公司与GE Vernova及TIC先前安排的设备、施工和劳动力资源将用于建设，项目拟采用干式冷却。合同签署发生于前一日，本期增量是正式对外披露，电站本身及财务预期早已介绍，不能把投资总额再计作当日新增融资。首台机组目标在<strong>2029年末</strong>上线，全部合同容量预计于2030年初到位，仍取决于建设、许可、融资及相关协议落实。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm\" target=\"_blank\" rel=\"noreferrer\">NRG公告（SEC8-K附件）</a> / <a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/\" target=\"_blank\" rel=\"noreferrer\">POWER记者Rod Walton</a>）</span></p>\n<h3 id=\"5-机器人与物理ai\">5. 机器人与物理AI</h3>\n<h4 class=\"entry-heading\" id=\"小米具身模型自测成功率54-2\">🔥 小米具身模型自测成功率54.2%</h4>\n<p>开源权重和API仍属后续计划，本次先公开模型能力与测试结果。小米12/30发布 <strong>Xiaomi-Robotics-2</strong>，称同一套权重可按自然语言指令处理未见环境中的操作任务，覆盖柔性物体、铰链机构与工具使用。公司选取 <strong>48项</strong>开放任务量测，报告平均任务成功率 <strong>54.2%</strong>，因此演示中能够完成多种工作，不代表每次指令都能成功执行；任务进度与完整成功率也不能混用。在汽车超级工厂折箱工位，官方称两台机器人连续自主运行 <strong>20小时</strong>，合计折叠 <strong>3,294个</strong>料箱，并通过仿真生成训练样例继续微调。新增材料展示了长时实景运行，但生产表现仍为小米自报，未提供外部验收。模型计划开放会影响开发者的部署门槛，目前尚不能按已下载权重、已获API服务来安排接入。 <span class=\"inline-source\">（来源：<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\" target=\"_blank\" rel=\"noreferrer\">小米机器人（官方项目）</a> / <a href=\"https://www.ithome.com/1/049/685.htm\" target=\"_blank\" rel=\"noreferrer\">IT之家·汪淼</a>）</span></p>\n<h3 id=\"6-自动驾驶\">6. 自动驾驶</h3>\n<h4 class=\"entry-heading\" id=\"坡州l3公交开始免费载客\">坡州L3公交开始免费载客</h4>\n<p>车辆仍配备试驾员，遇到突发情况由人接管，服务并未取消驾驶席上的安全责任。韩国坡州市12/30开始面向市民运行 <strong>Pajuro</strong> 自动驾驶公交日间线，连接坡州出版城、<strong>GTX-A</strong>云井中央站及野塘站；12/29举行的是开通仪式，本窗新增为正式运行。市府将系统界定为 <strong>L3</strong>，初期另有安全管理员随车引导乘客。公交在工作日日间运行，两个起点各每日 <strong>6班</strong>，稳定运营前免费，最多搭载 <strong>14人</strong>且不允许站立。这使轨道站与周边生活区增加接驳选择，但运行范围与人工配置均有限，不能把它等同于全无人Robotaxi或已经节省司机成本；地方媒体也报道了对时段、人工投入和项目成效的质疑。坡州市计划在 <strong>2027年1月底</strong>增加通往金村站的夜间线，仍需先完成测试。 <span class=\"inline-source\">（来源：<a href=\"https://safe.paju.go.kr/news/user/BD_newsView.do?newsSeq=1189&amp;q_ctgCd=1001\" target=\"_blank\" rel=\"noreferrer\">韩国坡州市政府</a> / <a href=\"https://pajusidae.com/article/25525\" target=\"_blank\" rel=\"noreferrer\">坡州时代·金永中</a>）</span></p>\n<h3 id=\"7-创业融资与并购\">7. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"普渡新融资约-1-5亿-估值超-20亿\">普渡新融资约$1.5亿，估值超$20亿</h4>\n<p>资金将支持新品、制造扩张、研发及全球运营，公司没有在公告中逐项列出分配额度。<strong>Pudu Robotics</strong>12/30宣布已获约 <strong>$1.5亿</strong>新融资，投后估值超过 <strong>$20亿</strong>；业务涵盖配送、清洁、工业物流及通用具身AI，并以导航、操作和交互技术支撑不同机器人形态。公司自报累计出货超过 <strong>15万台</strong>、覆盖 <strong>100余个</strong>国家和地区，新增资金用于扩产品和交付能力，并非宣布等额销售订单。独立记者另核对柯力传感此前披露的 <strong>E+轮</strong>增资及老股受让安排，其金额、交易构成与此次总额的对应关系尚未获公司说明，完整投资人清单亦未公布。因此应将新宣布的融资总额与已披露单笔交易条款分开，不能把老股受让款全部记作公司新增现金，也不能据投后估值推算收入。 <span class=\"inline-source\">（来源：<a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\" target=\"_blank\" rel=\"noreferrer\">普渡机器人公告（美通社）</a> / <a href=\"https://www.humanoidsdaily.com/news/pudu-robotics-150-million-2-billion-valuation\" target=\"_blank\" rel=\"noreferrer\">Humanoids Daily·Pontus Armini</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>2027年1月 — NRG与客户预计公布项目社区细节并举办社区活动（公司明确月份，跨年安排；详见 §4）。</li><li>2027年1月6日至9日 — CES期间LG展示此前公布的具身AI产品（沿用已核展期，非本期新品；详见12-29归档 §5）。</li><li>2027年1月底 — 坡州拟增开通往金村站的自动驾驶夜间线（市府计划，须先完成测试；详见 §6）。</li><li>2027年2月9日 — 美国众议院已安排AI公司负责人听证会（前刊已披露，跨周事项；详见12-30归档 §1）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2026-12-31 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-30 00:00 至2026-12-31 00:00，左含右不含</td></tr><tr><td>对应北京时间</td><td>12/30 8:00 至12/31 8:00</td></tr><tr><td>归档比对</td><td>已读取正式入口12/30、12/29两期全文，共17条。两期均存在；同一事件无实质增量不重收，Codex仅记新一轮启动并回指。</td></tr><tr><td>跟踪与排序</td><td>前刊跟踪事项没有落在本窗口内的到期项。本期9条、7板块，政策在前，随后按智能体、产品、算力、机器人、自动驾驶、融资排序；3条重点为有量化规模的设备投资、电力契约及机器人新测试。</td></tr><tr><td>后续节点</td><td>本周值得盯包含已明确排期的跨年、跨周事项；保留前刊已核安排，不把展期或计划写成本期已发生结果。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>已直取；可见列表无窗口内新条目</td><td>最新21日5.6，未见30可读条目</td></tr><tr><td>OpenAI News</td><td>已直取；可见列表无窗口内新条目</td><td>最新23动画诗歌，未见30；Codex负责人新帖另核收 §3</td></tr><tr><td>Google DeepMind Blog</td><td>日期不足</td><td>当前列表仅月度December，不判无30</td></tr><tr><td>Google Blog</td><td>日期不足</td><td>新60项全年回顾，未给完整30日期覆盖</td></tr><tr><td>Meta AI Blog</td><td>列表陈旧；窗口覆盖不足</td><td>最新7/27陈旧，不能判断30</td></tr><tr><td>xAI</td><td>列表陈旧；窗口覆盖不足</td><td>跳SpaceXSI最新10/22陈旧</td></tr><tr><td>Microsoft</td><td>列表陈旧；窗口覆盖不足</td><td>最新12/8陈旧</td></tr><tr><td>Claude Code Releases</td><td>已直取；可见列表无窗口内新条目</td><td>v2.1.358 24Dec03:55，未见30</td></tr><tr><td>Cursor Changelog</td><td>已直取；可见列表无窗口内新条目</td><td>最新12/7Multiplayer</td></tr><tr><td>GitHub Blog</td><td>有窗口内条目</td><td>30官方Agent年度盘点；29采访，不当新产品；年度回顾不作新产品</td></tr><tr><td>GitHub Changelog</td><td>已直取；可见列表无窗口内新条目</td><td>当前最新26SecretScanning，无30可读条目</td></tr><tr><td>DeepSeek</td><td>已直取；可见列表无窗口内新条目</td><td>当前最新25图搜</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>0可读行</td></tr><tr><td>智谱</td><td>列表陈旧；窗口覆盖不足</td><td>当前最新动态3月财报、无30有效列表</td></tr><tr><td>Moonshot</td><td>已直取；可见列表无窗口内新条目</td><td>主页最新22Kimi3.2</td></tr><tr><td>MiniMax</td><td>已直取；可见列表无窗口内新条目</td><td>最新22EDA签约，未见30</td></tr><tr><td>字节 Seed</td><td>未能直取有效列表</td><td>0可读行</td></tr><tr><td>Claude产品更新</td><td>已直取；可见列表无窗口内新条目</td><td>本次直接打开support旧release地址跳转claude.com/changelog全文，最新12/22跨项目，12/21后继多条；未见30条目。另一旧anthropic.com/claude/changelog直取失败。</td></tr><tr><td>White House</td><td>有窗口内条目</td><td>两批签署／否决公告已读；未据可见清单作全部法律状态结论，本期不收</td></tr><tr><td>Federal Register当日目录</td><td>可直取但部分返回</td><td>12/30正式期1288行，工具返回首段约数百行；已扫可见标题，未见AI，不冒称全目完整。</td></tr><tr><td>Federal Register公开检视</td><td>可直取但部分返回</td><td>12/30公检11:15特殊/08:45常规，可见首段无AI标题，非完整排除。</td></tr><tr><td>欧盟委员会</td><td>空壳/未能直取</td><td>0行</td></tr><tr><td>NHTSA</td><td>列表陈旧/窗口不足</td><td>最新12/15，无12/30可见，不能推当天无动作。</td></tr><tr><td>FTC</td><td>列表陈旧/窗口不足</td><td>最新12/22，无12/30可见。</td></tr><tr><td>SEC</td><td>列表陈旧/窗口不足</td><td>最新12/21，无12/30可见。</td></tr><tr><td>中国网信办</td><td>日期不足</td><td>首页深度合成第20批备案、短视频虚假人设治理等，首页不标各条日期。</td></tr><tr><td>工信部</td><td>有窗口内条目</td><td>首页12/30多条政策/动态，需按新闻关联筛选；本次并非旧首页。；未选为AI独立硬新闻</td></tr><tr><td>NVIDIA</td><td>列表陈旧/窗口不足</td><td>最新12/14博客，无30日可见。</td></tr><tr><td>AMD IR</td><td>可读无本日财报</td><td>最新12/9活动且无未来已排事件。</td></tr><tr><td>TSMC IR</td><td>日期不足</td><td>长页面日历返回主为导航，未得30日确切财报安排。</td></tr><tr><td>SKhynix Newsroom</td><td>列表陈旧/窗口不足</td><td>最新12/27 HBM4E，无30采购可见；不据新闻稿缺项排除监管文件</td></tr><tr><td>NRG IR events</td><td>未能直取</td><td>tool inaccessible，不能判无本日活动</td></tr><tr><td>NRG IR releases</td><td>未能直取</td><td>tool inaccessible，不能判无公告</td></tr><tr><td>SKhynix IR</td><td>非日历页面/覆盖不足</td><td>实际返回股息/股东回报政策，未得本日财报日历；不冒称完成日历核查</td></tr><tr><td>AGIBOT</td><td>可见列表无窗口内条目</td><td>最新可见12/29 NORA已刊，未因转载重复收录</td></tr><tr><td>Unitree</td><td>可见列表无窗口内条目；列表陈旧/混序</td><td>可见日期停在12/9及更早，排序混杂，不能推断全站无更新</td></tr><tr><td>NIO</td><td>可见英文列表无窗口内条目；不覆盖中文全站</td><td>英文列表最新可见12/19；不覆盖中文全站</td></tr><tr><td>BYD</td><td>未能直取有效列表</td><td>无有效可读列表</td></tr><tr><td>Waymo</td><td>可见列表无窗口内条目</td><td>最新可见12/22年度回顾</td></tr><tr><td>Ant Group</td><td>未能直取有效列表</td><td>无有效可读列表</td></tr><tr><td>1X</td><td>可见列表无窗口内条目</td><td>两则年度／交付更新均标12/29，未核到窗口内新执行增量</td></tr><tr><td>BostonDynamics</td><td>日期不足</td><td>列表产品及合作标题缺日期；增资未获公司／通讯社确认，不收</td></tr><tr><td>Hyundai</td><td>可见列表无窗口内条目</td><td>最新可见12/28安全奖；不代表集团全区域覆盖</td></tr><tr><td>PuduRobotics</td><td>可读列表陈旧</td><td>官网列表停留2023年；另核当日公司美通社原稿，收 §7</td></tr><tr><td>Qianjue</td><td>未能直取有效列表</td><td>普通请求仅JS壳，新闻路径404；融资缺合格一手／通讯社交叉</td></tr><tr><td>宁创投</td><td>可读列表无该轮融资条目</td><td>可见采购公告至12/30、新闻至12/14，未见千诀该轮；不推断全站</td></tr><tr><td>TechCrunch当日归档</td><td>未能直取</td><td>网页工具失败，普通请求403；改读月度归档</td></tr><tr><td>TechCrunch前日归档</td><td>未能直取</td><td>补尾页亦失败，不能声称完整翻页</td></tr><tr><td>TechCrunch月度归档</td><td>有窗口内条目；覆盖有限</td><td>可见12/30的6个标题逐项过目；年度回顾、评论、导购及操作指南未作新硬新闻；未穷尽Load More</td></tr><tr><td>The Verge AI</td><td>有窗口内条目</td><td>可见当日标题已扫；Pixel移除原消息为12/29，FBI事件未核得当日实质增量</td></tr><tr><td>VentureBeat AI</td><td>列表陈旧；窗口覆盖不足</td><td>网页可读列表最新12/21，普通请求429；不能据此断言12/30无新闻</td></tr><tr><td>Reuters Technology</td><td>未能直取</td><td>网页失败、普通请求401；补读可访问单篇与交叉来源</td></tr><tr><td>AP Technology</td><td>未能直取</td><td>网页失败、普通请求403；不作无新条目判断</td></tr><tr><td>欧盟委员会 Press Corner</td><td>未能直取有效列表</td><td>返回空壳，不能核完整日期附近标题</td></tr><tr><td>香港金管局／政府授权稿</td><td>有窗口内新披露</td><td>明确HKT11:00，即12/30 03:00 UTC；收 §1</td></tr><tr><td>KAERI公告</td><td>有窗口内新披露</td><td>网页工具失败，普通HTTP全文可读；收 §2</td></tr><tr><td>Coforge公告</td><td>有窗口内新披露</td><td>官稿发布06:18 UTC，交易所同稿不算第二独立来源；收 §2</td></tr><tr><td>SK hynix监管披露</td><td>有窗口内新披露</td><td>6-K完整普通HTTP原文及DART登记交叉；收 §4</td></tr><tr><td>NRG监管披露</td><td>有窗口内新披露</td><td>8-K与附件普通HTTP全文可读；29签约、30首次公告，收 §4</td></tr><tr><td>小米机器人项目</td><td>有窗口内新披露</td><td>Research标12/30；能力与工厂测试为自报，收 §5</td></tr><tr><td>坡州市公告</td><td>有窗口内实际运行增量</td><td>29仪式与30正式服务区分，普通HTTP全文可读；收 §6</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>检索板块</th><th>执行</th><th>初始线索组数</th><th>本期取舍</th></tr></thead><tbody><tr><td>政策与监管</td><td>2轮，中英共4查询</td><td>3</td><td>收HKMA，政策解读不代替新事件</td></tr><tr><td>司法与诉讼</td><td>2轮，中英共4查询</td><td>5</td><td>未核到窗口内且达双源门槛的新裁决／实际提交，不收</td></tr><tr><td>主要Labs与AI安全</td><td>2轮，中英共4查询</td><td>4</td><td>未核到足够窗口内新硬新闻；不收旧事件跟写／未确认模型追踪</td></tr><tr><td>AI Agent与网络安全</td><td>2轮，中英共4查询</td><td>5</td><td>收KAERI、CXNova；安全披露缺独立第二源者不收</td></tr><tr><td>AI产品更新</td><td>2轮，中英共4查询</td><td>5</td><td>收Codex新一轮启动；Pixel原首披已在前一窗口</td></tr><tr><td>芯片与算力</td><td>2轮，中英共4查询</td><td>8</td><td>收SK hynix、NRG；未收财报</td></tr><tr><td>机器人与物理AI</td><td>2轮，中英共4查询</td><td>6</td><td>收小米；旧演示和未核日期条目不收</td></tr><tr><td>自动驾驶</td><td>2轮，中英共4查询</td><td>4</td><td>收坡州实际开行；明确保留人工责任</td></tr><tr><td>创业融资与并购</td><td>2轮，中英共4查询</td><td>4</td><td>收普渡；未确认融资计划不作完成</td></tr></tbody></table></div>\n<ul><li>九板块共36次带窗口日期的中英文检索，初始44个事件线索组后进入逐项深核；其中含旧闻、待核及跨组关联，不能解释为44条合格新闻。逐板块线索数按初始候选记录统计，并非搜索引擎全部结果条数。</li><li>TechCrunch当日和补尾页未能直取；已补读月度归档可见标题，未穷尽加载项。The Verge栏目已直取；VentureBeat列表陈旧，Reuters、AP栏目及欧盟Press Corner无法获得有效完整列表，均保留召回缺口。</li><li>未用付费墙内不可读内容补数字；个别网页抓取工具失败，通过普通HTTP读取公开原文或可读交叉来源解决。Reuters采购全文不可读，第二来源采用实际完整读取的Stock Analysis编辑稿，并披露其使用AI辅助、由编辑事实核查。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Pixel Camera Coach移除</td><td>9to5Google的12/29 14:00 PST原文已有Google直接确认与移除计划，即12/29 22:00 UTC；12/30跟写不能改首披日期，不收。</td></tr><tr><td>Google／FBI、TinyASR、1X交付更新、宇树灵巧手、NORA</td><td>已刊／原首披在前窗或更早；未核实当日实质增量，不重复计数。</td></tr><tr><td>司法期限、DABUS及证词旧报道</td><td>期限不代表实际提交或裁决；旧判决及12/28通讯社首报不搬至本窗。</td></tr><tr><td>Devin伪官方插件披露</td><td>一手报告有新公开，但未核到独立第二编辑来源；不推断实际安装受害者，也未访问恶意仓库或复现攻击。</td></tr><tr><td>Boston Dynamics、千诀融资</td><td>仍缺合格公司／投资方原件或一线通讯社交叉；不把匿名拟议交易写成已完成。</td></tr><tr><td>Oracle／Broadcom融资等线索</td><td>原始报道精确UTC首披未完成核查，保留待核，不武断标旧也不入选。</td></tr><tr><td>SK hynix</td><td>DUV与EUV区分；分批采购非一次性支出，没有台数／HBM专项产能资料，不据金额反推供给。</td></tr><tr><td>NRG</td><td>29签署、30对外披露；本窗是正式合同阶段公开，项目及预算已先介绍，$32亿不计当日新增融资。客户未具名，不推定为特定AI公司。</td></tr><tr><td>小米、坡州</td><td>成功率与任务进度分开；两台机器人合计箱数不写成单台。坡州L3、试驾员和初期安全员均保留，29仪式与30服务增量分开。</td></tr><tr><td>普渡</td><td>约$1.5亿低于$5亿常规门槛，按机器人研发、制造及全球交付扩张的战略意义例外收录。旧轮签约与30日公司新确认分开；新股增资与付给老股东款项不能混为公司现金。</td></tr><tr><td>Codex</td><td>Notebookcheck旧页面有12/30明确更新，交叉确认同一当日新帖；仅报启动与暂歇意向，不将目标截止、非官方tracker或个别账号到账推广为全量完成。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成。涉及Codex的条目就地披露生成者并附外部Notebookcheck报道；背景规则另核<a href=\"https://help.openai.com/en/articles/20001498-how-resets-work-in-codex\" target=\"_blank\" rel=\"noreferrer\">OpenAI帮助中心</a>，不是当日新政策。</li><li>小米测试、KAERI使用量、Coforge提速与方案数、普渡出货及地域覆盖均为机构自报，未当作独立验收；NRG及SK的建设／交付为附条件计划，不写成已经投产或收货。</li><li>来源巡检仅表示本次实际可读范围。陈旧列表、动态空壳、缺日期或部分返回均不能证明机构全天没有新闻；本期已如实列出覆盖限制。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-30",
       "date": "2026-12-30",
