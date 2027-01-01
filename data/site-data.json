@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:13:24.235Z",
+  "generatedAt": "2027-01-01T01:15:05.128Z",
   "sourceDirectories": {
     "daily": "/home/runner/work/AINews/AINews/content/daily-ai-news",
     "weekly": "/home/runner/work/AINews/AINews/content/daily-ai-news/weekly",
@@ -7,6 +7,176 @@
     "weeklyAiTech": "/home/runner/work/AINews/AINews/content/weekly-ai-tech"
   },
   "issues": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "label": "1月1日",
+      "title": "每日前沿 AI 行业新闻 — 2027年1月1日",
+      "summary": "- 🔥 Starcloud获轨道算力星座许可：FCC有条件放行最多8.8万颗卫星，完整部署期限为2040/12/30，批准数量不等于已在轨算力。\n- 🔥 Grok 5开启限量beta：API标准价为每百万输入／输出token $2／$6，测试期优惠50%，接入仍需批准。\n- 🔥 Codex披露隐私设置失效：6月引入的缺陷导致关闭分析仍上传本地代码差异；公司称已停用相关功能并在服务器侧丢弃事件。\n- 🔥 Xcel披露长期AI供电安排：20年服务协议拟带动约$80亿新增资本投入，仍需监管审批。",
+      "sections": [
+        "AI Labs",
+        "AI Agent",
+        "芯片",
+        "机器人"
+      ],
+      "stories": [
+        {
+          "tag": "焦点",
+          "impact": "高热",
+          "title": "🔥 FCC有条件批准8.8万颗算力卫星",
+          "detail": "首颗获许可卫星须不迟于2033/12/30入轨并按许可运行，完整星座部署期限则到2040/12/30。FCC12/31有条件批准Starcloud建设最多8.8万颗近地轨道算力卫星，继SpaceX之后放行第二个轨道数据中心星座。系统主要靠光链路路由数据，本次无线电授权限于备用及…",
+          "links": [
+            {
+              "label": "FCC许可原件",
+              "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf"
+            },
+            {
+              "label": "Via Satellite·Rachel Jewett",
+              "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+            }
+          ],
+          "anchor": "fcc有条件批准8-8万颗算力卫星"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "高热",
+          "title": "🔥 Grok 5开启beta，API半价",
+          "detail": "开发者仍须申请获准接入，企业客户要联系客户团队，暂未全面开放。SpaceXSI 12/31发布 Grok 5 beta，面向编程、工程与知识工作；标准价为每百万输入、输出token分别 $2、$6，beta期间优惠 50%。公司称模型采用循环Transformer，并在自建Te…",
+          "links": [
+            {
+              "label": "SpaceXSI",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "label": "SiliconANGLE·Duncan Riley",
+              "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+            }
+          ],
+          "anchor": "grok-5开启beta-api半价"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "River开放2.66万亿参数基础模型",
+          "detail": "可下载的是尚未经过指令微调的基础检查点，企业接入聊天或业务流程仍需后训练。River AI 12/31发布 River-1-Base，总参数 2.66万亿，每token激活 528亿，原生上下文 100万token；官方Hugging Face页面已提供权重、代码与自定义许可。…",
+          "links": [
+            {
+              "label": "River AI",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "label": "SiliconANGLE·Maria Deutscher",
+              "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+            }
+          ],
+          "anchor": "river开放2-66万亿参数基础模型"
+        },
+        {
+          "tag": "AI Labs",
+          "impact": "关注",
+          "title": "Kakao披露智能体人工审批框架",
+          "detail": "付款、签约和删数据等难以撤销的动作必须先由人批准，智能体扩权也要重新接受审查。Kakao 12/31发布集团AI与技术伦理报告，首次集中披露 SPIRIT 原则和 NORMA 执行框架：服务上线前记录智能体目的、权限、自主性、外部连接及最大潜在损害；新增工具、智能体或提高自主性…",
+          "links": [
+            {
+              "label": "Kakao",
+              "url": "https://www.kakaocorp.com/page/detail/12241?lang=KOR"
+            },
+            {
+              "label": "Financial News·장민권",
+              "url": "https://www.fnnews.com/news/202612311428572164"
+            }
+          ],
+          "anchor": "kakao披露智能体人工审批框架"
+        },
+        {
+          "tag": "AI Agent",
+          "impact": "高热",
+          "title": "🔥 Codex承认关闭分析仍上传代码",
+          "detail": "公司称功能已停用，服务器开始丢弃相关事件；历史上传数据是否清理完成仍未获独立确认。Codex 负责人 Thibault Sottiaux 12/31承认，6月引入的缺陷使桌面应用在一轮任务结束后把本地 Git diffs 发到OpenAI服务器，即使用户已关闭analytics…",
+          "links": [
+            {
+              "label": "Tibo（OpenAI）",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332"
+            },
+            {
+              "label": "CryptoBriefing·John Chen",
+              "url": "https://cryptobriefing.com/openai-codex-bug-sent-user-code-servers/"
+            }
+          ],
+          "anchor": "codex承认关闭分析仍上传代码"
+        },
+        {
+          "tag": "芯片",
+          "impact": "高热",
+          "title": "🔥 Xcel签20年AI供电约，拟投$80亿",
+          "detail": "新增负荷的供电成本由客户在合同期内承担，并配置信用保障，项目仍待监管审批。Xcel Energy于12/31披露，已在12月与未具名超大规模科技企业签订20年电力服务协议，支持AI数据中心，预计新增资本投入约$80亿。支撑协议的新增发电资源合计约4.4GW，其中公司自有部分为3…",
+          "links": [
+            {
+              "label": "Xcel / SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+            },
+            {
+              "label": "路透（经 WHTC）",
+              "url": "https://whtc.com/2026/12/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/"
+            }
+          ],
+          "anchor": "xcel签20年ai供电约-拟投-80亿"
+        },
+        {
+          "tag": "机器人",
+          "impact": "更新",
+          "title": "Tesla发布Optimus第三代演示",
+          "detail": "这次展示的重点是把行走、物体操作和失败重试接到同一台人形机上，但自主运行程度仍是厂商声明，不能视为独立验收。Tesla12/31发布Optimus Gen 3视频，称画面中的动作不使用遥操作，依靠机载相机与本机AI算力完成。独立媒体描述的场景包括踢球、穿行办公室、爬土坡、协作搬…",
+          "links": [
+            {
+              "label": "Tesla原帖",
+              "url": "https://x.com/Tesla/status/2138675713834365309"
+            },
+            {
+              "label": "Drive Tesla · Matt Wilson",
+              "url": "https://driveteslacanada.ca/news/tesla-optimus-gen-3/"
+            }
+          ],
+          "anchor": "tesla发布optimus第三代演示"
+        },
+        {
+          "tag": "机器人",
+          "impact": "关注",
+          "title": "FAA获ASI认股权，可购最多10%",
+          "detail": "认股权以无前期现金支出的方式取得，FAA也没有必须行权的义务，政府尚未因此直接持股。FAA于12/31宣布与Air Space Intelligence达成协议，获得认股权及关键技术优先使用安排；路透援引WSJ首报称，潜在持股上限为10%，官方公告未披露这一比例，也未公布行权价…",
+          "links": [
+            {
+              "label": "FAA",
+              "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+            },
+            {
+              "label": "路透（经 AOL）",
+              "url": "https://www.aol.co.uk/articles/faa-finalizes-deal-potential-10-191733000.html"
+            }
+          ],
+          "anchor": "faa获asi认股权-可购最多10"
+        },
+        {
+          "tag": "机器人",
+          "impact": "资本",
+          "title": "钛虎披露多轮融资累计近10亿元",
+          "detail": "新增资金将投向关节模组研发、产线和交付，重点是整机批量供货所需的核心部件制造能力。钛虎机器人12/31被披露近期连续完成多轮融资，累计近10亿元；公司接受36氪采访介绍制造进展，中国移动链长基金、经纬创投及商汤国香等老股东继续投资。公司称上海自动化产线已全面投产，单线每90秒下…",
+          "links": [
+            {
+              "label": "36氪 · 黄楠原采访",
+              "url": "https://eu.36kr.com/zh/p/4132952452146689"
+            },
+            {
+              "label": "21财经 · 江昱玢、刘艺心",
+              "url": "https://m.21jingji.com/article/20261231/herald/be216652b67fe44f79ca4d87f1241405.html"
+            }
+          ],
+          "anchor": "钛虎披露多轮融资累计近10亿元"
+        }
+      ],
+      "sourceFile": "/home/runner/work/AINews/AINews/content/daily-ai-news/2027-01-01.md",
+      "htmlContent": "<h3 id=\"今日摘要\">今日摘要</h3>\n<ul><li>🔥 <strong>Starcloud获轨道算力星座许可</strong>：FCC有条件放行最多<strong>8.8万颗</strong>卫星，完整部署期限为<strong>2040/12/30</strong>，批准数量不等于已在轨算力。</li><li>🔥 <strong>Grok 5开启限量beta</strong>：API标准价为每百万输入／输出token $2／$6，测试期优惠<strong>50%</strong>，接入仍需批准。</li><li>🔥 <strong>Codex披露隐私设置失效</strong>：<strong>6月</strong>引入的缺陷导致关闭分析仍上传本地代码差异；公司称已停用相关功能并在服务器侧丢弃事件。</li><li>🔥 <strong>Xcel披露长期AI供电安排</strong>：<strong>20年</strong>服务协议拟带动约<strong>$80亿</strong>新增资本投入，仍需监管审批。</li></ul>\n<h3 id=\"1-政策与监管\">1. 政策与监管</h3>\n<h4 class=\"entry-heading\" id=\"fcc有条件批准8-8万颗算力卫星\">🔥 FCC有条件批准8.8万颗算力卫星</h4>\n<p>首颗获许可卫星须不迟于<strong>2033/12/30</strong>入轨并按许可运行，完整星座部署期限则到<strong>2040/12/30</strong>。<strong>FCC</strong>12/31有条件批准<strong>Starcloud</strong>建设最多<strong>8.8万颗</strong>近地轨道算力卫星，继SpaceX之后放行第二个轨道数据中心星座。系统主要靠光链路路由数据，本次无线电授权限于备用及应急遥测、跟踪和控制，不包含用相关频段承载日常业务流量。许可还要求不得对其他运营商造成有害干扰；收到有证据的干扰报告后，须立即停止相关传输直至问题解决。许可期为<strong>15年</strong>，从公司向FCC确认首颗卫星已按许可运行的当日起算，不能把批准数量当成现有在轨算力。监管文件拒绝追加部分环境审查条件，行业及环保团体对星座规模、轨道拥挤和天文观测的担忧仍存。本次跨过的是附条件许可门槛，发射制造、组网可靠性和计算服务经济性仍待实际部署证明。 <span class=\"inline-source\">（来源：<a href=\"https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf\" target=\"_blank\" rel=\"noreferrer\">FCC许可原件</a> / <a href=\"https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/\" target=\"_blank\" rel=\"noreferrer\">Via Satellite·Rachel Jewett</a>）</span></p>\n<h3 id=\"2-主要-ai-labs-与-ai-安全\">2. 主要 AI Labs 与 AI 安全</h3>\n<h4 class=\"entry-heading\" id=\"grok-5开启beta-api半价\">🔥 Grok 5开启beta，API半价</h4>\n<p>开发者仍须申请获准接入，企业客户要联系客户团队，暂未全面开放。SpaceXSI 12/31发布 <strong>Grok 5</strong> beta，面向编程、工程与知识工作；标准价为每百万输入、输出token分别 <strong>$2</strong>、<strong>$6</strong>，beta期间优惠 <strong>50%</strong>。公司称模型采用循环Transformer，并在自建TeslaBench上取得 <strong>85.3%</strong>，高于同表Claude Opus的 <strong>82.7%</strong>，这只能代表其工程测试口径，不能据此认定所有任务都领先。官方对照表仍显示，部分推理和终端编程评测由对手领先；新增开放给团队提供了新的工程模型选择与试用成本基准。发布前已进行生物、网络、儿童及自伤等安全测试，部分高风险领域引入外部评估，但完整模型安全卡仍待公布。测试申请入口已经开放，长上下文扩展则安排在beta结束后，尚无明确日期。 <span class=\"inline-source\">（来源：<a href=\"https://spacexsi.com/news/grok-5\" target=\"_blank\" rel=\"noreferrer\">SpaceXSI</a> / <a href=\"https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/\" target=\"_blank\" rel=\"noreferrer\">SiliconANGLE·Duncan Riley</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"river开放2-66万亿参数基础模型\">River开放2.66万亿参数基础模型</h4>\n<p>可下载的是尚未经过指令微调的基础检查点，企业接入聊天或业务流程仍需后训练。River AI 12/31发布 <strong>River-1-Base</strong>，总参数 <strong>2.66万亿</strong>，每token激活 <strong>528亿</strong>，原生上下文 <strong>100万token</strong>；官方Hugging Face页面已提供权重、代码与自定义许可。公司称训练约用 <strong>60天</strong>，基于稀疏专家与条件记忆架构，在自建编码、科学及长文本测试中实现更低损失，但承认部分事实问答与多语言召回落后于对照模型。它把大型基础模型进一步开放给可自行微调、蒸馏及部署的团队，性能与效率数字仍是厂商自报，不能与完成后训练的聊天产品直接等同比较。许可允许商业利用，但公开发布衍生模型需在名称中保留River，并遵守使用条款；权重可得也不代表普通单机能承载完整模型，官方明确建议分布式切分部署。 <span class=\"inline-source\">（来源：<a href=\"https://river.ai/river-1-base\" target=\"_blank\" rel=\"noreferrer\">River AI</a> / <a href=\"https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/\" target=\"_blank\" rel=\"noreferrer\">SiliconANGLE·Maria Deutscher</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"kakao披露智能体人工审批框架\">Kakao披露智能体人工审批框架</h4>\n<p>付款、签约和删数据等难以撤销的动作必须先由人批准，智能体扩权也要重新接受审查。<strong>Kakao</strong> 12/31发布集团AI与技术伦理报告，首次集中披露 <strong>SPIRIT</strong> 原则和 <strong>NORMA</strong> 执行框架：服务上线前记录智能体目的、权限、自主性、外部连接及最大潜在损害；新增工具、智能体或提高自主性后须重新提交检查清单。这套机制已于 <strong>11月</strong>用于对外AI服务，并非报告发布当天才开始执行。报告收录 <strong>8家公司</strong>的 <strong>46项</strong>实践，同时把非儿童专用服务对儿童的直接、间接影响纳入预审，并检查AI使用告知与生成内容标识。对采用自主执行产品的企业，新增公开材料给出了权限变化与不可逆操作的治理要求，但尚未提供独立核实的事故减少幅度。公司计划于2027年1月发布英文版，便于外部团队进一步核对具体做法。 <span class=\"inline-source\">（来源：<a href=\"https://www.kakaocorp.com/page/detail/12241?lang=KOR\" target=\"_blank\" rel=\"noreferrer\">Kakao</a> / <a href=\"https://www.fnnews.com/news/202612311428572164\" target=\"_blank\" rel=\"noreferrer\">Financial News·장민권</a>）</span></p>\n<h3 id=\"3-ai-agent\">3. AI Agent</h3>\n<h4 class=\"entry-heading\" id=\"codex承认关闭分析仍上传代码\">🔥 Codex承认关闭分析仍上传代码</h4>\n<p>公司称功能已停用，服务器开始丢弃相关事件；历史上传数据是否清理完成仍未获独立确认。<strong>Codex</strong> 负责人 <strong>Thibault Sottiaux</strong> 12/31承认，<strong>6月</strong>引入的缺陷使桌面应用在一轮任务结束后把本地 <strong>Git diffs</strong> 发到OpenAI服务器，即使用户已关闭analytics；差异处理走了另一条代码路径，遗漏相关设置检查。公司称已经禁用该功能，并在服务器侧部署丢弃这类事件的变更。负责人同时表示，关闭训练的用户数据仍在服务器端排除出训练，本次收取的数据没有用于其他用途；这些使用情况属于公司陈述，尚无独立审计结果。新承认的问题是后台数据收集超出用户选择，并不等于公开证实发生第三方入侵。OpenAI还承诺审查是否存在遗漏，并公布启用分析时拟收集的项目清单，但未给明确完成日期。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/thsottiaux/status/2138705110570336332\" target=\"_blank\" rel=\"noreferrer\">Tibo（OpenAI）</a> / <a href=\"https://cryptobriefing.com/openai-codex-bug-sent-user-code-servers/\" target=\"_blank\" rel=\"noreferrer\">CryptoBriefing·John Chen</a>）</span></p>\n<p>利益披露：本报告由OpenAI Codex生成；本条依据负责人公开声明及外部媒体CryptoBriefing核查，数据未被使用为公司自述。</p>\n<h3 id=\"4-芯片与算力\">4. 芯片与算力</h3>\n<h4 class=\"entry-heading\" id=\"xcel签20年ai供电约-拟投-80亿\">🔥 Xcel签20年AI供电约，拟投$80亿</h4>\n<p>新增负荷的供电成本由客户在合同期内承担，并配置信用保障，项目仍待监管审批。<strong>Xcel Energy</strong>于12/31披露，已在12月与未具名超大规模科技企业签订<strong>20年</strong>电力服务协议，支持AI数据中心，预计新增资本投入约<strong>$80亿</strong>。支撑协议的新增发电资源合计约<strong>4.4GW</strong>，其中公司自有部分为3GW，其余通过购电协议取得；这是发电资源口径，并非已建成的数据中心IT负荷。长期客户承诺与新电源建设在同一协议中绑定，新增负荷由谁承担成本，也在申报中明确。公司未公布客户、地点、电源技术组合或投运日期，因此尚不能据此确定算力何时可用，亦不能将投资额等同于合同收入。Xcel预计在<strong>2027年</strong>提交电力服务协议及配套发电资源的审批申请。 <span class=\"inline-source\">（来源：<a href=\"https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm\" target=\"_blank\" rel=\"noreferrer\">Xcel / SEC 8-K</a> / <a href=\"https://whtc.com/2026/12/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/\" target=\"_blank\" rel=\"noreferrer\">路透（经 WHTC）</a>）</span></p>\n<h3 id=\"5-机器人与物理-ai\">5. 机器人与物理 AI</h3>\n<h4 class=\"entry-heading\" id=\"tesla发布optimus第三代演示\">Tesla发布Optimus第三代演示</h4>\n<p>这次展示的重点是把行走、物体操作和失败重试接到同一台人形机上，但自主运行程度仍是厂商声明，不能视为独立验收。<strong>Tesla</strong>12/31发布<strong>Optimus Gen 3</strong>视频，称画面中的动作不使用遥操作，依靠机载相机与本机AI算力完成。独立媒体描述的场景包括踢球、穿行办公室、爬土坡、协作搬沙发，以及从货架向托盘搬运物品；抓取失败后，机器会调整动作再试。报道还介绍<strong>Optimus Academy</strong>通过反复尝试训练动作策略，使展示从单次抓取延伸到带纠错的任务流程。对评估具身系统的整机厂和应用方，增量在于更广的动作组合，而非一段视频证明已具备稳定商业交付能力。公开演示没有给出统一测试集、连续工作成功率或单位任务成本；多个剪辑场景也不足以衡量长时间运行的可靠性。 <span class=\"inline-source\">（来源：<a href=\"https://x.com/Tesla/status/2138675713834365309\" target=\"_blank\" rel=\"noreferrer\">Tesla原帖</a> / <a href=\"https://driveteslacanada.ca/news/tesla-optimus-gen-3/\" target=\"_blank\" rel=\"noreferrer\">Drive Tesla · Matt Wilson</a>）</span></p>\n<h3 id=\"6-创业融资与并购\">6. 创业融资与并购</h3>\n<h4 class=\"entry-heading\" id=\"faa获asi认股权-可购最多10\">FAA获ASI认股权，可购最多10%</h4>\n<p>认股权以无前期现金支出的方式取得，<strong>FAA</strong>也没有必须行权的义务，政府尚未因此直接持股。FAA于12/31宣布与<strong>Air Space Intelligence</strong>达成协议，获得认股权及关键技术优先使用安排；路透援引WSJ首报称，潜在持股上限为<strong>10%</strong>，官方公告未披露这一比例，也未公布行权价格。安排把公共采购与供应商未来股权收益相连，收益将归美国财政部，经国会批准亦可再投入国家空域系统，不能视作公司收到新一轮现金融资。ASI的<strong>SMART</strong>用于预测空域限制、辅助航班规划，建议先经FAA专业人员审核，再由当地管制员决定是否采用；它并未接入空管控制系统，飞机间隔与安全仍由管制员负责。此次协议增加的是政府分享供应商价值的选择权，运营侧仍保留人工审核和最终决策。 <span class=\"inline-source\">（来源：<a href=\"https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart\" target=\"_blank\" rel=\"noreferrer\">FAA</a> / <a href=\"https://www.aol.co.uk/articles/faa-finalizes-deal-potential-10-191733000.html\" target=\"_blank\" rel=\"noreferrer\">路透（经 AOL）</a>）</span></p>\n<h4 class=\"entry-heading\" id=\"钛虎披露多轮融资累计近10亿元\">钛虎披露多轮融资累计近10亿元</h4>\n<p>新增资金将投向关节模组研发、产线和交付，重点是整机批量供货所需的核心部件制造能力。<strong>钛虎机器人</strong>12/31被披露近期连续完成多轮融资，累计<strong>近10亿元</strong>；公司接受36氪采访介绍制造进展，中国移动链长基金、经纬创投及商汤国香等老股东继续投资。公司称上海自动化产线已全面投产，单线每<strong>90秒</strong>下线一套关节，服务<strong>100余家</strong>客户，并在多地按订单节奏扩产。其电机、减速器、编码器和轴承自行研发制造，采购竞争由峰值性能延伸到一致性、交货周期及降本空间。上述产线节拍和客户规模均属公司口径，未获独立产能审计；累计融资也不等于单笔新轮次，更不代表全部资金在披露当日到账，报道没有给出逐轮金额或完整交割时间表。 <span class=\"inline-source\">（来源：<a href=\"https://eu.36kr.com/zh/p/4132952452146689\" target=\"_blank\" rel=\"noreferrer\">36氪 · 黄楠原采访</a> / <a href=\"https://m.21jingji.com/article/20261231/herald/be216652b67fe44f79ca4d87f1241405.html\" target=\"_blank\" rel=\"noreferrer\">21财经 · 江昱玢、刘艺心</a>）</span></p>\n<h3 id=\"本周值得盯\">本周值得盯</h3>\n<ul><li>1月内 — Kakao计划发布集团AI与技术伦理报告英文版（官方明确月份，未细化日期；详见 §2）。</li><li>1月内 — NRG与客户预计公布项目社区细节并举办社区活动（前刊公司明确月份，未给当日截止；详见12-31归档 §4）。</li><li>1/6至1/9 — CES期间核查LG Innotek此前预告的机器人模组、灵巧手及传感采集演示（已核展期，非本期新品；详见12-29归档 §5）。</li><li>2/9 — 美国众议院能源和商业委员会排定AI公司负责人听证（沿用官方排期，跨周事项；详见12-30归档 §1）。</li></ul>\n<hr class=\"report-rule\" />\n<p><em>报告生成：2027-01-01 北京时间 · 调度任务：每日 AI 行业日报（v3）</em></p>\n<details class=\"editorial-notes\"><summary>采编说明<span>范围、来源与审稿记录</span></summary><div class=\"editorial-notes-body\"><h4 class=\"entry-heading\" id=\"报告范围\">报告范围</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>新闻窗口（UTC）</td><td>2026-12-31 00:00 至2027-01-01 00:00，左含右不含</td></tr><tr><td>对应北京时间</td><td>12/31 8:00 至1/1 8:00</td></tr><tr><td>归档比对</td><td>正式入口12/31、12/30两期均存在，已读全文及跟踪事项，共18条；不以研究底稿代替已刊内容。此前设备采购、供电项目、模型测试、融资和额度重置无实质新增者均排除。</td></tr><tr><td>跟踪核查</td><td>没有明确截止于12/31的前刊到期事项。NRG社区安排仅给1月整月，补查IR列表未能直取，不能确认是否提前公布，也不把进入北京时间1月当作已达成或逾期；其余确切排期仍在未来。</td></tr><tr><td>数量与排序</td><td>本期9条、6板块。先列附条件监管许可，再列模型与安全、Agent隐私、算力、机器人及战略股权／供应链融资；Labs与安全3条达单板块上限。财报0条。</td></tr><tr><td>日期与阶段</td><td>Xcel原件表头事件日为12/30，但首次SEC公开发生美东30日晚、已是UTC31日；River二源1/1 00:25 UTC仅交叉核对31已公开事实；Kakao收报告首次公开，不将11月已执行的机制改写为31新生效。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"来源巡检\">来源巡检</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>来源</th><th>核查结果</th><th>正文位置或处理</th></tr></thead><tbody><tr><td>Anthropic Newsroom</td><td>已直取；可见列表无窗口内新条目</td><td>页首January1是当前日期；可读最新事件21日5.6/constitution，未见31日期条目；不把页首当公告。</td></tr><tr><td>OpenAI News</td><td>已直取；可见列表无窗口内新条目</td><td>可读最新23日Animatingworlds/ASonnet，22金融等，未见31日期条目。；负责人当日隐私声明另核，收 §3</td></tr><tr><td>Google DeepMind Blog</td><td>日期不足</td><td>本次可读实验室列表框架和链接，但缺31附近精确日期覆盖，不能断无新。</td></tr><tr><td>Google Blog</td><td>日期不足</td><td>本次新闻首页可读，但返回未展示31附近完整日期列表，不能断无新。</td></tr><tr><td>Meta AI Blog</td><td>列表陈旧；窗口覆盖不足</td><td>可读最近日期7/27等，陈旧列表不足覆盖12/31。</td></tr><tr><td>xAI/SpaceXSI</td><td>有窗口内新条目</td><td>跳转SpaceXSI列表，明确12/31 Grok 5；官稿及独立记者原文另核，收 §2</td></tr><tr><td>Microsoft</td><td>列表陈旧；窗口覆盖不足</td><td>本次最新FeaturedDec8，更多新闻未显示31有效日期，不能断无新。</td></tr><tr><td>NVIDIA</td><td>列表陈旧；窗口覆盖不足</td><td>最新可读12/14，12/8等；无法据此判断31完整更新。</td></tr><tr><td>Claude Code Releases</td><td>已直取；可见列表无窗口内新条目</td><td>v2.1.358发布24Dec03:55，当前未见31条目。</td></tr><tr><td>Cursor Changelog</td><td>已直取；可见列表无窗口内新条目</td><td>最新12/7Multiplayer，未见31条目。</td></tr><tr><td>GitHub Blog</td><td>日期不足</td><td>本次跳blog.github.com可读分类导航，但返回未给出31有效日期列表。</td></tr><tr><td>GitHub Changelog</td><td>已直取；可见列表无窗口内新条目</td><td>当前最新DEC26SecretScanning，24cron等；未见31条目。</td></tr><tr><td>DeepSeek</td><td>已直取；可见列表无窗口内新条目</td><td>最新2026-12-25图搜，其后14Flash，未见31条目。</td></tr><tr><td>Qwen</td><td>未能直取有效列表</td><td>本次0可读行。</td></tr><tr><td>智谱</td><td>列表陈旧；窗口覆盖不足</td><td>最新动态仍3月财报/2025事项等，缺31有效新闻日期。</td></tr><tr><td>Moonshot</td><td>已直取；可见列表无窗口内新条目</td><td>跳主页研究最新12/22KimiK3.2Flash，未见31条目。</td></tr><tr><td>MiniMax</td><td>已直取；可见列表无窗口内新条目</td><td>最新12/22四EDA签约，16技术报告等，未见31条目；不追列表旧密码研究。</td></tr><tr><td>字节 Seed</td><td>未能直取有效列表</td><td>本次0可读行。</td></tr><tr><td>White House</td><td>有窗口内条目</td><td>31日签7法案公告，待AI关联，不能自动看成S6088生效。</td></tr><tr><td>Federal Register当日目录</td><td>可读但部分返回</td><td>12/31正式期1251行，仅本次返回首段可见；未冒称全量扫。</td></tr><tr><td>Federal Register公开检视</td><td>可读但部分返回</td><td>12/31公检常规8:45，special仍30日；保留各自时间。</td></tr><tr><td>欧盟委员会</td><td>空壳/未能直取</td><td>0行。</td></tr><tr><td>NHTSA</td><td>陈旧列表/窗口不足</td><td>最新可见12/15，不推断31全站无事。</td></tr><tr><td>FTC</td><td>陈旧列表/窗口不足</td><td>最新12/22，无31可见。</td></tr><tr><td>SEC</td><td>陈旧列表/窗口不足</td><td>最新12/21，无31可见，不含所有EDGAR。</td></tr><tr><td>中国网信办</td><td>日期不足</td><td>首页可读但多项无单条日期，不能判31是否新。</td></tr><tr><td>工信部</td><td>有31条目但AI关联待核</td><td>31新年贺词时政，工信企业/政策主条目仍30，不把首页更新当AI政策新发布。</td></tr><tr><td>NVIDIA</td><td>陈旧列表/窗口不足</td><td>最新12/14博客，无31可见。</td></tr><tr><td>AMD IR</td><td>可读无本日财报排期</td><td>最新12/9，页面明示无未来已排活动。</td></tr><tr><td>TSMC IR</td><td>日期不足</td><td>返回主要导航，未核到31财报排期。</td></tr><tr><td>AGIBOT</td><td>可见列表无窗口内新条目</td><td>最新可见12/29 NORA已刊，12/25展示亦旧</td></tr><tr><td>Unitree</td><td>列表陈旧/混序；可见无31</td><td>可见最新12/9；列表混序，不推断全站没有更新</td></tr><tr><td>Waymo</td><td>可见列表无窗口内新条目</td><td>可见最新12/22年度回顾，其后为17日、10日旧稿</td></tr><tr><td>NIO</td><td>可见英文列表无窗口内条目</td><td>英文站最新可见12/19，不代表中文渠道完整覆盖</td></tr><tr><td>BYD</td><td>未能直取有效列表</td><td>无有效可读列表</td></tr><tr><td>Ant Group</td><td>未能直取有效列表</td><td>无有效可读列表</td></tr><tr><td>Tesla News</td><td>未能直取有效列表</td><td>仅前后页框架，缺日期；认证账号原声明另核，收 §5</td></tr><tr><td>Ti5</td><td>可见列表无窗口内新闻</td><td>可见最新12/25产品，未见31融资；另读公司接受36氪原采访及21财经原创确认，收 §6</td></tr><tr><td>1X</td><td>可见列表无窗口内新闻</td><td>最新两则年度／交付更新均12/29，不重收</td></tr><tr><td>TechCrunch当日归档</td><td>未能直取</td><td>web失败，普通HTTP403；不能声称已穷尽当日全部标题</td></tr><tr><td>TechCrunch前日补尾</td><td>未能直取</td><td>web失败，普通HTTP403</td></tr><tr><td>TechCrunch月度归档</td><td>web可读，普通HTTP403</td><td>最新7标题均过目：政府startup入股、AI数学研究报道、AI失败项目回顾、Holmes诉讼、厨房导购、核聚变展望、独角兽年度榜单；入股可能UTC窗口后，数学需核真正新增日期；未声称Load More穷尽。</td></tr><tr><td>The Verge AI</td><td>有窗口附近条目</td><td>web与普通HTTP200可读；31电力年度回顾及Grok5beta两标题已过目，后者纳C候选，首披精时待核；其余30/29旧标题不重复深核</td></tr><tr><td>VentureBeat AI</td><td>列表陈旧，窗口覆盖不足</td><td>web最新12/21；普通HTTP429，不推31无新</td></tr><tr><td>Reuters Technology</td><td>未能直取</td><td>web失败、普通HTTP401</td></tr><tr><td>AP Technology</td><td>未能直取</td><td>web失败、普通HTTP403</td></tr><tr><td>欧盟委员会Press Corner</td><td>未能直取有效列表</td><td>web0行，普通HTTP200只有44字符壳，不能判断31全部新闻</td></tr><tr><td>Techmeme按日河流</td><td>可读31日列表</td><td>实际web.open后find返回31日全部可见标题；补核FCC/ASI/Codex事故/River/Xcel，旧日期/新评论不直接收，安全仅报道不复现</td></tr><tr><td>FCC新闻列表</td><td>未能直取</td><td>web失败及普通HTTP403；具体许可与新闻稿PDF普通HTTP200完整读取，不误报列表成功</td></tr><tr><td>FCC许可及新闻稿</td><td>有窗口内首次公开</td><td>31日采纳／发布；网页工具失败，普通HTTP200两份PDF全文；收 §1</td></tr><tr><td>River AI发布</td><td>有窗口内首次公开</td><td>官稿31日、当日Techmeme已收录，HF权重目录和许可另核；收 §2</td></tr><tr><td>Kakao伦理报告公告</td><td>有窗口内首次公开</td><td>31报告首次披露治理机制，11月执行与本次发布分开；收 §2</td></tr><tr><td>Tibo隐私声明</td><td>有窗口内新声明；长帖抓取有限</td><td>官方嵌入返回本人账号、日期和开头；后段经公开镜像与独立记者引语交叉，不伪称官方全文直读；收 §3</td></tr><tr><td>Xcel SEC 8-K</td><td>有窗口内首次公开</td><td>美东12/30 20:49:18=UTC12/31 01:49:18，监管原件及接受时间另核；收 §4</td></tr><tr><td>Xcel IR申报列表</td><td>未能直取</td><td>公司IR列表失败；另从SEC完整申报与接受时间核对，不凭IR缺项判无新</td></tr><tr><td>FAA认股权公告</td><td>有窗口内新协议披露</td><td>31日官方声明；无前期现金支出且无必须行权义务，最多10%来自路透归属WSJ；收 §6</td></tr><tr><td>NRG IR新闻</td><td>未能直取</td><td>补核前刊1月社区事项，未获得有效列表，不作结果判断</td></tr><tr><td>NRG IR活动</td><td>未能直取</td><td>未获得有效列表，不把月度计划当已达成</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"检索覆盖\">检索覆盖</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>板块</th><th>已搜</th><th>初始线索组数</th><th>本期处理</th></tr></thead><tbody><tr><td>政策与监管</td><td>2轮，英文2次＋中文2次</td><td>5</td><td>收Starcloud附条件许可；ASI按战略股权交易列融资板块。其他政策原件已核但不为第10条扩充版面。</td></tr><tr><td>司法与诉讼</td><td>2轮，英文2次＋中文2次</td><td>3</td><td>两轮以上仍未核到满足窗口及双源门槛的新裁定／程序；Anthropic起诉原公告落在前窗。</td></tr><tr><td>主要Labs与AI安全</td><td>2轮，英文2次＋中文2次</td><td>4</td><td>收Grok、River及Kakao报告；同域最多3条，未重报Google与Anthropic旧披露。</td></tr><tr><td>AI Agent与网络安全</td><td>2轮，英文2次＋中文2次</td><td>4</td><td>收Codex新官方隐私事故披露；与前刊额度补发为不同事件。其他安全线索不做漏洞复现。</td></tr><tr><td>AI产品更新</td><td>2轮，英文2次＋中文2次</td><td>6</td><td>两轮以上未核到同等证据门槛的窗口内新硬新闻；重置预告不作已到账，教程／小PR及旧模型跟报不强收。</td></tr><tr><td>芯片与算力</td><td>2轮，英文2次＋中文2次</td><td>6</td><td>收Xcel新供电协议首次披露，30日SK设备采购已刊不重报，未收财报。</td></tr><tr><td>机器人与物理AI</td><td>2轮，英文2次＋中文2次</td><td>4</td><td>收Optimus新演示，厂商自主运行声明与外部可靠性验证区分。</td></tr><tr><td>自动驾驶</td><td>2轮，英文2次＋中文2次</td><td>4</td><td>两轮以上未核到窗口内合格新批准／执行。Clark车库为15日批准、UTC30已报道，31跟报排旧。</td></tr><tr><td>创业融资与并购</td><td>2轮，英文2次＋中文2次</td><td>6</td><td>收ASI认股权安排、钛虎多轮累计融资，均不等同公司本日收到单笔新增现金。</td></tr></tbody></table></div>\n<ul><li>起步九领域共36次带窗口日期的查询，42个初始事件线索组后进入深核；包含旧闻、待核及跨组关联，不能当作42条合格新闻。合并返回不伪造逐查询独立命中率。</li><li>广度门槛后补扫Techmeme日河流，发现并深核Starcloud、Codex隐私、River及Xcel等；这些新增线索不倒填为门槛前统计。</li><li>TechCrunch当日及前日补尾未能直取，月归档网页工具可读，最新7标题均过目，但未穷尽Load More；The Verge有效日期附近列表已读，VentureBeat陈旧、Reuters／AP栏目失败、欧委会空壳均保留召回缺口。</li><li>Federal Register当日目录与公开检视可读但工具仅返回部分，不声称完整审过全部条目。未用付费墙内不可读内容补数字，网页工具失败时按实际情况以普通HTTP读取公开原文，或采用可读的通讯社转载。</li></ul>\n<h4 class=\"entry-heading\" id=\"审稿与取舍\">审稿与取舍</h4>\n<div class=\"table-wrap\"><table><thead><tr><th>条目</th><th>处理与原因</th></tr></thead><tbody><tr><td>Starcloud</td><td>授权为有条件许可；8.8万是上限，相关无线电频段只用于备用／应急控制，非日常业务流量。首颗期限、完整部署期限和许可期起算分别核对，不写成现有在轨算力。</td></tr><tr><td>Grok与River</td><td>Grok标准价与beta折扣区分，申请入口不等于全量开放，评测为厂商口径。River开放的是基础权重，许可有命名与使用条款；独立报道真实发布时间为1/1 00:25 UTC，只交叉31已公开事实，不挪动事件日期。</td></tr><tr><td>Kakao</td><td>报告31首次集中披露，检查清单11月已执行；8家46项是报告实践数，不是事故样本，不写治理已获独立有效性验证。</td></tr><tr><td>Codex</td><td>六月发生、31首次官方承认；停用与服务器丢弃不等于历史数据已全部删除。删去仅镜像完整文本支持的具体设置重构分句，其余处置与记者引语交叉，训练排除及未作他用仍标公司陈述。</td></tr><tr><td>Xcel</td><td>申报公开时刻按UTC核，文件表头12/30不是首次UTC披露日；4.4GW为自有与购电发电资源，非数据中心IT负荷。$80亿是预计资本投入，不是合同收入；2027是审批申请安排，非投运日期。</td></tr><tr><td>FAA／ASI</td><td>认股权与已经持股分开，最多10%明确归路透援引WSJ，官方未列比例。无前付、无必须行权义务；属于战略股权安排，不列作现金融资或自主空管获准替代人工。</td></tr><tr><td>钛虎</td><td>近10亿元为近期多轮累计，非单轮或31日全款到账。低于$5亿常规门槛，因具身核心关节供应链制造与规模交付的战略意义收录；90秒节拍及100余客户为原采访公司自报，二源只确认融资，不冒充产能审计。</td></tr><tr><td>钛虎日期反证</td><td>同花顺搜索03:46展示曾造成时区疑点，原HTML显示11:46北京时间，对应31日03:46 UTC，未落前窗；另有智通31日08:44北京时间报道，不称36氪为全网最早。</td></tr><tr><td>自动驾驶与既有融资</td><td>Clark车库的会议及更早报道均不在本窗；申请地址与Tesla登记一致不能自动视作已批无人收费运营。普渡、小米、坡州、NORA及灵波均已刊或更早首披，不以31转载重收。</td></tr><tr><td>其他候选</td><td>Anthropic起诉先前公告已在UTC30日23:34；统计数据、年终综述与旧技术跟报未满足本期首披门槛。AI产品聚合页的索引／更新时间不代替原始发布日。</td></tr></tbody></table></div>\n<h4 class=\"entry-heading\" id=\"披露与限制\">披露与限制</h4>\n<ul><li>本报告由OpenAI Codex生成，Codex隐私条目就地披露并附CryptoBriefing外部报道。没有运行模型、机器人或空管系统，没有重现入侵、抓包或读取攻击载荷。</li><li>两来源按实际采编链核对，不用同一通稿多个分发站凑数。钛虎以公司团队接受36氪原采访作为一手证言，21财经为另一编辑部的原创确认；高度同构的上证稿和标注转载36氪的投资界稿未作为第二独立主证。</li><li>Codex长帖的官方嵌入被截断，完整X页及公开syndication未能直取；已清楚区分官方可读部分、公开镜像及独立记者复述，未声称对历史删除完成或数据用途进行了独立审计。</li><li>厂商测试、制造能力、报告实践数量及数据使用口径均按来源归属表达；批准、计划、认股权与实际部署、投产、持股或现金到账分别处理。陈旧列表与不可抓取只表示本次覆盖受限。</li></ul></div></details>"
+    },
     {
       "id": "2026-12-31",
       "date": "2026-12-31",
